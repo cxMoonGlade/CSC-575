@@ -1,171 +1,147 @@
-# Major/Minor Errors in Guitar Chord Recognition
+# Third Strength and Seventh Tones in Chord Recognition
 
-CSC475/575 progress report  
-Christopher Xu | Solo project | November 16, 2026
+CSC475/575 final project · Christopher Xu · Solo project · December 3, 2026
 
-[Four-page ISMIR report](report/progress_report.pdf) · [Playback notebook](notebooks/listen.ipynb)
+[ISMIR final report](report/final_report.pdf) · [Original progress report](report/progress_report.pdf) · [Playback notebook](notebooks/listen.ipynb)
 
 ## Project description
 
-The original objective was to build a multi-resolution guitar chord recognizer and evaluate its accuracy, errors and runtime. The program takes guitar audio and produces a playable timeline with twelve major and twelve minor chords, plus a no-chord label (`N`). Comparisons of spectral features and note representations improved root accuracy, but exposed a difference in major/minor errors. Long STFT and projection have nearly equal raw error durations for chords with the correct root but wrong quality; the gap widens after shared decoding and is concentrated in one seventh-chord recording. A shared switch penalty need not have the same effect on different feature scores.
+The project implements a guitar chord recognizer with timed major/minor labels, playback and CSV export. The original multi-resolution experiments found little benefit from window fusion. Estimating note strengths before octave folding improved overall accuracy, but also exposed a difference in decoded major/minor errors. This led to the research question: **How does an added seventh affect major/minor recognition as third strength varies?**
 
-Seventh chords provide a controllable case. Adding B♭ to C major or C minor produces C7 or Cm7 while preserving the major/minor target. The third, E or E♭, distinguishes the two qualities. With the triad templates, adding only a seventh component to ideal pitch-class inputs reduces the magnitude of a nonzero same-root score gap through L2 normalization, without reversing its sign. Varying third amplitude tests the effect of the added tone across stronger and weaker evidence for quality.
+The completed controlled study separates same-root quality scores from competing-root decisions. Across 1,728 synthetic confirmation sequences, adding a minor seventh reduced mean quality margins, but every event-interior margin still favoured the correct quality. Raw and calibrated interior errors selected other roots. Shared strong smoothing introduced quality errors that disappeared after synthetic-development calibration; quality errors remained near event boundaries. These findings describe the tested synthetic conditions, not a measured cause of the earlier guitar errors.
 
-The research question is: **How does an added seventh affect major/minor recognition as third strength varies?** Here, *third strength* means amplitude relative to fixed root and fifth components. Comparisons of ideal inputs, paired audio and calibrated decoding will trace how the added tone affects scores and final labels.
+## Data and method
 
-## Data and tools
+GuitarSet v1.1.0 microphone recordings and performed chord annotations [18] provide 119 development recordings from progression families 1 and 2 after one timing-error exclusion. Family 3 has already been evaluated and is excluded from parameter selection. All variants of a progression family remain together in the [saved split](configs/guitarset_split.json).
 
-GuitarSet v1.1.0 microphone recordings and performed chord annotations [18] supply development data. After excluding two recordings with known timing errors, progressions 1 and 2 provide 119 recordings. Progression 3 is excluded from parameter selection. All styles, performers, tempi and transpositions of a progression stay together; the [saved split](configs/guitarset_split.json) records these assignments. The annotations retain score-derived boundaries, so boundary scores measure agreement with annotated changes.
+The recorded-guitar comparison uses 64 IDMT-SMT-Guitar [19] subset-4 `acoustic_mic/fast` files. They share piece IDs with the earlier slow-tempo comparison. Their 29.77 minutes are 59.56% scoreable, 27.07% unannotated leading/trailing audio and 13.37% unsupported labels. Five files have no scoreable intervals. This reassessment is exploratory. [Data and software resources](docs/resources.md) include download instructions.
 
-Evaluation uses 64 IDMT-SMT-Guitar recordings [19] from subset 4, `acoustic_mic/fast`. Their piece IDs also occur in the earlier `acoustic_mic/slow` comparison. Settings were fixed before fast-set scoring; subsequent error analysis is exploratory.
+Audio is mono at 22,050 Hz, with a 512-sample hop and MIDI range 36–95. The spectral front ends use 2,048- and 8,192-sample STFT windows or CQT chroma. The main comparison retains Long STFT and two representations fitted to its magnitude spectrum: direct projection fits each fundamental-only Hann sine profile separately; NNLS fits all profiles jointly. Note strengths are folded into twelve pitch classes. Recorded audio uses a tuning estimate; synthetic audio uses its known tuning of zero.
 
-The code uses Python, NumPy/SciPy, librosa [16], SoundFile, and mir_eval [17]. Dataset and software links are in [docs/resources.md](docs/resources.md).
-
-## Method
-
-Audio is converted to mono at 22,050 Hz. The Long STFT baseline derives chroma from short-time Fourier transform (STFT) magnitudes with an 8,192-sample Hann window and a 512-sample hop. All three representations share a tuning estimate, MIDI range 36–95, C-first pitch-class order and per-frame L2 normalization.
-
-The note-based candidates estimate note strengths from the same magnitude spectrum before octave folding. Their dictionaries contain tuned Hann-windowed sine profiles. Non-negative least squares (NNLS) fits all notes jointly; direct projection fits each note separately. The selected versions use fundamental-only profiles.
-
-The 24 triad templates assign equal weights to their three notes and have unit L2 norm. For a nonzero chroma vector $c$ before normalization, the same-root score difference is
+Each frame receives L2 normalization and 24 equal-weight, unit-length major/minor templates. Frames at least 45 dB below peak RMS receive `N`. Raw labels maximize frame scores; Viterbi decoding maximizes their sum minus a penalty for each switch. For nonzero chroma before normalization,
 
 $$
 s(C\mathrm{maj})-s(C\mathrm{min})
 =\frac{c_E-c_{E^\flat}}{\sqrt{3}\,\lVert c\rVert_2}.
 $$
 
-Adding energy only at B♭ shrinks any nonzero score difference without reversing the pair's ordering. Other roots can still compete: for ideal Cm7, C minor and E♭ major have equal scores whenever root and seventh activations match, regardless of third strength. With root, fifth and seventh activations set to 1, they are tied for the highest score at all three planned third amplitudes. This provides a baseline for the audio experiments.
+Adding only B♭ shrinks a nonzero margin without reversing its sign. For ideal Cm7, C minor and E♭ major tie whenever root and seventh strengths match, including all three tested third levels. Maximizers within `1e-12`, reference membership and deterministic label errors are recorded separately.
 
-Frames at or below −45 dB relative to the recording's peak root-mean-square (RMS) amplitude receive `N`. Raw predictions select the highest-scoring label; Viterbi decoding adds a common chord-switch penalty of 4, retained from an earlier development search. This compares representations under a shared decoder. L2 normalization does not make their score differences equal, so a separately calibrated comparison is planned. Consecutive identical predictions become timed intervals. The [search record](results/parameter_selection/selection_plan.json) and [frozen configuration](configs/frozen.json) preserve that selection.
+Duration-weighted chord accuracy includes reference `N`; root accuracy excludes it but counts predicted `N` as wrong. Labels follow `mir_eval.majmin`; unsupported labels and gaps are excluded. Same-root quality error means the root is correct and major/minor type is wrong. Recorded-guitar boundary F1 uses one-to-one matching within 100 ms, excluding gap edges. Python, NumPy/SciPy, librosa [16], SoundFile and mir_eval [17] support the implementation.
 
-## Evaluation and results
+## Results
 
-Duration-weighted chord accuracy is correctly labelled time divided by scoreable time. Reference labels follow `mir_eval.majmin`; unsupported chords and gaps are excluded and their duration reported. Equivalent labels are merged before one-to-one boundary matching within 100 ms. Gap edges are excluded. A separate diagnostic measures label accuracy within 0.2 s of supported reference changes, clipped to each continuous scoreable span.
+### Recorded guitar and decoder calibration
 
-### Window and fusion experiments
+Short STFT, CQT, Long STFT and adaptive fusion reached 64.56%, 64.95%, 71.97% and 71.66% development chord accuracy. Fixed fusion selected zero short-window weight. A later 4,096/8,192 blend scored 72.22% on development data but 65.56% on slow IDMT, below Long STFT's 65.73%. This weak transfer motivated note representations. The [original search](results/parameter_selection/candidate_summary.csv) and [follow-up experiments](results/optimization_v2/README.md) preserve all candidates.
 
-On the 119 GuitarSet development recordings, short-window STFT, CQT, long-window STFT and adaptive fusion reached 64.56%, 64.95%, 71.97% and 71.66% duration-weighted chord accuracy, respectively, with the shared switch penalty of 4. The original fixed-weight search selected zero short-window weight, matching the long-window baseline. The [selection results](results/parameter_selection/candidate_summary.csv) and [frozen test comparison](results/test_frozen/summary.csv) retain all methods.
+| Representation | Development chord | Fast IDMT chord | Fast IDMT root | Full inference |
+|---|---:|---:|---:|---:|
+| Long STFT | 71.97% | 64.70% | 73.91% | 9.49 s |
+| Projection | 78.02% | 67.80% | 78.32% | 10.43 s |
+| NNLS | 78.37% | 66.95% | 78.45% | 44.37 s |
 
-A later 4,096/8,192-sample blend with short-window weight 0.2 reached 72.22% on development data. On 64 IDMT `acoustic_mic/slow` recordings, it scored 65.56%, compared with 65.73% for Long STFT. This small development gain did not transfer, prompting the move from window fusion to note representations. The [follow-up record](results/optimization_v2/README.md) includes near-change accuracy and timing.
+Runtime covers all 64 fast files on one CPU thread without cached features. Projection improved 30 scoreable files, tied 13 and worsened 16; rock/blues accuracy fell by 6.18 points. Boundary F1 rose from 27.27% to 28.90%, mainly through recall. These scores measure agreement with annotated boundaries. The [recording-level results](results/root_optimization/README.md) include improved and worsened examples.
 
-### Representation comparison
+Each representation was then calibrated independently on the 119 GuitarSet development files. The fixed penalty grid was `{0, 0.125, 0.25, 0.5, 1, 2, 4, 8, 16, 32, 64}`. Selection maximized pooled chord accuracy, with the smaller penalty winning ties within `1e-12`. All three selected **λ = 4**, reproducing the existing predictions. This development objective and grid did not remove the quality-error gap; they do not establish an optimal IDMT penalty. [Calibration results and reproduction notes](docs/research/finalization_2026-12-03/calibration_notes.md) retain the frozen choices and archive checks.
 
-Estimating note strengths before octave folding improved development accuracy. The spectrum, tuning, templates, silence rule and decoder remain fixed.
+<a id="preliminary-error-analysis-and-next-experiments"></a>
+### From the guitar error case to controlled experiments
 
-| Method | Development chord accuracy | Development root accuracy |
-|---|---:|---:|
-| Long STFT | 71.97% | 74.48% |
-| Fundamental-only NNLS | 78.37% | 80.15% |
-| Direct projection | 78.02% | 79.54% |
+Raw same-root quality errors were nearly equal for Long STFT and projection (49.58 and 49.64 s); shared decoding reduced them to 19.07 and 27.41 s. The 8.34 s difference was concentrated in `rock_6`, whose A7/D7/E7 references reduce to major. Root errors were more common, but this quality regression provided a specific case for testing feature scores and decoding.
 
-Both candidates improved both development families. Adding modeled harmonic partials performed worse than fundamental-only NNLS; low-register weighting did not improve chord accuracy. Root accuracy ignores major/minor quality, with predicted `N` counted as incorrect on reference chords.
+In the [saved diagnostic](docs/research/rock6_third_diagnostic_2026-11-16/README.md), the major template still outscored its same-root minor counterpart during 7.85 of projection's 9.89 s of decoded quality errors. The mean margin over those errors was negative, so duration and score magnitude both matter. Physical third strength was not measured in these recordings.
 
-The frozen evaluation used all 64 `acoustic_mic/fast` recordings: 29.77 minutes with 59.56% scoreable coverage. Unannotated prefixes and tails account for 27.07% of total audio time; unsupported reference labels account for 13.37%. Five recordings have no scoreable intervals. These are faster versions of the same pieces used in the earlier slow-tempo comparison, so they test transfer within that repertoire.
+### Paired synthetic study
 
-| Method | Chord accuracy | Root accuracy | Complete runtime |
-|---|---:|---:|---:|
-| Long STFT | 64.70% | 73.91% | 9.49 s |
-| Direct projection | 67.80% | 78.32% | 10.43 s |
-| Fundamental-only NNLS | 66.95% | 78.45% | 44.37 s |
+The design uses twelve tonics, three register bases (MIDI 36, 48, 60), and sine or six-partial `1/h` timbres. Root/fifth coefficients remain 1; third coefficients are `{1, 0.5, 0.25}` and minor-seventh coefficients are `{0, 1}`. Components have unit whole-note RMS after the envelope. Each pair shares component waveforms, phases, onsets and durations, with a common gain of 0.05. Whole-clip gain scaling was checked separately and left normalized chroma and raw/shared predictions unchanged on the checked development example.
 
-Chord accuracy includes reference `N`; root accuracy excludes it. Runtime covers all 64 files on one CPU thread, without feature caching. Projection gained 3.10 percentage points in chord accuracy and 4.41 points in root accuracy, with about 10% more processing time. NNLS scored slightly higher on roots but made more major/minor errors. Projection improved 30 of the 59 scoreable recordings, tied on 13 and worsened 16; rock/blues accuracy fell by 6.18 points.
+Each eight-second sequence contains eight events, four same-root quality changes and three root changes. Each quality has two 0.5 s and two 1.5 s events. Six seeded sets of phases and decay parameters define source banks: two supply 864 development sequences, four supply 1,728 confirmation sequences. All variants of a bank stay in its split. Penalties are selected on synthetic development data and frozen before confirmation. [Protocol](docs/research/finalization_2026-12-03/synthetic_protocol.md), [manifest](results/controlled_study/manifest.json) and [frozen selection](results/controlled_study/selection.json) preserve the design.
 
-Decoded boundary F1 on fast IDMT was 27.27% for Long STFT and 28.90% for projection, using the 100 ms one-to-one matching rule above. The gain mainly reflects higher recall (27.21% to 30.54%); precision changes little (27.33% to 27.44%). Projection matches 211 of 691 reference changes, with 769 predicted changes. These scores measure agreement with annotated changes. The [saved results](results/root_optimization/fast/summary.csv) also report precision, recall and timing error.
+Interior scoring trims 0.216 s from each event end, retaining 4.548 s of each sequence. Full-duration results remain a separate analysis. The margin compares correct and opposite qualities at the reference root, regardless of the predicted root. Paired effects subtract each seventh-absent result from its seventh-present counterpart. The study is descriptive; frames and treatment variants are not independent replicates.
 
-Direct projection is the preferred option for the current guitar workflow, available through `chordrec.note_predict`; the original command still reproduces the long-window baseline. New pieces remain a separate evaluation target. [Results, examples and reproduction notes](results/root_optimization/README.md) include the full comparisons.
+![Same-root quality margins](results/controlled_study/figures/same_root_margins.png)
 
-### Preliminary error analysis and next experiments
+The added seventh reduced mean margins in every plotted stratum. All interior margins remained positive, and raw and calibrated same-root quality errors were zero. With raw or calibrated decoding, all triad-only interiors were correctly labelled. With a seventh, other roots could win despite the positive quality margin:
 
-Decoding reduces same-root quality-error time for both Long STFT (49.58 → 19.07 s) and projection (49.64 → 27.41 s), but by different amounts. Similar raw totals do not imply errors at the same times. On matched intervals, decoded projection introduces 10.60 s of same-root quality errors where decoded Long STFT is correct, and corrects 2.26 s of long-STFT quality errors. To revisit this difference, each representation's penalty will be selected by duration-weighted chord accuracy on the 119 GuitarSet development recordings and frozen before rescoring fast IDMT. This remains an exploratory comparison; fast IDMT will not be used to choose the penalties.
+| Representation | Synthetic λ | Seventh-present interior root error: major | Minor | Full-duration chord accuracy |
+|---|---:|---:|---:|---:|
+| Long STFT | 0 | 10.25% | 69.54% | 73.96% |
+| Projection | 0.25 | 8.81% | 61.20% | 79.46% |
+| NNLS | 0.25 | 8.81% | 58.90% | 79.89% |
 
-On references containing only triad pitch classes, decoded quality errors decrease from 0.92% to 0.67% of the group's 612.93 s; on supported references with additional tones, they increase from 4.15% to 7.18% of 324.01 s. These rates use all supported chord time in each group. The net increase is 8.34 s, with `rock_6` contributing 9.89 s and other files partly offsetting it. Its A7, D7 and E7 labels reduce to major triads. Root errors still account for more error time, but the quality regression motivates the seventh-tone experiment and decoder checks. Third strength has not been measured in these recordings.
+The root-error columns pool strengths, timbres, registers and confirmation banks; full-duration accuracy includes both seventh conditions. Projection's major-reference interior errors occurred only with harmonic timbre and the weakest third. Ideal minor-seventh inputs retained the reference in a two-template maximizing set throughout the interior, yet deterministic calibrated decoding chose another root for 97.54% of that subgroup's time. The ideal control is therefore not an accuracy upper bound.
 
-A [frame-score diagnostic of `rock_6`](docs/research/rock6_third_diagnostic_2026-11-16/README.md) reproduced all four saved prediction tracks. During 7.85 of projection's 9.89 s of decoded quality errors, the reference major template still outscored its same-root minor counterpart. During the remaining 2.04 s, over A7 and D7 references, the minor template scored higher. The mean margin over these errors was negative (−0.00591), so positive-margin duration alone does not determine the preferred sequence. The raw prediction over all 24 templates was correct for 5.55 s within these errors. These checks give calibration priority; they do not identify the source of minor-third activations or measure played-note amplitudes.
+Shared λ = 4 introduced interior quality-error rates of 5.02%, 2.58% and 2.30% for Long STFT, projection and NNLS. Synthetic calibration removed them. For projection, labelled quality-change recall increased from 35.40% to 69.05%, with 99.27% precision after calibration. Matching requires the correct ordered labels within 100 ms, unlike the label-independent guitar boundary metric. Full-duration calibrated quality errors remained at 2.30%, 2.10% and 2.10%, outside the defined interiors.
 
-The next experiments will proceed in three steps:
+[Raw, shared and calibrated error curves](results/controlled_study/figures) and [full-duration curves](results/controlled_study/figures_all) retain both qualities and timbres. The [results guide](results/controlled_study/README.md) links all per-sequence, paired, register and source-bank analyses. A lower same-root quality-error rate alone can be misleading when errors move to another root. The controlled result supports examining seventh-aware templates next; it does not identify the cause of the guitar case or establish transfer to new pieces.
 
-1. **Ideal features.** Calculate template margins and competing roots from known pitch-class activations, analysing major and minor conditions separately. Record all templates within an absolute score tolerance of 1e-12 of the maximum. Keep the deterministic single-label error rate, and report ties and reference-label membership in the maximizing set separately, so tie-breaking choices are identifiable.
-2. **Paired audio.** Hold root and fifth amplitudes at 1, vary third amplitude over {1, 0.5, 0.25}, and set minor-seventh amplitude to either 0 or 1. Use unit-RMS sinusoids and harmonic complexes with six partials weighted by inverse harmonic number. Within each root, register and timbre condition, pairs will share component waveforms, onsets, duration and envelopes. Whole-clip RMS rescaling will serve only as a gain-invariance check, because frame normalization removes uniform gain in the ideal calculation.
-3. **Raw and calibrated decoding.** The synthetic study will use its own development and confirmation sequences with root and same-root quality changes. The GuitarSet development annotations contain no same-root quality changes at contiguous scoreable chord boundaries. Select each representation's penalty by duration-weighted chord accuracy on the synthetic development sequences and freeze it for confirmation. Variants of a source sound will stay in one split. Compare raw, shared-penalty and calibrated predictions to assess false switches and missed changes.
+## Running and listening
 
-The main result will be curves of the correct-versus-opposite quality score margin at the reference root and chord-error rates against third strength, with and without the seventh. Root errors and same-root quality errors will be reported separately for major and minor references. If GuitarSet calibration removes the observed fast-IDMT gap, follow-up work will focus on score scaling and temporal weighting. In the synthetic study, deviations from ideal margins would motivate inspection of audio features, while persistent root competition would motivate a template revision. Seventh-aware templates and a frozen recent model remain conditional extensions. Confirmation on real guitar will require new pieces.
-
-The [recent literature review](docs/research/recent_chord_literature_2026-11-15/review.md), [paired error analysis](docs/research/root_questions_2026-11-13/report_design.md) and [annotation diagnostics](docs/research/root_questions_2026-11-13/annotation_check.json) document the evidence behind this plan. The four-page report presents the main findings; full recording-level results remain in the repository.
-
-## Running the code
-
-Use Python 3.13; the saved runs used 3.13.13. First follow the [GuitarSet download and extraction steps](docs/resources.md#guitarset), then run these commands from the repository root. `prepare` reads the downloaded files and writes the recording split.
+Use Python 3.13; saved runs use 3.13.13. Install the locked environment, then run tests:
 
 ```bash
 python3.13 -m venv .venv
 .venv/bin/python -m pip install -r requirements-lock.txt
-.venv/bin/python -m chordrec prepare
-.venv/bin/python -m ipykernel install --sys-prefix --name chordrec --display-name "Chord recognition (.venv)"
-.venv/bin/python -m chordrec run --config configs/frozen.json --split development --performer 00 --output results/dev_repeat
 .venv/bin/python -m pytest -q
 ```
 
-GuitarSet audio stays under `docs/datasets/GuitarSet/`. The [IDMT reproduction guide](docs/research/root_optimization/fast_validation/README.md) provides separate download and evaluation commands for the fast-tempo comparison. Open the notebook with the project’s `.venv` Python kernel (registered above as **Chord recognition (.venv)**) for playback, chord plots, and CSV inspection. A [standalone player](results/test_frozen/examples/00_BN3-119-G_comp/playback.html) provides a clickable timeline. The test set has now been used; subsequent method changes need fresh held-out material for a new generalization claim.
+The [projection player](results/root_optimization/demo_projection/playback.html) compares saved guitar predictions, supports timeline seeking and interval playback, and has a [CSV export](results/root_optimization/demo_projection/prediction.csv). The [synthetic player](results/controlled_study/demo/playback.html) presents matched seventh-absent/present audio under raw, shared and calibrated decoding. Download the HTML and open it in a browser; audio is embedded. GitHub displays the source. The [notebook](notebooks/listen.ipynb) retains the original frozen comparison.
 
-The [note-projection player](results/root_optimization/demo_projection/playback.html) compares the baseline and candidate on a development example, where projection corrects an opening C-major interval labelled E minor by Long STFT. Its [preview](results/root_optimization/demo_projection/browser_preview.png) shows the playback controls; the separate [CSV output](results/root_optimization/demo_projection/prediction.csv) records interval starts, ends and labels. Download either player HTML file and open it in a browser; the audio is embedded. GitHub displays the HTML source. To process another file and export its chord intervals:
+For a new audio file:
 
 ```bash
 .venv/bin/python -m chordrec.note_predict --audio path/to/audio.wav --config configs/note_projection.json --output results/my_audio
 ```
 
-Use `configs/note_nnls.json` for NNLS. Choose a new output directory; it will contain `prediction.csv`, the configuration, input hashes and timing.
+Use `configs/note_nnls.json` for NNLS. Output includes timed labels, configuration, hashes and timing. Original GuitarSet and IDMT reproduction steps are in [resources](docs/resources.md) and the [fast-set guide](docs/research/root_optimization/fast_validation/README.md). The used test sets remain descriptive evidence; new generalization claims require fresh recordings.
+
+The synthetic experiment needs no external audio. Use a new output and cache directory:
+
+```bash
+.venv/bin/python -m chordrec.controlled prepare --output results/controlled_repeat
+.venv/bin/python -m chordrec.controlled development --output results/controlled_repeat --cache /tmp/chord-repeat-cache
+.venv/bin/python -m chordrec.controlled confirmation --output results/controlled_repeat --cache /tmp/chord-repeat-cache
+.venv/bin/python -m chordrec.controlled_figures --results results/controlled_repeat --output results/controlled_repeat/figures
+.venv/bin/python -m chordrec.controlled_demo --study results/controlled_repeat
+```
+
+The stages check frozen source, configuration and development evidence before confirmation. [Report build instructions](report/BUILD.md) produce the final PDF.
 
 ## Related work
 
-Reviews describe chord recognition through spectral features, chord models and temporal context [1, 2, 3]. Vocabulary reduction and annotation differences affect what counts as a correct label [4, 5]. These issues matter here because seventh chords retain additional notes in the audio even when evaluation reduces their labels to major or minor.
+Reviews organize chord recognition around spectral representations, chord models and temporal context [1–3]. Vocabulary reduction and annotation differences affect what counts as a correct label [4, 5]; seventh tones remain in the audio even when evaluation reduces the target to a triad.
 
-Mauch and Dixon [9] estimate note activations with harmonic profiles and NNLS; reassigned spectra [10] and learned chroma [11] offer other pitch representations. Ding et al. [6] revisit a learned two-stage system and compare estimated pitches with score-derived inputs. Their experiments motivate checking both the representation and its interpretation. ChordFormer [7] predicts structured chord components and examines quality confusions with a correct root. Poltronieri et al. [8] use component predictions and consonance-based training-label smoothing; one ablation improves root accuracy while reducing major/minor accuracy. The proposed experiment changes the audio while keeping its reduced target label fixed.
+Mauch and Dixon [9] use harmonic note profiles and NNLS. Reassigned spectra [10] and learned chroma [11] offer other representations. Ding et al. [6] compare estimated pitches with score-derived inputs in a learned two-stage recognizer. The present ideal control provides a diagnostic comparison with fixed templates. ChordFormer [7] examines quality confusions at correct roots, and a component-prediction ablation in Poltronieri et al. [8] improves root accuracy while reducing major/minor accuracy. These studies motivate separate root and quality analyses.
 
-Suitable switching penalties depend on the acoustic model [12]. Duration modelling [13] and event-based prediction [14] address sequence structure more explicitly, motivating comparison of raw predictions and calibrated decoding. Phan et al. [15] release weights for a pseudo-labeling and distillation model, offering a possible later comparison beyond the current templates.
+Suitable switching penalties depend on the acoustic model [12]. Duration modelling [13] and event-based prediction [14] address temporal structure more explicitly. Phan et al. [15] provide a released model for a possible later comparison. The [literature review](docs/research/recent_chord_literature_2026-11-15/review.md) records reading depth and applicability; these methods were not run as new baselines here.
 
 ## Christopher Xu
 
-The solo project covers the audio pipeline, fusion and note representations, evaluation, and report. The following objectives and indicators are retained from the original proposal.
+The solo project covers implementation, evaluation, demonstrations and writing. The original objectives and indicators are retained below.
 
 - Objective 1: Build a functional multi-resolution chord recognizer.
-  - PI1 (basic): Load aligned audio and annotations and produce single-window chord predictions.
-  - PI2 (basic): Extract aligned short-window, long-window, and CQT chroma.
-  - PI3 (expected): Implement fixed and adaptive fusion with the shared decoder.
-  - PI4 (expected): Provide playback, a chord timeline, and timestamped CSV export.
-  - PI5 (advanced): Compare reassigned chroma with the main front ends.
-
+  - PI1 (basic): Load aligned audio and annotations and produce single-window predictions. **Done.**
+  - PI2 (basic): Extract aligned short-window, long-window and CQT chroma. **Done.**
+  - PI3 (expected): Implement fixed and adaptive fusion with the shared decoder. **Done.**
+  - PI4 (expected): Provide playback, a chord timeline and timestamped CSV export. **Done.**
+  - PI5 (advanced): Compare reassigned chroma with the main front ends. **Not implemented.**
 - Objective 2: Evaluate the recognition methods and explain their differences.
-  - PI1 (basic): Save the recording split, settings, and software versions.
-  - PI2 (basic): Calculate duration accuracy, annotation coverage, and boundary metrics.
-  - PI3 (expected): Compare test results and full runtime by recording, with examples of improved and worsened predictions.
-  - PI4 (expected): Complete the related work, results, and discussion in the README and final report.
-  - PI5 (advanced): Estimate uncertainty by bootstrapping whole test songs.
+  - PI1 (basic): Save the recording split, settings and software versions. **Done.**
+  - PI2 (basic): Calculate duration accuracy, annotation coverage and boundary metrics. **Done.**
+  - PI3 (expected): Compare accuracy and full runtime by recording, including improved and worsened examples. **Done.**
+  - PI4 (expected): Complete related work, results and discussion in the README and final report. **Done.**
+  - PI5 (advanced): Estimate uncertainty by bootstrapping independent test songs. **Not implemented; the existing split does not supply independent songs.**
 
-O1 PI1–PI4 and O2 PI1–PI3 are complete. O2 PI4 is complete for the current README and progress report; the final report remains to be written. The [split](configs/guitarset_split.json), [frozen settings](configs/frozen.json) and [software versions](requirements-lock.txt) support O2 PI1. Both advanced indicators remain open. The original song-level bootstrap goal needs a dataset with independent songs; the present test split contains one progression family.
+## Final goals and milestones
 
-### Completed milestones
+The **basic goal** is complete: a reproducible recognizer, saved comparisons and playable outputs. The **expected goal** is complete: GuitarSet-only decoder calibration, exploratory IDMT reassessment, ideal-feature analysis, paired synthetic confirmation, margin/error curves and final reporting. Seventh-aware templates and a frozen recent model remain **advanced extensions**, requiring new confirmation material.
 
-| Dates | Work |
+| Dates | Completed work |
 |---|---|
-| Nov. 7 | Completed the pipeline, development selection, frozen test comparison, and report draft. |
-| Nov. 9 | Completed error analysis, note-profile experiments, and the isolated-chord comparison. |
-| Nov. 10 | Completed the frozen fast-tempo comparison and updated the report. |
-| Nov. 11–13 | Completed the literature follow-up, paired error analysis, annotation checks and revised report. |
-| Nov. 15–16 | Updated the recent literature review and focused the research question on seventh tones and third strength. |
-
-## Remaining work
-
-These goals extend the original proposal:
-
-- **Basic:** retain the reproducible recognizer, saved comparisons and playback demonstration.
-- **Expected:** complete the paired seventh-tone experiment, decoder calibration and error analysis.
-- **Advanced:** investigate seventh-aware templates or a frozen recent model if the results support that direction, with confirmation on new pieces.
-
-| Working dates | Objective |
-|---|---|
-| Nov. 16–19 | Calibrate the real-recording comparison on GuitarSet; analyse ideal ties and prepare synthetic development and confirmation sequences. |
-| Nov. 20–26 | Produce paired margin and error curves, comparing raw predictions with shared-penalty and calibrated decoding. |
-| Nov. 27–Dec. 3 | Finish the final report and demonstration. |
+| Nov. 7–10 | Recognition pipeline, feature/fusion comparison, note representations and frozen fast-IDMT evaluation. |
+| Nov. 11–17 | Literature follow-up, error diagnostics, research question and progress report. |
+| Dec. 3 | Decoder calibration, controlled development/confirmation, independent result checks, demonstrations and final report. |
 
 ## References
 

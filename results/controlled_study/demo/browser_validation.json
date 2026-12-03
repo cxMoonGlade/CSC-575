@@ -1,0 +1,65 @@
+{
+  "checked_at_utc": "2026-12-03T08:36:41.157Z",
+  "browser": "156.0.8078.4",
+  "status": "passed",
+  "synthetic": {
+    "html": "results/controlled_study/demo/playback.html",
+    "sha256": "f58113aba98a896c3690a3acbb4f12bff3eaf7a0c587a2afa49910b8272bf96e",
+    "combinations": [
+      {
+        "seventh": 0,
+        "decoder": "raw",
+        "saved_intervals_rendered": 34
+      },
+      {
+        "seventh": 0,
+        "decoder": "shared",
+        "saved_intervals_rendered": 26
+      },
+      {
+        "seventh": 0,
+        "decoder": "calibrated",
+        "saved_intervals_rendered": 34
+      },
+      {
+        "seventh": 1,
+        "decoder": "raw",
+        "saved_intervals_rendered": 65
+      },
+      {
+        "seventh": 1,
+        "decoder": "shared",
+        "saved_intervals_rendered": 21
+      },
+      {
+        "seventh": 1,
+        "decoder": "calibrated",
+        "saved_intervals_rendered": 49
+      }
+    ],
+    "interval_stop_seconds": 0.3,
+    "seek_requested_seconds": 4,
+    "seek_observed_seconds": 3.992645,
+    "invalid_interval_rejected": true,
+    "raf": {
+      "pending": 0,
+      "max": 1
+    }
+  },
+  "existing_real_player": {
+    "html": "results/root_optimization/demo_projection/playback.html",
+    "sha256": "f59f643a07e6d98a6ae48fa206cdf49dac274f0a272c9c203074e87db3f460fe",
+    "duration": 29.688390022675737,
+    "tracks": [
+      "Reference",
+      "Long STFT",
+      "Note projection"
+    ],
+    "interval_stop_seconds": 0.3,
+    "seek_requested_seconds": 14.844195011337868,
+    "seek_observed_seconds": 14.830144,
+    "saved_payload_unchanged": true
+  },
+  "page_errors": [],
+  "audio_content_listened_to": false
+}

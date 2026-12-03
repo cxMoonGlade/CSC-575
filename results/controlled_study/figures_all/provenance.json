@@ -1,0 +1,37 @@
+{
+  "generated_at_utc": "2026-12-03T08:32:34.249950+00:00",
+  "region": "all",
+  "compact_margins": false,
+  "input_sha256": "f2718e0d42a61af928d7fe41ebfd3bb91b6c04b4ecddaa5ad2b6e89b60e98167",
+  "source_sha256": "98fa787475aafa8117f4353b6892fc948869e208b6b8d94bb6ec19080fa5b6e5",
+  "completion_sha256": "f0aa40de9363624d316f37c2ca711e175c65ac4bd59b424ce327984c18119f6c",
+  "calibrated_penalties": {
+    "ideal": 0.25,
+    "long": 0.0,
+    "projection": 0.25,
+    "nnls": 0.25
+  },
+  "calibration_development_banks": [
+    0,
+    1
+  ],
+  "outputs": {
+    "margins_plot_data.csv": "4c8ed3a3dbb8b9fd7aaa8e7d76ae72abdf04839526cfa8306fa3d4b0bebce25d",
+    "pooled_error_table.csv": "17ff5c1e01b51c002a44e9cc719211f2dd6b82201bc016e305312a36b90b9749",
+    "same_root_margins.pdf": "94534d3d4e9a1fe8ed03cd5813e8099ba853afe14ef2435807c72d239a60b700",
+    "same_root_margins.png": "2deeed4a919e5df09613732b32538f16eec00ae79423656c8a6240d71ce55fae",
+    "seventh_effects_harmonic.pdf": "10fdeed812d4e29f68394e2048515847704317584fe2d0308151ccfa5cb408dc",
+    "seventh_effects_harmonic.png": "a9ca5ed16e11d99c9eb70600c2a501f3fe8bbc82da9e28a1496783206c612c98",
+    "seventh_effects_plot_data.csv": "899d96297afd1a644e7c4009fcf349bf75931a8fccadcb581ee5671e77cc33dd",
+    "seventh_effects_sine.pdf": "1e111262f6e5270fa6612abd0104108a598a22828daaffae39eb29b9ffca6335",
+    "seventh_effects_sine.png": "4493d7123f832a163cad6d433e7416b206f487dc1477823c8a5a3e70278d7e21"
+  },
+  "margin": "Duration-weighted reference-template score minus the opposite-quality score at the same root; acoustic margins are plotted once.",
+  "error_contrast": "Error rate with a seventh minus the paired triad rate, in percentage points; positive values mean more errors.",
+  "error_table": "Duration-weighted pooling over both timbres and all third strengths; major and minor references remain separate.",
+  "root_error": "Wrong-root and N predictions on chord-reference time.",
+  "quality_error": "Opposite-quality predictions at the reference root.",
+  "ideal": "Sparse intended note strengths form an algebraic reference; harmonic audio also contains partials.",
+  "uncertainty": "Descriptive factorial aggregates; no frame-level confidence intervals.",
+  "command": ".venv/bin/python -m chordrec.controlled_figures --results results/controlled_study --output results/controlled_study/figures_all --region all"
+}

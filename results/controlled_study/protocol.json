@@ -1,0 +1,34 @@
+{
+  "frozen_at_utc": "2026-12-03T08:06:29.151103+00:00",
+  "design_sha256": "3bade5781fd1e2ef7bdc94d101a945c707f4a99fc45a3785dc857e56d16df456",
+  "configuration_sha256": "f8686cdedd8b830e5cff9572767cdcce1ea0645f046a1e0d6f3c20ca30d43320",
+  "manifest_sha256": "01c42965aa68e5d8a434c16ea6fa55e3d8027fd86deeac0df8ce63d250bb297f",
+  "sources": {
+    "chordrec/controlled.py": "e8dad7c605326e10e94b54c899de200fa48c09a69735c5f0e90211b5e0ca3d2d",
+    "chordrec/controlled_metrics.py": "660f25ab5bc0749ea4ae6be7d1a295c407bc22e3a9de6fff79e6c7fd7c3eb651",
+    "chordrec/synthetic.py": "800cad9218c3c218512794700b102df0730fc01452f83038ae0c5f0fa736147c",
+    "chordrec/audio.py": "9036fce85a17ab723b7e10b9b148a9d93c04315da341bc92f211013e07f9bf35",
+    "chordrec/model.py": "b8cbface3a4e2156b5f82e0874df7f11a6dcb47e015b3713917e854f2f54d844",
+    "chordrec/harmonic.py": "ed00fa91a67328b6f1cb1b94623dd0c276cf9835149ec927ff32c5d1a3ced9ad",
+    "chordrec/projection.py": "456ba0e947aad670c0d5cbccb29bdb4547bc2c97ad8648f8cea7d7468733c1ea",
+    "chordrec/evaluate.py": "c601b0a9f75560f71ddda3c3ae373161fcad4af2ac138b092c633fc22495cdd8",
+    "chordrec/data.py": "b80759287094851bd618b322a79ea6ca1396411a8f96b621381012ad2866d880",
+    "chordrec/run.py": "7abe73e233a51a13f1204e13f655879f6cb07ea6089caaad98afbf82eb7acaed"
+  },
+  "sequences": 2592,
+  "audio_seconds_per_sequence": 8.0,
+  "development_sequences": 864,
+  "confirmation_sequences": 1728,
+  "ideal_control": "Piecewise-constant note strengths with unit RMS for silence gating; a separate algebraic reference, not predicted audio chroma.",
+  "timing_scope": "Stage costs include generation, extraction, cache access, decoding and scoring. Cached costs are not full-inference benchmark timings.",
+  "environment": {
+    "python": "3.13.13",
+    "platform": "Linux-6.17.0-1030-oem-x86_64-with-glibc2.39",
+    "packages": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "librosa": "0.11.0",
+      "soundfile": "0.14.0"
+    }
+  }
+}
