@@ -15,12 +15,24 @@ os.environ.pop("LIBROSA_CACHE_DIR", None)
 
 from .data import load_reference
 from .diagnostic_player import write_diagnostic_player
-from .evaluate import evaluate
-from .isolated_compare import predict
-from .run import ROOT, read_intervals, save_intervals, save_json
+from .evaluate import evaluate, prediction_intervals
+from .harmonic import extract_harmonic_features
+from .model import LABELS, decode
+from .projection import extract_projected_features
+from .run import ROOT, save_intervals, save_json
 
-METHODS = {"note_projection": ("projection", "Note projection"),
-           "note_nnls": ("harmonic", "Note NNLS")}
+METHODS = {"note_projection": "Note projection", "note_nnls": "Note NNLS"}
+
+
+def _predict(audio, config):
+    started = time.perf_counter()
+    if config["method"] == "note_projection":
+        features = extract_projected_features(audio, config)
+    else:
+        features = extract_harmonic_features(audio, config, config["harmonic_decay"])
+    labels = decode(features["harmonic"], features["rms"], config)
+    intervals = prediction_intervals(features["times"], labels, features["duration"], LABELS)
+    return features, intervals, time.perf_counter() - started
 
 
 def _fingerprint(path):
@@ -42,7 +54,7 @@ def _development_record(audio):
 
 
 def predict_file(audio, config_path, output, *, player=False):
-    """Save predictions and timing; optional references are used only afterward."""
+    """Save predictions and timing before using any reference labels."""
     audio, config_path, output = Path(audio).resolve(), Path(config_path).resolve(), Path(output).resolve()
     if output.exists():
         raise FileExistsError(f"Choose a new output directory: {output}")
@@ -53,14 +65,12 @@ def predict_file(audio, config_path, output, *, player=False):
         raise ValueError("Use a frozen note_projection or note_nnls configuration")
     if config.get("harmonic_decay") != 0.0:
         raise ValueError("These frozen note front ends use harmonic_decay=0")
-    method, label = METHODS[config["method"]]
+    label = METHODS[config["method"]]
     record = _development_record(audio) if player else None
     input_fingerprint, config_fingerprint = _fingerprint(audio), _fingerprint(config_path)
 
-    started = time.perf_counter()
-    predict(audio, method, config)
-    warmup_seconds = time.perf_counter() - started
-    features, intervals, _, runtime = predict(audio, method, config)
+    _, _, warmup_seconds = _predict(audio, config)
+    features, intervals, runtime = _predict(audio, config)
     summary = {
         "completed_at_utc": datetime.now(timezone.utc).isoformat(),
         "method": config["method"], "method_label": label, "decoder": "viterbi",
@@ -69,7 +79,7 @@ def predict_file(audio, config_path, output, *, player=False):
         "tuning": features["tuning"], "prediction_intervals": len(intervals),
         "runtime_seconds": runtime, "warmup_seconds": warmup_seconds,
         "realtime_factor": runtime / features["duration"],
-        "runtime_definition": "CPU wall time from audio loading through decoded interval construction, including resampling, tuning, RMS, STFT, dictionary and note features. Imports, the separate warm-up pass, raw diagnostics, hashing, file output and playback generation are excluded. No feature cache is used; the OS disk cache is not cleared.",
+        "runtime_definition": "CPU wall time from audio loading through decoded interval construction, including resampling, tuning, RMS, STFT, dictionary and note features. The timing excludes imports, warm-up, hashing, file output and playback generation. Each pass recomputes features. The OS disk cache may be warm.",
         "thread_settings": {key: os.environ.get(key) for key in
                             ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS")},
     }
@@ -82,13 +92,8 @@ def predict_file(audio, config_path, output, *, player=False):
         reference = [(max(0.0, a), min(features["duration"], b), chord)
                      for a, b, chord in reference if min(features["duration"], b) > max(0.0, a)]
         save_intervals(output / "reference.csv", reference)
-        tracks = {}
-        baseline_path = ROOT / "results/dev_frozen/predictions" / record["id"] / "long_viterbi.csv"
-        if baseline_path.is_file():
-            tracks["Long STFT"] = read_intervals(baseline_path)
-        tracks[label] = intervals
         player_summary = write_diagnostic_player(
-            output / "playback.html", audio, f"{record['id']}: development example", reference, tracks,
+            output / "playback.html", audio, f"{record['id']}: development example", reference, {label: intervals},
             dataset="guitarset", context="Development example with performed reference labels. Predictions use the frozen configuration.",
             focus_intervals=[(0.0, min(features["duration"], 10.0))],
         )

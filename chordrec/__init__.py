@@ -1,1 +1,1 @@
-"""Multi-resolution template-based chord recognition."""
+"""Guitar chord recognition with templates, neural scores and sequence decoding."""

@@ -1,7 +1,6 @@
 """Check saved CLI predictions and guards before recognition starts."""
 import hashlib
 import json
-from pathlib import Path
 import subprocess
 import sys
 
@@ -9,15 +8,15 @@ import numpy as np
 import pytest
 import soundfile as sf
 
-from chordrec.isolated_compare import predict
 from chordrec.note_predict import predict_file
 from chordrec.run import ROOT, read_intervals
 
 
 @pytest.mark.parametrize("method", ["note_projection", "note_nnls"])
-def test_cli_matches_shared_predictor(tmp_path, method):
+def test_cli_recognizes_c_major_and_exports_intervals(tmp_path, method):
     path = tmp_path / "tone.wav"
-    y = .2*np.sin(2*np.pi*261.63*np.arange(22050)/22050)
+    times = np.arange(22050) / 22050
+    y = sum(.2 * np.sin(2 * np.pi * f * times) for f in (261.63, 329.63, 392.0))
     sf.write(path, y, 22050)
     config_path = ROOT / "configs" / f"{method}.json"
     config = json.loads(config_path.read_text())
@@ -27,8 +26,7 @@ def test_cli_matches_shared_predictor(tmp_path, method):
                                cwd=ROOT, capture_output=True, text=True, check=True)
     printed = json.loads(completed.stdout)
     summary = json.loads((output / "summary.json").read_text())
-    _, expected, _, _ = predict(path, "projection" if method == "note_projection" else "harmonic", config)
-    assert read_intervals(output / "prediction.csv") == expected
+    assert read_intervals(output / "prediction.csv") == [(0.0, 1.0, "C:maj")]
     assert summary["method"] == printed["method"] == method
     assert summary["input"]["sha256"] == hashlib.sha256(path.read_bytes()).hexdigest()
     assert summary["config"] == config

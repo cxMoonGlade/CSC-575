@@ -1,0 +1,59 @@
+{
+  "artifacts": {
+    "results/whole_change/structured_sequence_output_audit/input_hashes.json": "cac028a5b1f908787ff2955af8807228dfa18ccfe877de6d2ea4821599fd307f",
+    "results/whole_change/structured_sequence_output_audit/recomputed_summary.json": "494f438af4e00a2e9e6b5e716ea55f83da7bcaf5e81e22aa88188604f97434f2"
+  },
+  "complete_goal_by_method": {
+    "E_P_sequence": false,
+    "E_sequence": false
+  },
+  "conditional_audit_run_sha256": "5705db8deadc1477e3b81502747a76792067f42c12493a1dc3b476ecd4350d2f",
+  "continuous_metric_atol": 1e-09,
+  "exact_baseline_assignments": true,
+  "formal_tests": {
+    "artifacts": {
+      "results/whole_change/structured_sequence_output_audit_pre_execution_tests/junit.xml": "2917bbda21d5ed9a9fd143aeeb667fbc57a70483e64f6db015e448e5e8fde460",
+      "results/whole_change/structured_sequence_output_audit_pre_execution_tests/pytest.log": "82bc86ac28a5391c3013e272798fff16d47f218911ae17ecd2b0412493a70a97"
+    },
+    "errors": 0,
+    "exit_status": 0,
+    "failures": 0,
+    "passed": 11,
+    "skipped": 0,
+    "sources": {
+      "docs/research/whole_change_2026-12-08/structured_sequence_output_audit.py": "3441f1840635bf1ec516945bb429ea85c08f795b4543b4214e1d783f47282802",
+      "docs/research/whole_change_2026-12-08/whole_action_targets_audit.py": "f0aa5bfc04c42073bcd28857d4e933c79e7647974a1a3414f39895c3db7791d3",
+      "tests/test_structured_sequence_output_audit.py": "bb16947bddf1d9fccb0ea89130409578a01c16573a6d957d80ab202fa95ecb5a"
+    },
+    "sources_unchanged": true,
+    "status": "passed",
+    "wall_seconds": 0.5572243481874466
+  },
+  "full_output_process": {
+    "elapsed_seconds": 2.6,
+    "exit_status": 0,
+    "max_rss_kib": 193500,
+    "system_seconds": 0.16,
+    "user_seconds": 5.13
+  },
+  "groups": 145,
+  "identity_or_decision_tolerance": 0.0,
+  "joint_candidate_passes": false,
+  "max_continuous_metric_difference": 0.0,
+  "method_rows": 1254,
+  "producer_phase_seconds_nested": {
+    "internal_seconds_before_marker": 2.095042211934924,
+    "record_write_seconds_nested": 0.25796662271022797,
+    "reference_read_seconds_nested": 0.07925922982394695,
+    "scope": "Cached complete-output evaluation only; external process time is recorded separately.",
+    "scoring_seconds_nested": 0.31139034777879715,
+    "validation_seconds_nested": 1.0529946126043797
+  },
+  "records": 418,
+  "scope": "Canonical interval/matcher recomputation and independent identity traces/aggregation only. No optimizer, feature extraction, target repair or MAP recomputation.",
+  "source_sha256": "3441f1840635bf1ec516945bb429ea85c08f795b4543b4214e1d783f47282802",
+  "status": "passed",
+  "study_freeze_sha256": "685c05f58740f6768210aa62086bb3fd5e31fc5b9e98be1a07f7321fd4d08f3c",
+  "verified_files": 3891,
+  "wall_seconds_before_final_write": 4.508889744058251
+}

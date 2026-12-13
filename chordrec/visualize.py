@@ -8,6 +8,7 @@ import numpy as np
 
 from .audio import extract_features
 from .data import load_reference, reduce_label
+from .diagnostic_player import write_diagnostic_player
 from .model import LABELS, combine_features
 
 
@@ -56,6 +57,10 @@ def make_example(output, record, config, root):
     for ext in ("png", "pdf"):
         fig.savefig(destination / f"timeline.{ext}", dpi=160)
     plt.close(fig)
-    from .demo import write_player
-    write_player(destination / "playback.html", root / record["audio"], record["id"], tracks, duration,
-                 split=record["split"], annotation=config["annotation"])
+    # Rounding in a JAMS file can place the final boundary beyond the last sample.
+    reference = [(a, min(b, duration), label) for a, b, label in reference if a < duration]
+    write_diagnostic_player(
+        destination / "playback.html", root / record["audio"], record["id"],
+        reference, dict(tracks[1:]), dataset="guitarset",
+        context=f"{record['split'].capitalize()} example with {config['annotation']} labels.",
+    )

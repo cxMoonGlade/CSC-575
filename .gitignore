@@ -10,22 +10,18 @@ docs/datasets/
 docs/code/
 docs/papers/
 docs/research/papers/
-results/**/features.npz
-results/**/audio.wav
-experiments/optimization_v2/cache/
 
-experiments/optimization_v2/runs/
-
-experiments/optimization_v2/data/
-
-experiments/optimization_v2/baseline.json
-
-# Report build logs and auxiliary files; keep the PDF, figures and bibliography.
+# Report build intermediates.
 report/*.aux
 report/*.log
 report/*.blg
+report/*.bbl
 report/*.out
 report/*.toc
 report/*.fls
 report/*.fdb_latexmk
 report/*.synctex.gz
+
+# Raw runs stay local. Git retains the selected report inputs and demos.
+/results/
+/runs/

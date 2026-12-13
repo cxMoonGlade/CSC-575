@@ -1,9 +1,7 @@
 """Inspect saved chord predictions with audio and reference coverage."""
 from __future__ import annotations
 
-import argparse
 import base64
-import csv
 import html
 import json
 import math
@@ -30,13 +28,6 @@ ATTRIBUTIONS = {
         'nc_note': 'N denotes the no-chord class. Unsupported reference labels and unannotated audio are excluded from scoring.',
     },
 }
-
-
-def load_intervals(path):
-    """Read the interval CSV files written by the experiment runners."""
-    with Path(path).open(newline='') as source:
-        return [(float(row['start']), float(row['end']), row['label'])
-                for row in csv.DictReader(source)]
 
 
 def _validated(intervals, duration):
@@ -208,25 +199,3 @@ document.getElementById('whole').onclick=()=>{clipEnd=null;draw('detail',[0,data
 audio.addEventListener('error',()=>{message.textContent='The browser could not decode the embedded WAV file.';});
 draw('overview',[0,data.duration]);choose(0);
 </script></body></html>'''
-
-
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--audio', type=Path, required=True)
-    parser.add_argument('--reference', type=Path, required=True)
-    parser.add_argument('--prediction', type=Path, required=True)
-    parser.add_argument('--prediction-name', default='Long 8192')
-    parser.add_argument('--recording', required=True)
-    parser.add_argument('--dataset', choices=sorted(ATTRIBUTIONS), required=True)
-    parser.add_argument('--context', default='Saved predictions for error inspection.')
-    parser.add_argument('--focus', type=float, nargs=2, action='append')
-    parser.add_argument('--output', type=Path, required=True)
-    args = parser.parse_args()
-    result = write_diagnostic_player(args.output, args.audio, args.recording,
-             load_intervals(args.reference), {args.prediction_name: load_intervals(args.prediction)},
-             dataset=args.dataset, context=args.context, focus_intervals=args.focus)
-    print(json.dumps(result, indent=2))
-
-
-if __name__ == '__main__':
-    main()

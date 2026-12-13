@@ -1,0 +1,43 @@
+{
+  "frozen_at_utc": "2026-12-03T09:42:11.856580+00:00",
+  "sources": {
+    "chordrec/controlled.py": "e8dad7c605326e10e94b54c899de200fa48c09a69735c5f0e90211b5e0ca3d2d",
+    "chordrec/controlled_metrics.py": "660f25ab5bc0749ea4ae6be7d1a295c407bc22e3a9de6fff79e6c7fd7c3eb651",
+    "chordrec/synthetic.py": "800cad9218c3c218512794700b102df0730fc01452f83038ae0c5f0fa736147c",
+    "chordrec/audio.py": "9036fce85a17ab723b7e10b9b148a9d93c04315da341bc92f211013e07f9bf35",
+    "chordrec/model.py": "b8cbface3a4e2156b5f82e0874df7f11a6dcb47e015b3713917e854f2f54d844",
+    "chordrec/harmonic.py": "ed00fa91a67328b6f1cb1b94623dd0c276cf9835149ec927ff32c5d1a3ced9ad",
+    "chordrec/projection.py": "456ba0e947aad670c0d5cbccb29bdb4547bc2c97ad8648f8cea7d7468733c1ea",
+    "chordrec/evaluate.py": "c601b0a9f75560f71ddda3c3ae373161fcad4af2ac138b092c633fc22495cdd8",
+    "chordrec/data.py": "b80759287094851bd618b322a79ea6ca1396411a8f96b621381012ad2866d880",
+    "chordrec/run.py": "7abe73e233a51a13f1204e13f655879f6cb07ea6089caaad98afbf82eb7acaed",
+    "chordrec/seventh_templates.py": "4915d51960f21cfbd348b7f657c9732af74b03d23d1b88e667c8763cf8939144",
+    "chordrec/seventh_study.py": "a3cdccf0fd9af09abc676bcf49e155c91180605e0451d115504efa30a94448a5"
+  },
+  "inputs": {
+    "design.json": "49297ae31749d4c3161b2c78075f0ecba10a74070dc1627161914578d93b28d8",
+    "configuration.json": "f8686cdedd8b830e5cff9572767cdcce1ea0645f046a1e0d6f3c20ca30d43320",
+    "manifest.json": "476c83e63f85792aaedd0f4e57b8f7f72346cc4b3171086ebdb99939b780ecdb"
+  },
+  "original_protocol_sha256": "fbe1ce8820a4ad255841a02dc11008a269b367a293f82189b00299972704d17d",
+  "development_banks": [
+    0,
+    1
+  ],
+  "prior_confirmation_banks_excluded": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "models": "Fixed triads versus max-pooled triad/dominant7/minor7 templates; projection front end unchanged.",
+  "selection": "Each mode selects the original fixed penalty grid by pooled accuracy on the old 864 development sequences; near ties choose smaller lambda.",
+  "acceptance": "Primary calibrated full-duration accuracy increases and seventh-present interior root error decreases; triad-only interior root error and overall interior quality error each regress by at most 0.5 percentage points.",
+  "stress": "Separate report-only strength/voicing stress and major-sixth foils; no parameter revision after either confirmation stage.",
+  "scope": "A bounded template ablation. New phases and envelopes confirm this synthesis family, not real-guitar generalization. Existing default remains unchanged.",
+  "counts": {
+    "primary": 1728,
+    "stress": 1152,
+    "sixth": 288
+  }
+}
