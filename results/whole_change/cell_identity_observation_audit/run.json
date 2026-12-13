@@ -1,0 +1,91 @@
+{
+  "costs": {
+    "audit_internal_seconds_before_output": 21.233585380017757,
+    "audit_peak_rss_kib": 808356,
+    "core_stages": {
+      "attach_targets": {
+        "console_log": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity_attach_targets.log",
+        "elapsed_seconds": 4.31,
+        "exit_status": 0,
+        "max_rss_kib": 1081260,
+        "system_seconds": 1.04,
+        "timer": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity_attach_targets_time.txt",
+        "user_seconds": 6.61
+      },
+      "extract": {
+        "console_log": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity_extract.log",
+        "elapsed_seconds": 193.21,
+        "exit_status": 0,
+        "max_rss_kib": 1743828,
+        "system_seconds": 9.62,
+        "timer": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity_extract_time.txt",
+        "user_seconds": 181.52
+      },
+      "observe": {
+        "console_log": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity_observe.log",
+        "elapsed_seconds": 38.71,
+        "exit_status": 0,
+        "max_rss_kib": 322668,
+        "system_seconds": 4.91,
+        "timer": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity_observe_time.txt",
+        "user_seconds": 37.02
+      },
+      "prepare": {
+        "console_log": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity_prepare.log",
+        "elapsed_seconds": 1.01,
+        "exit_status": 0,
+        "max_rss_kib": 115076,
+        "system_seconds": 0.18,
+        "timer": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity_prepare_time.txt",
+        "user_seconds": 3.6
+      }
+    },
+    "core_wall_seconds": 237.24,
+    "nested_metadata": {
+      "extraction": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity/extraction_complete.json",
+      "observation": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity/observations_complete.json",
+      "target": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity/target_complete.json"
+    },
+    "pre_execution_test_record": "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/cell_identity_pre_execution_tests.json",
+    "scope": "Four completed stages only; nested phases, pre-execution tests and this audit are not added to core wall. External audit GNU timer is separate."
+  },
+  "events": 38567,
+  "groups": 145,
+  "manifest_sha256": "b9a8090945a7f45ef35e3e0c20875d70359c4ab0e9eeb5266ddfc0ce4d426f26",
+  "record_count": 418,
+  "records_sha256": "ffaff29241adc2ea736f5ae48c270538e45ed989b88543a81ed29e98c007c0a8",
+  "scope": {
+    "all_feature_payload_hashes": true,
+    "independent_deframe": true,
+    "independent_direct_midpoint_integrals": true,
+    "independent_target_overlap_integration": true,
+    "no_fit_or_candidate_outcomes": true,
+    "no_network_or_feature_extraction": true,
+    "numerical_integral_envelope": "max(1e-10,32*eps*(nframes+2)*(integral(abs(x))+duration*max(abs(x)))/cellwidth); validation only.",
+    "original_E_S_events_CSV_exact": true,
+    "runtime_state_claims": "Bound checkpoint/source and saved per-record state hashes agree. No independent rehash of an in-memory model was possible without loading it.",
+    "shared_reference_normalizer": "chordrec.evaluate._normalize"
+  },
+  "source_sha256": "228fc4b2c48500da48913d8410b0023246d2c2a6be3a245efce4a141b801fe3a",
+  "status": "passed",
+  "storage": {
+    "features": {
+      "artifacts": 4181,
+      "bytes": 17114978731
+    },
+    "observations": {
+      "artifacts": 836,
+      "bytes": 483588113
+    },
+    "targets": {
+      "artifacts": 6,
+      "bytes": 493432532
+    }
+  },
+  "study_absolute": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity",
+  "study_freeze_sha256": "c8fd12804d13b0132a76b3d1e8f13cbcebd2d835f95ceb15fd345e95ce509051",
+  "target_complete_sha256": "7bf023fff6679488cc6cb82373db39272a42bf15150912de398fc4c8c164f0cc",
+  "verified_hash_count": 10219,
+  "verified_hashes_sha256": "0174ba410f565fe5a6315e55cc5fb308762379218de20d26a52080dbbda6dbe1",
+  "zero_full_support_records": 26
+}

@@ -1,0 +1,615 @@
+{
+  "checked_at_utc": "2026-12-03T09:46:30.669336+00:00",
+  "auditor_sha256": "b7ec3e643c98162c88e11502fcbb5efdd06eb626d4a6d6b43211f88c810b980e",
+  "study": "/home/cx/Documents/csc475/Proj/results/seventh_extension",
+  "validation_passed": true,
+  "checks": {
+    "source:chordrec/controlled.py": true,
+    "snapshot:chordrec/controlled.py": true,
+    "source:chordrec/controlled_metrics.py": true,
+    "snapshot:chordrec/controlled_metrics.py": true,
+    "source:chordrec/synthetic.py": true,
+    "snapshot:chordrec/synthetic.py": true,
+    "source:chordrec/audio.py": true,
+    "snapshot:chordrec/audio.py": true,
+    "source:chordrec/model.py": true,
+    "snapshot:chordrec/model.py": true,
+    "source:chordrec/harmonic.py": true,
+    "snapshot:chordrec/harmonic.py": true,
+    "source:chordrec/projection.py": true,
+    "snapshot:chordrec/projection.py": true,
+    "source:chordrec/evaluate.py": true,
+    "snapshot:chordrec/evaluate.py": true,
+    "source:chordrec/data.py": true,
+    "snapshot:chordrec/data.py": true,
+    "source:chordrec/run.py": true,
+    "snapshot:chordrec/run.py": true,
+    "source:chordrec/seventh_templates.py": true,
+    "snapshot:chordrec/seventh_templates.py": true,
+    "source:chordrec/seventh_study.py": true,
+    "snapshot:chordrec/seventh_study.py": true,
+    "input:design.json": true,
+    "input:configuration.json": true,
+    "input:manifest.json": true,
+    "original_protocol": true,
+    "original_manifest": true,
+    "original_configuration": true,
+    "original_design": true,
+    "selection_protocol": true,
+    "development:development_per_sequence.csv": true,
+    "development:development_candidates.csv": true,
+    "started_selection": true,
+    "completed_selection": true,
+    "completed_protocol": true,
+    "completed_results": true,
+    "chronology": true,
+    "manifest_counts": true,
+    "protocol_counts": true,
+    "manifest_unique": true,
+    "new_seed_disjoint": true,
+    "new_bank_disjoint": true,
+    "confirmation_only": true,
+    "primary_factorial": true,
+    "stress_factorial": true,
+    "sixth_factorial": true,
+    "new_seeds": true,
+    "development_sources": true,
+    "development_grid": true,
+    "development_durations": true,
+    "candidate_grid": true,
+    "candidate_reaggregation": true,
+    "selection_candidate_copy": true,
+    "selected_penalties": true,
+    "triad_penalty_reproduction": true,
+    "row_count_and_keys": true,
+    "completed_counts": true,
+    "row_metadata": true,
+    "finite_components": true,
+    "duration_conservation": true,
+    "nonnegative_error_durations": true,
+    "no_chord_is_root_error": true,
+    "bounded_durations": true,
+    "bounded_margins": true,
+    "declared_guard": true,
+    "row_denominators": true,
+    "sequence_denominators": true,
+    "summary.csv_keys": true,
+    "summary.csv_totals": true,
+    "summary.csv_rates": true,
+    "by_condition.csv_keys": true,
+    "by_condition.csv_totals": true,
+    "by_condition.csv_rates": true,
+    "by_bank.csv_keys": true,
+    "by_bank.csv_totals": true,
+    "by_bank.csv_rates": true,
+    "transition_keys": true,
+    "transition_reference_counts": true,
+    "transition_conservation": true,
+    "cost_record_coverage": true,
+    "finite_nonnegative_costs": true
+  },
+  "failed_checks": [],
+  "artifact_hashes": {
+    "source:chordrec/controlled.py": "e8dad7c605326e10e94b54c899de200fa48c09a69735c5f0e90211b5e0ca3d2d",
+    "snapshot:chordrec/controlled.py": "e8dad7c605326e10e94b54c899de200fa48c09a69735c5f0e90211b5e0ca3d2d",
+    "source:chordrec/controlled_metrics.py": "660f25ab5bc0749ea4ae6be7d1a295c407bc22e3a9de6fff79e6c7fd7c3eb651",
+    "snapshot:chordrec/controlled_metrics.py": "660f25ab5bc0749ea4ae6be7d1a295c407bc22e3a9de6fff79e6c7fd7c3eb651",
+    "source:chordrec/synthetic.py": "800cad9218c3c218512794700b102df0730fc01452f83038ae0c5f0fa736147c",
+    "snapshot:chordrec/synthetic.py": "800cad9218c3c218512794700b102df0730fc01452f83038ae0c5f0fa736147c",
+    "source:chordrec/audio.py": "9036fce85a17ab723b7e10b9b148a9d93c04315da341bc92f211013e07f9bf35",
+    "snapshot:chordrec/audio.py": "9036fce85a17ab723b7e10b9b148a9d93c04315da341bc92f211013e07f9bf35",
+    "source:chordrec/model.py": "b8cbface3a4e2156b5f82e0874df7f11a6dcb47e015b3713917e854f2f54d844",
+    "snapshot:chordrec/model.py": "b8cbface3a4e2156b5f82e0874df7f11a6dcb47e015b3713917e854f2f54d844",
+    "source:chordrec/harmonic.py": "ed00fa91a67328b6f1cb1b94623dd0c276cf9835149ec927ff32c5d1a3ced9ad",
+    "snapshot:chordrec/harmonic.py": "ed00fa91a67328b6f1cb1b94623dd0c276cf9835149ec927ff32c5d1a3ced9ad",
+    "source:chordrec/projection.py": "456ba0e947aad670c0d5cbccb29bdb4547bc2c97ad8648f8cea7d7468733c1ea",
+    "snapshot:chordrec/projection.py": "456ba0e947aad670c0d5cbccb29bdb4547bc2c97ad8648f8cea7d7468733c1ea",
+    "source:chordrec/evaluate.py": "c601b0a9f75560f71ddda3c3ae373161fcad4af2ac138b092c633fc22495cdd8",
+    "snapshot:chordrec/evaluate.py": "c601b0a9f75560f71ddda3c3ae373161fcad4af2ac138b092c633fc22495cdd8",
+    "source:chordrec/data.py": "b80759287094851bd618b322a79ea6ca1396411a8f96b621381012ad2866d880",
+    "snapshot:chordrec/data.py": "b80759287094851bd618b322a79ea6ca1396411a8f96b621381012ad2866d880",
+    "source:chordrec/run.py": "7abe73e233a51a13f1204e13f655879f6cb07ea6089caaad98afbf82eb7acaed",
+    "snapshot:chordrec/run.py": "7abe73e233a51a13f1204e13f655879f6cb07ea6089caaad98afbf82eb7acaed",
+    "source:chordrec/seventh_templates.py": "4915d51960f21cfbd348b7f657c9732af74b03d23d1b88e667c8763cf8939144",
+    "snapshot:chordrec/seventh_templates.py": "4915d51960f21cfbd348b7f657c9732af74b03d23d1b88e667c8763cf8939144",
+    "source:chordrec/seventh_study.py": "a3cdccf0fd9af09abc676bcf49e155c91180605e0451d115504efa30a94448a5",
+    "snapshot:chordrec/seventh_study.py": "a3cdccf0fd9af09abc676bcf49e155c91180605e0451d115504efa30a94448a5",
+    "input:design.json": "49297ae31749d4c3161b2c78075f0ecba10a74070dc1627161914578d93b28d8",
+    "input:configuration.json": "f8686cdedd8b830e5cff9572767cdcce1ea0645f046a1e0d6f3c20ca30d43320",
+    "input:manifest.json": "476c83e63f85792aaedd0f4e57b8f7f72346cc4b3171086ebdb99939b780ecdb",
+    "original_protocol": "fbe1ce8820a4ad255841a02dc11008a269b367a293f82189b00299972704d17d",
+    "original_manifest": "01c42965aa68e5d8a434c16ea6fa55e3d8027fd86deeac0df8ce63d250bb297f",
+    "original_configuration": "f8686cdedd8b830e5cff9572767cdcce1ea0645f046a1e0d6f3c20ca30d43320",
+    "selection_protocol": "10ac37fe2366414df3cf696a972fcd0d9a7e8b1547a73fb59fa430199a3f19d1",
+    "development:development_per_sequence.csv": "a99c5f10c19e38f31c9ee145318c24dc20bd95e315b8832c194d32848e3ce0a9",
+    "development:development_candidates.csv": "d7b7f108b677b7d45e3a5f612f6e5664505512f299f0f0ea024705ce08687b08",
+    "started_selection": "b3805e5054e95066ebd3b0cfa66caf7ce56f8564ff3bc5a04769f3ff748df507",
+    "completed_selection": "b3805e5054e95066ebd3b0cfa66caf7ce56f8564ff3bc5a04769f3ff748df507",
+    "completed_protocol": "10ac37fe2366414df3cf696a972fcd0d9a7e8b1547a73fb59fa430199a3f19d1",
+    "completed_results": "6a90b6f5c77e52da27acf00b9009cf714ed5529595382775f3a7c7b949015139",
+    "summary.csv": "27034365d0c6f6061d5b38b52929a508172cfe9d8e6cf9987b8c5ead9e016e7f",
+    "by_condition.csv": "923fdf9831982e156effc9a39dc28005e3406801f914968d7c2b159365f7d7a9",
+    "by_bank.csv": "42a0923d40b957d3e429da83bd89748f20281b5471c84c4be920f897c5f36bb5",
+    "transitions.csv": "45554319e1833590be7e31c519aab81740e587038cd59c61b0177f5f1708b25e"
+  },
+  "counts": {
+    "sequences": 3168,
+    "per_sequence_rows": 72576,
+    "transition_rows": 19008,
+    "summary_rows": {
+      "summary.csv": 36,
+      "by_condition.csv": 720,
+      "by_bank.csv": 96
+    }
+  },
+  "duration_per_sequence_seconds": {
+    "all": 8.0,
+    "interior": 4.547845804988662
+  },
+  "selected_penalties": {
+    "triad": 0.25,
+    "pooled": 0.25
+  },
+  "acceptance_definition": "Primary calibrated full-duration accuracy increases and seventh-present interior root error decreases; triad-only interior root error and overall interior quality error each regress by at most 0.5 percentage points.",
+  "acceptance_checks": {
+    "full_accuracy_increases": true,
+    "seventh_interior_root_error_decreases": true,
+    "triad_interior_root_regression_at_most_half_point": true,
+    "overall_interior_quality_regression_at_most_half_point": true
+  },
+  "acceptance_passed": true,
+  "primary_acceptance_metrics": {
+    "full": {
+      "triad": {
+        "scoreable_seconds": 13824.0,
+        "chord_accuracy": 0.799072194271227,
+        "root_error_rate": 0.18266500272948688,
+        "quality_error_rate": 0.01826280299928612
+      },
+      "pooled": {
+        "scoreable_seconds": 13824.0,
+        "chord_accuracy": 0.9621159756340808,
+        "root_error_rate": 0.015513891513395493,
+        "quality_error_rate": 0.02237013285252371
+      },
+      "delta_percentage_points": {
+        "chord_accuracy": 16.30437813628538,
+        "root_error_rate": -16.715111121609137,
+        "quality_error_rate": 0.4107329853237588
+      }
+    },
+    "seventh_interior": {
+      "triad": {
+        "scoreable_seconds": 3929.3387755102062,
+        "chord_accuracy": 0.6490832209166187,
+        "root_error_rate": 0.35091677908338137,
+        "quality_error_rate": 0.0
+      },
+      "pooled": {
+        "scoreable_seconds": 3929.3387755102062,
+        "chord_accuracy": 1.0,
+        "root_error_rate": 0.0,
+        "quality_error_rate": 0.0
+      },
+      "delta_percentage_points": {
+        "chord_accuracy": 35.09167790833813,
+        "root_error_rate": -35.091677908338134,
+        "quality_error_rate": 0.0
+      }
+    },
+    "triad_interior": {
+      "triad": {
+        "scoreable_seconds": 3929.3387755102062,
+        "chord_accuracy": 1.0,
+        "root_error_rate": 0.0,
+        "quality_error_rate": 0.0
+      },
+      "pooled": {
+        "scoreable_seconds": 3929.3387755102062,
+        "chord_accuracy": 1.0,
+        "root_error_rate": 0.0,
+        "quality_error_rate": 0.0
+      },
+      "delta_percentage_points": {
+        "chord_accuracy": 0.0,
+        "root_error_rate": 0.0,
+        "quality_error_rate": 0.0
+      }
+    },
+    "overall_interior": {
+      "triad": {
+        "scoreable_seconds": 7858.6775510204125,
+        "chord_accuracy": 0.8245416104583093,
+        "root_error_rate": 0.17545838954169068,
+        "quality_error_rate": 0.0
+      },
+      "pooled": {
+        "scoreable_seconds": 7858.6775510204125,
+        "chord_accuracy": 1.0,
+        "root_error_rate": 0.0,
+        "quality_error_rate": 0.0
+      },
+      "delta_percentage_points": {
+        "chord_accuracy": 17.545838954169067,
+        "root_error_rate": -17.545838954169067,
+        "quality_error_rate": 0.0
+      }
+    }
+  },
+  "dataset_descriptives": {
+    "primary": {
+      "all": {
+        "triad": {
+          "scoreable_seconds": 13824.0,
+          "chord_accuracy": 0.799072194271227,
+          "root_error_rate": 0.18266500272948688,
+          "quality_error_rate": 0.01826280299928612
+        },
+        "pooled": {
+          "scoreable_seconds": 13824.0,
+          "chord_accuracy": 0.9621159756340808,
+          "root_error_rate": 0.015513891513395493,
+          "quality_error_rate": 0.02237013285252371
+        },
+        "delta_percentage_points": {
+          "chord_accuracy": 16.30437813628538,
+          "root_error_rate": -16.715111121609137,
+          "quality_error_rate": 0.4107329853237588
+        }
+      },
+      "interior": {
+        "triad": {
+          "scoreable_seconds": 7858.6775510204125,
+          "chord_accuracy": 0.8245416104583093,
+          "root_error_rate": 0.17545838954169068,
+          "quality_error_rate": 0.0
+        },
+        "pooled": {
+          "scoreable_seconds": 7858.6775510204125,
+          "chord_accuracy": 1.0,
+          "root_error_rate": 0.0,
+          "quality_error_rate": 0.0
+        },
+        "delta_percentage_points": {
+          "chord_accuracy": 17.545838954169067,
+          "root_error_rate": -17.545838954169067,
+          "quality_error_rate": 0.0
+        }
+      },
+      "banks_full_duration": {
+        "6": {
+          "triad": {
+            "scoreable_seconds": 3456.0,
+            "chord_accuracy": 0.8007166477702192,
+            "root_error_rate": 0.18190746514655246,
+            "quality_error_rate": 0.017375887083228344
+          },
+          "pooled": {
+            "scoreable_seconds": 3456.0,
+            "chord_accuracy": 0.9646199189552364,
+            "root_error_rate": 0.014190182245737818,
+            "quality_error_rate": 0.02118989879902577
+          },
+          "delta_percentage_points": {
+            "chord_accuracy": 16.390327118501713,
+            "root_error_rate": -16.771728290081462,
+            "quality_error_rate": 0.38140117157974274
+          }
+        },
+        "7": {
+          "triad": {
+            "scoreable_seconds": 3456.0,
+            "chord_accuracy": 0.8000875010498026,
+            "root_error_rate": 0.18185615604266397,
+            "quality_error_rate": 0.01805634290753338
+          },
+          "pooled": {
+            "scoreable_seconds": 3456.0,
+            "chord_accuracy": 0.9630433778449651,
+            "root_error_rate": 0.014621703619719506,
+            "quality_error_rate": 0.022334918535315353
+          },
+          "delta_percentage_points": {
+            "chord_accuracy": 16.295587679516245,
+            "root_error_rate": -16.723445242294446,
+            "quality_error_rate": 0.4278575627781972
+          }
+        },
+        "8": {
+          "triad": {
+            "scoreable_seconds": 3456.0,
+            "chord_accuracy": 0.8039912708910725,
+            "root_error_rate": 0.18003207147056355,
+            "quality_error_rate": 0.015976657638363968
+          },
+          "pooled": {
+            "scoreable_seconds": 3456.0,
+            "chord_accuracy": 0.9664666530192325,
+            "root_error_rate": 0.01396389728730998,
+            "quality_error_rate": 0.01956944969345761
+          },
+          "delta_percentage_points": {
+            "chord_accuracy": 16.247538212816004,
+            "root_error_rate": -16.606817418325356,
+            "quality_error_rate": 0.3592792055093642
+          }
+        },
+        "9": {
+          "triad": {
+            "scoreable_seconds": 3456.0,
+            "chord_accuracy": 0.7914933573738138,
+            "root_error_rate": 0.1868643182581675,
+            "quality_error_rate": 0.02164232436801879
+          },
+          "pooled": {
+            "scoreable_seconds": 3456.0,
+            "chord_accuracy": 0.9543339527168891,
+            "root_error_rate": 0.01927978290081466,
+            "quality_error_rate": 0.0263862643822961
+          },
+          "delta_percentage_points": {
+            "chord_accuracy": 16.284059534307538,
+            "root_error_rate": -16.75845353573528,
+            "quality_error_rate": 0.474394001427731
+          }
+        }
+      },
+      "bank_full_accuracy_gain_range_percentage_points": [
+        16.247538212816004,
+        16.390327118501713
+      ]
+    },
+    "stress": {
+      "all": {
+        "triad": {
+          "scoreable_seconds": 9216.0,
+          "chord_accuracy": 0.5731186913422777,
+          "root_error_rate": 0.41499111276455025,
+          "quality_error_rate": 0.011890195893172077
+        },
+        "pooled": {
+          "scoreable_seconds": 9216.0,
+          "chord_accuracy": 0.9641928559618292,
+          "root_error_rate": 0.01190541147014362,
+          "quality_error_rate": 0.023901732568027197
+        },
+        "delta_percentage_points": {
+          "chord_accuracy": 39.10741646195516,
+          "root_error_rate": -40.30857012944066,
+          "quality_error_rate": 1.2011536674855119
+        }
+      },
+      "interior": {
+        "triad": {
+          "scoreable_seconds": 5239.118367346942,
+          "chord_accuracy": 0.5932533004808757,
+          "root_error_rate": 0.40658984703940076,
+          "quality_error_rate": 0.00015685247972344152
+        },
+        "pooled": {
+          "scoreable_seconds": 5239.118367346942,
+          "chord_accuracy": 0.998852258814209,
+          "root_error_rate": 0.0,
+          "quality_error_rate": 0.0011477411857908988
+        },
+        "delta_percentage_points": {
+          "chord_accuracy": 40.559895833333336,
+          "root_error_rate": -40.65898470394008,
+          "quality_error_rate": 0.09908887060674572
+        }
+      },
+      "banks_full_duration": {
+        "10": {
+          "triad": {
+            "scoreable_seconds": 4608.0,
+            "chord_accuracy": 0.5749523652053414,
+            "root_error_rate": 0.41500990095112117,
+            "quality_error_rate": 0.010037733843537407
+          },
+          "pooled": {
+            "scoreable_seconds": 4608.0,
+            "chord_accuracy": 0.9698903612370875,
+            "root_error_rate": 0.009745488473167046,
+            "quality_error_rate": 0.020364150289745513
+          },
+          "delta_percentage_points": {
+            "chord_accuracy": 39.49379960317461,
+            "root_error_rate": -40.52644124779541,
+            "quality_error_rate": 1.0326416446208107
+          }
+        },
+        "11": {
+          "triad": {
+            "scoreable_seconds": 4608.0,
+            "chord_accuracy": 0.5712850174792139,
+            "root_error_rate": 0.41497232457797933,
+            "quality_error_rate": 0.013742657942806746
+          },
+          "pooled": {
+            "scoreable_seconds": 4608.0,
+            "chord_accuracy": 0.958495350686571,
+            "root_error_rate": 0.014065334467120195,
+            "quality_error_rate": 0.027439314846308877
+          },
+          "delta_percentage_points": {
+            "chord_accuracy": 38.72103332073571,
+            "root_error_rate": -40.09069901108591,
+            "quality_error_rate": 1.3696656903502131
+          }
+        }
+      },
+      "bank_full_accuracy_gain_range_percentage_points": [
+        38.72103332073571,
+        39.49379960317461
+      ]
+    },
+    "sixth": {
+      "all": {
+        "triad": {
+          "scoreable_seconds": 2304.0,
+          "chord_accuracy": 0.5774777573066263,
+          "root_error_rate": 0.42250846403376163,
+          "quality_error_rate": 1.3778659611992897e-05
+        },
+        "pooled": {
+          "scoreable_seconds": 2304.0,
+          "chord_accuracy": 0.0,
+          "root_error_rate": 1.0,
+          "quality_error_rate": 0.0
+        },
+        "delta_percentage_points": {
+          "chord_accuracy": -57.74777573066263,
+          "root_error_rate": 57.749153596623835,
+          "quality_error_rate": -0.0013778659611992897
+        }
+      },
+      "interior": {
+        "triad": {
+          "scoreable_seconds": 1309.7795918367356,
+          "chord_accuracy": 0.5930247736892257,
+          "root_error_rate": 0.4069752263107743,
+          "quality_error_rate": 0.0
+        },
+        "pooled": {
+          "scoreable_seconds": 1309.7795918367356,
+          "chord_accuracy": 0.0,
+          "root_error_rate": 1.0,
+          "quality_error_rate": 0.0
+        },
+        "delta_percentage_points": {
+          "chord_accuracy": -59.30247736892257,
+          "root_error_rate": 59.30247736892257,
+          "quality_error_rate": 0.0
+        }
+      },
+      "banks_full_duration": {
+        "10": {
+          "triad": {
+            "scoreable_seconds": 1152.0,
+            "chord_accuracy": 0.5759420666414714,
+            "root_error_rate": 0.4240303760393046,
+            "quality_error_rate": 2.7557319223985794e-05
+          },
+          "pooled": {
+            "scoreable_seconds": 1152.0,
+            "chord_accuracy": 0.0,
+            "root_error_rate": 1.0,
+            "quality_error_rate": 0.0
+          },
+          "delta_percentage_points": {
+            "chord_accuracy": -57.59420666414714,
+            "root_error_rate": 57.59696239606954,
+            "quality_error_rate": -0.0027557319223985794
+          }
+        },
+        "11": {
+          "triad": {
+            "scoreable_seconds": 1152.0,
+            "chord_accuracy": 0.5790134479717813,
+            "root_error_rate": 0.42098655202821866,
+            "quality_error_rate": 0.0
+          },
+          "pooled": {
+            "scoreable_seconds": 1152.0,
+            "chord_accuracy": 0.0,
+            "root_error_rate": 1.0,
+            "quality_error_rate": 0.0
+          },
+          "delta_percentage_points": {
+            "chord_accuracy": -57.90134479717813,
+            "root_error_rate": 57.90134479717813,
+            "quality_error_rate": 0.0
+          }
+        }
+      },
+      "bank_full_accuracy_gain_range_percentage_points": [
+        -57.90134479717813,
+        -57.59420666414714
+      ]
+    }
+  },
+  "primary_bank_seventh_interior": {
+    "6": {
+      "triad": {
+        "scoreable_seconds": 982.3346938775516,
+        "chord_accuracy": 0.6413581324144249,
+        "root_error_rate": 0.3586418675855752,
+        "quality_error_rate": 0.0
+      },
+      "pooled": {
+        "scoreable_seconds": 982.3346938775516,
+        "chord_accuracy": 1.0,
+        "root_error_rate": 0.0,
+        "quality_error_rate": 0.0
+      },
+      "delta_percentage_points": {
+        "chord_accuracy": 35.864186758557516,
+        "root_error_rate": -35.86418675855752,
+        "quality_error_rate": 0.0
+      }
+    },
+    "7": {
+      "triad": {
+        "scoreable_seconds": 982.3346938775516,
+        "chord_accuracy": 0.6481242105438106,
+        "root_error_rate": 0.35187578945618936,
+        "quality_error_rate": 0.0
+      },
+      "pooled": {
+        "scoreable_seconds": 982.3346938775516,
+        "chord_accuracy": 1.0,
+        "root_error_rate": 0.0,
+        "quality_error_rate": 0.0
+      },
+      "delta_percentage_points": {
+        "chord_accuracy": 35.18757894561894,
+        "root_error_rate": -35.18757894561894,
+        "quality_error_rate": 0.0
+      }
+    },
+    "8": {
+      "triad": {
+        "scoreable_seconds": 982.3346938775516,
+        "chord_accuracy": 0.6545443591277755,
+        "root_error_rate": 0.3454556408722244,
+        "quality_error_rate": 0.0
+      },
+      "pooled": {
+        "scoreable_seconds": 982.3346938775516,
+        "chord_accuracy": 1.0,
+        "root_error_rate": 0.0,
+        "quality_error_rate": 0.0
+      },
+      "delta_percentage_points": {
+        "chord_accuracy": 34.545564087222445,
+        "root_error_rate": -34.54556408722244,
+        "quality_error_rate": 0.0
+      }
+    },
+    "9": {
+      "triad": {
+        "scoreable_seconds": 982.3346938775516,
+        "chord_accuracy": 0.6523061815804636,
+        "root_error_rate": 0.3476938184195364,
+        "quality_error_rate": 0.0
+      },
+      "pooled": {
+        "scoreable_seconds": 982.3346938775516,
+        "chord_accuracy": 1.0,
+        "root_error_rate": 0.0,
+        "quality_error_rate": 0.0
+      },
+      "delta_percentage_points": {
+        "chord_accuracy": 34.76938184195364,
+        "root_error_rate": -34.76938184195364,
+        "quality_error_rate": 0.0
+      }
+    }
+  },
+  "costs": {
+    "stage_wall_seconds": 156.36892111599445,
+    "generation_seconds": 47.17979717999697,
+    "extraction_seconds": 63.14118513278663
+  },
+  "scope": "Saved-artifact audit only; no model scoring, selection changes, or new audio. Stress/sixth do not enter acceptance. Independent units are source banks, not frames or factorial variants."
+}

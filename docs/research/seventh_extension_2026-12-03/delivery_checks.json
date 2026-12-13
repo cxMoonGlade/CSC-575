@@ -1,0 +1,30 @@
+{
+  "local_only": true,
+  "tests": {
+    "passed": 252,
+    "command": ".venv/bin/python -m pytest -q"
+  },
+  "independent_checks": 83,
+  "local_links_checked": [
+    "README.md",
+    "results/seventh_extension/README.md",
+    "docs/research/seventh_extension_2026-12-03/protocol_notes.md",
+    "docs/research/seventh_extension_2026-12-03/guitar_notes.md",
+    "docs/research/seventh_extension_2026-12-03/language_audit.md"
+  ],
+  "missing_links": [],
+  "documents_sha256": {
+    "README.md": "f7f871f29e4b18b811548761994af8d60ec25dc4a737a89a09ccb1166d48b09d",
+    "results/seventh_extension/README.md": "961bc6615e2c9a852b2828653c7d06009275b1e6008047875b8b4417a9ef7c5b",
+    "docs/research/seventh_extension_2026-12-03/protocol_notes.md": "d35c562eebb44821eae85d82b39227fbb7827e845a215160934dce1983c36229",
+    "docs/research/seventh_extension_2026-12-03/guitar_notes.md": "856b3ff86eb1c15f5e99c417bb32675ada43e6ef596699d43ef9f2cacc964250",
+    "docs/research/seventh_extension_2026-12-03/language_audit.md": "6ff3bc82dfd300f059cadf512f701e9c764b6a701dfddb13853d88db8042dd23"
+  },
+  "report": "The existing report files are unchanged; the new experiment is documented separately.",
+  "visual_checks": [
+    "results/seventh_extension/figures/synthetic_calibrated.png",
+    "results/seventh_extension/figures/recorded_guitar_changes.png",
+    "results/seventh_extension/demo/playback.png"
+  ],
+  "browser_validation": "results/seventh_extension/demo/browser_validation.json"
+}

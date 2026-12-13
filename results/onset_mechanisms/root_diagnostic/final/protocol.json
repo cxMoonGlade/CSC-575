@@ -1,0 +1,21 @@
+{
+  "recorded_at_utc": "2026-12-04T10:01:20.037920+00:00",
+  "scope": "Exploratory diagnosis of a failure selected from the previous confirmation study",
+  "recording": "recording_1012",
+  "channels": [
+    "phone",
+    "line"
+  ],
+  "reference_target": "E:maj",
+  "rival": "B:maj",
+  "trim_seconds": [
+    0.0,
+    0.1,
+    0.2
+  ],
+  "trim_rationale": "Fixed sensitivity values; 0.2 s exceeds half of an 8192/22050 s window plus half a 512/22050 s frame cell",
+  "reference_access": "Reference boundaries and labels are used only for diagnostic masks and segment averages",
+  "counterfactual_path": "For each reference E interval, force E on detected strum segments whose midpoints fall inside it; retain all other states, emissions and penalty=8",
+  "counterfactual_scope": "Added after the initial exploratory score diagnosis; this does not select a new decoder or use reference timing for a deployable prediction",
+  "source_sha256": "7a65492b0060d1c167e84272375ca525c4420ca5959cec4dbc9dd32bb3d0d023"
+}

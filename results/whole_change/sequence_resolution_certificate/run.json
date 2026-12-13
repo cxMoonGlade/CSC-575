@@ -1,0 +1,40 @@
+{
+  "artifacts": {
+    "results/whole_change/sequence_resolution_certificate/coefficients.json": "44edb51cbce5137e60190dff6061c5cbc114bdc067c59419fb50877da0e12490",
+    "results/whole_change/sequence_resolution_certificate/input_hashes.json": "a4f8ccb4adef2fb9de191181e092584b165634291641b335b93089a397b27b6a",
+    "results/whole_change/sequence_resolution_certificate/proof.json": "eedfd98ea315f305985994c345accb43ccc5f1d6365e80f292e98c5b88eb89fe",
+    "results/whole_change/sequence_resolution_certificate/records.json": "2365fb593d93bb9bbd76e284b8b627dde07e6d07f3d8443e57b32871242cd400",
+    "results/whole_change/sequence_resolution_certificate/source_ranges.json": "1980bffabfa700a34736ed866f0d008263d8963ffc25aa86c29b5391dfc26895"
+  },
+  "bytes_hashed": 7513714,
+  "conditional_audit_run_sha256": "5705db8deadc1477e3b81502747a76792067f42c12493a1dc3b476ecd4350d2f",
+  "cost_scope": "This cache-only certificate and shape inventory; own GNU process log/time bound externally after exit. No inference, fit, decoder or inherited cost included.",
+  "counts": {
+    "events": 38567,
+    "fits": 10,
+    "groups": 145,
+    "paths": 836,
+    "records": 418
+  },
+  "full_output_metrics_read": false,
+  "input_hash_seconds_nested": 0.11551293358206749,
+  "internal_seconds_before_run_write": 0.6291705910116434,
+  "optimization_or_decoding_called": false,
+  "reference_contents_read": false,
+  "sources": {
+    "docs/research/whole_change_2026-12-08/edge_reliability.py": "1c2efffb4f05da8db329b342e36964d87909f613eb364d5041c82960e696b036",
+    "docs/research/whole_change_2026-12-08/sequence_resolution_certificate.py": "0029b05d265be5e634b7ec763d1f90900bb30ca48414b06fc7473a5f536e906f",
+    "tests/test_sequence_resolution_certificate.py": "98d3712ccf902ff3dd7b7292175634ebc22e1928245c17217db0ef6b81598b47"
+  },
+  "status": "passed",
+  "study_freeze_sha256": "685c05f58740f6768210aa62086bb3fd5e31fc5b9e98be1a07f7321fd4d08f3c",
+  "test_record": {
+    "docs/research/whole_change_2026-12-08/sequence_resolution_certificate_pre_execution_tests.json": "5b9e232df25e5953702a5e036e8180a1abdd84fc9c63a2a93c081971a2ac0940"
+  },
+  "versions": {
+    "llvmlite": "0.50.0",
+    "numba": "0.68.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  }
+}

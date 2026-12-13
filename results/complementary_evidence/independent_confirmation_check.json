@@ -1,0 +1,43 @@
+{
+  "comparison": "relative vs joint_model, new confirmation",
+  "method": "Independent direct interval intersection, strict interior counting, sorted maximum-cardinality labelled matching; no project evaluator imported. Matching does not minimize timing error among equal-cardinality matchings.",
+  "metric_rows_checked": 48,
+  "maximum_absolute_difference_from_saved": 1.4210854715202004e-14,
+  "totals": {
+    "joint_model": {
+      "scoreable_seconds": 1410.8444444444444,
+      "correct_seconds": 1247.3249288963907,
+      "stable_switches": 71.0,
+      "change_matches": 311.0,
+      "change_reference_count": 396.0,
+      "change_predicted_count": 443.0,
+      "duration_accuracy": 0.8840981256353576,
+      "change_recall": 0.7853535353535354
+    },
+    "relative": {
+      "scoreable_seconds": 1410.8444444444444,
+      "correct_seconds": 1245.6786255494494,
+      "stable_switches": 60.0,
+      "change_matches": 308.0,
+      "change_reference_count": 396.0,
+      "change_predicted_count": 425.0,
+      "duration_accuracy": 0.8829312334571136,
+      "change_recall": 0.7777777777777778
+    }
+  },
+  "changed_audio_files": [
+    "recording_4013_line",
+    "recording_4013_phone",
+    "recording_4028_line",
+    "recording_4028_phone"
+  ],
+  "lost_correct_changes": 4,
+  "gained_correct_changes": 1,
+  "common_correct_changes": 307,
+  "common_identical_timestamps": 307,
+  "removed_stable_switches": 47,
+  "added_stable_switches": 36,
+  "introduced_error_seconds": 9.132732743135644,
+  "corrected_error_seconds": 7.486429396194671,
+  "passes_primary_criterion": false
+}

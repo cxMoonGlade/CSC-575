@@ -1,0 +1,275 @@
+{
+  "accounting": "Nested fit/phase costs are never added again to their process wall. The original one-evaluation synthetic benchmark can lack CPU fields and remains in the supplementary inventory. Concurrent process walls are not elapsed workflow time. The current audit's complete timer and log are saved and bound externally after its process exits; neither growing file is included in this input ledger.",
+  "historical_research_cost_complete": false,
+  "nested_R3_costs": {
+    "evaluate": {
+      "internal_seconds_before_marker": 44.455643735826015,
+      "peak_rss_kib": 242832,
+      "phases_seconds": {
+        "prediction_reconstruction_seconds": 19.024677451699972,
+        "reference_and_baseline_validation_seconds": 0.7078326586633921,
+        "scoring_seconds": 1.1653400920331478,
+        "summaries_seconds": 0.04195288568735123,
+        "writing_seconds": 1.1397957485169172
+      },
+      "validation_seconds": 10.849253248423338
+    },
+    "fit_predict": {
+      "internal_seconds_before_marker": 829.3106470089406,
+      "peak_rss_kib": 5313372,
+      "phases_seconds": {
+        "baseline_materialization_seconds": 0.4987562261521816,
+        "fit_storage_seconds": 16.039448959752917,
+        "fitting_and_reference_numerics_seconds": 257.12427836842835,
+        "heldout_prediction_seconds": 6.805074334144592,
+        "post_execution_validation_seconds": 3.116191016510129,
+        "prediction_storage_seconds": 1.7920542415231466,
+        "unlabelled_group_statistics_and_storage_seconds": 4.322920743376017,
+        "whitening_and_training_transform_seconds": 537.1858552899212
+      },
+      "validation_seconds": 1.891336478292942
+    },
+    "prepare_seconds_before_freeze": 1.9492035321891308,
+    "sum_fit_seconds": 244.62616144306958
+  },
+  "nested_failure_costs": {
+    "R1": {
+      "completed_phases": {
+        "baseline_materialization_seconds": 0.5235786456614733,
+        "unlabelled_group_statistics_and_storage_seconds": 4.949504302814603,
+        "whitening_and_training_transform_seconds": 1.1662569623440504
+      },
+      "failing_fit_seconds": 1.3204088192433119,
+      "internal_seconds": 9.655793575569987
+    },
+    "R2": {
+      "completed_phases": {
+        "baseline_materialization_seconds": 0.5216602049767971,
+        "fit_storage_seconds": 0.13600954227149487,
+        "fitting_and_reference_numerics_seconds": 3.4155616499483585,
+        "heldout_prediction_seconds": 0.09085035882890224,
+        "prediction_storage_seconds": 0.024069814011454582,
+        "unlabelled_group_statistics_and_storage_seconds": 4.27116733789444,
+        "whitening_and_training_transform_seconds": 5.7056980933994055
+      },
+      "failing_fit_seconds": 0.5242206007242203,
+      "internal_seconds": 16.755280699580908
+    }
+  },
+  "nonexistent_extraction_or_evaluation_stages_imputed": false,
+  "original_cached_chroma_extraction_included": false,
+  "own_process_log_published_after_exit": "results/whole_change/cell_identity_fit_audit_r3.log",
+  "own_process_timer_published_after_exit": "results/whole_change/cell_identity_fit_audit_r3_time.txt",
+  "pre_execution_test_costs": [
+    {
+      "generation": "R1",
+      "passed": 72,
+      "path": "docs/research/whole_change_2026-12-08/cell_identity_pre_execution_tests.json",
+      "scope": "Separate pre-execution test command wall; CPU/RSS not supplied by this test wrapper record.",
+      "sha256": "c946d4b56ad91f2243e04bc0d6ff7085aeb016e0ed88eb8e0cfb043b3bff727e",
+      "wrapper_wall_seconds": 7.252137219533324
+    },
+    {
+      "generation": "R2",
+      "passed": 102,
+      "path": "docs/research/whole_change_2026-12-08/cell_identity_r2_pre_execution_tests.json",
+      "scope": "Separate pre-execution test command wall; CPU/RSS not supplied by this test wrapper record.",
+      "sha256": "dbcb8db111f50f6cfffb1c44f9626af1dbd25c164818c945cf153e26db800741",
+      "wrapper_wall_seconds": 8.818955458700657
+    },
+    {
+      "generation": "R3",
+      "passed": 148,
+      "path": "docs/research/whole_change_2026-12-08/cell_identity_r3_pre_execution_tests.json",
+      "scope": "Separate pre-execution test command wall; CPU/RSS not supplied by this test wrapper record.",
+      "sha256": "2bdd68761ebf331adac8ff0de86b053dd0ae3f8f7b150651011dcdc87d769529",
+      "wrapper_wall_seconds": 10.495597632601857
+    }
+  ],
+  "pre_execution_test_wrapper_wall_sum_seconds": 26.56669031083584,
+  "required_measured_stage_coverage_complete": true,
+  "required_process_reports": {
+    "R1_attach_targets": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 4.31,
+      "exit_status": 0.0,
+      "kind": "producer",
+      "max_rss_kib": 1081260.0,
+      "path": "results/whole_change/cell_identity_attach_targets_time.txt",
+      "sha256": "e686fe6c43d81da8172bcf88c00e64b8b67322d4b9376bc7dee266fb34134951",
+      "system_seconds": 1.04,
+      "user_seconds": 6.61
+    },
+    "R1_extract": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 193.21,
+      "exit_status": 0.0,
+      "kind": "producer",
+      "max_rss_kib": 1743828.0,
+      "path": "results/whole_change/cell_identity_extract_time.txt",
+      "sha256": "a259fb25083519da7aad9c99d6f66ec192832123a6ff12d79f994099355ea5db",
+      "system_seconds": 9.62,
+      "user_seconds": 181.52
+    },
+    "R1_failed_fit": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 10.4,
+      "exit_status": 1.0,
+      "kind": "producer",
+      "max_rss_kib": 4830932.0,
+      "path": "results/whole_change/cell_identity_fit_predict_time.txt",
+      "sha256": "a5e78358992324482c67bbe6632a0e2e6dcb33a2c96499ca0443914c859b2bc6",
+      "system_seconds": 3.18,
+      "user_seconds": 10.42
+    },
+    "R1_failure_audit": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 6.78,
+      "exit_status": 0.0,
+      "kind": "prerequisite_audit",
+      "max_rss_kib": 4349508.0,
+      "path": "results/whole_change/cell_identity_failure_audit_time.txt",
+      "sha256": "3997b3933596f21daad1cccb7c24b2fda9aaf48e7b976cece60ab92e7bdbbbf7",
+      "system_seconds": 1.2,
+      "user_seconds": 8.02
+    },
+    "R1_observe": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 38.71,
+      "exit_status": 0.0,
+      "kind": "producer",
+      "max_rss_kib": 322668.0,
+      "path": "results/whole_change/cell_identity_observe_time.txt",
+      "sha256": "334f1c6139c153e2bd6bc0980e3539980f0140108c5a1bead919f1786665cdd8",
+      "system_seconds": 4.91,
+      "user_seconds": 37.02
+    },
+    "R1_prepare": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 1.01,
+      "exit_status": 0.0,
+      "kind": "producer",
+      "max_rss_kib": 115076.0,
+      "path": "results/whole_change/cell_identity_prepare_time.txt",
+      "sha256": "93ef2e589023bffe3494e3f919b374d2db2bfd249b1593e0d2b2da9278733ae0",
+      "system_seconds": 0.18,
+      "user_seconds": 3.6
+    },
+    "R2_failure_audit": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 7.33,
+      "exit_status": 0.0,
+      "kind": "prerequisite_audit",
+      "max_rss_kib": 4379168.0,
+      "path": "results/whole_change/cell_identity_r2_failure_audit_time.txt",
+      "sha256": "c6563d7c06347a09358a7a85036adec20f94caf6765df2df81ef686b9b17e706",
+      "system_seconds": 1.28,
+      "user_seconds": 8.27
+    },
+    "R2_fit_predict": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 17.54,
+      "exit_status": 1.0,
+      "kind": "producer",
+      "max_rss_kib": 5306472.0,
+      "path": "results/whole_change/cell_identity_r2_fit_predict_time.txt",
+      "sha256": "e3fee7a204e9f4dbe2d0a9699291be00f195c22ad726bd2dee7bf4b56e11b47e",
+      "system_seconds": 3.07,
+      "user_seconds": 20.12
+    },
+    "R2_fixed_synthetic": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 3.98,
+      "exit_status": 0.0,
+      "kind": "fixed_synthetic",
+      "max_rss_kib": 2421960.0,
+      "path": "results/whole_change/cell_identity_r2_synthetic_fit_time.txt",
+      "sha256": "31e6db420cee48253fba8ce8b49a2a10e1032624663532bc59e53d9988a35b6e",
+      "system_seconds": 0.86,
+      "user_seconds": 5.44
+    },
+    "R2_prepare": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 2.07,
+      "exit_status": 0.0,
+      "kind": "producer",
+      "max_rss_kib": 120884.0,
+      "path": "results/whole_change/cell_identity_r2_prepare_time.txt",
+      "sha256": "73483d0afc1353e588c0b872a6862b47e89ab203e7172b44b8a779f9e12a5eb2",
+      "system_seconds": 0.36,
+      "user_seconds": 4.83
+    },
+    "R3_evaluate": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 44.86,
+      "exit_status": 0.0,
+      "kind": "producer",
+      "max_rss_kib": 242832.0,
+      "path": "results/whole_change/cell_identity_r3_evaluate_time.txt",
+      "sha256": "33d6cbd6a75b546767e799cc43b5ba3321532599bcfdae49748fa990eea2d033",
+      "system_seconds": 5.34,
+      "user_seconds": 190.02
+    },
+    "R3_fit_predict": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 830.06,
+      "exit_status": 0.0,
+      "kind": "producer",
+      "max_rss_kib": 5313372.0,
+      "path": "results/whole_change/cell_identity_r3_fit_predict_time.txt",
+      "sha256": "973310ac0cd41ee61ce00189a90786e6f72a7a609350af445d468b3bc288059a",
+      "system_seconds": 46.99,
+      "user_seconds": 1068.35
+    },
+    "R3_fixed_synthetic": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 3.89,
+      "exit_status": 0.0,
+      "kind": "fixed_synthetic",
+      "max_rss_kib": 2421820.0,
+      "path": "results/whole_change/cell_identity_r3_synthetic_fit_time.txt",
+      "sha256": "0d6e3e8ffcd1e72377adae07d4e0d2eeb86f7e7ed934829ee65866e1e309a27e",
+      "system_seconds": 0.84,
+      "user_seconds": 5.43
+    },
+    "R3_prepare": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 2.36,
+      "exit_status": 0.0,
+      "kind": "producer",
+      "max_rss_kib": 121004.0,
+      "path": "results/whole_change/cell_identity_r3_prepare_time.txt",
+      "sha256": "f3a9aeb72a2f22c600aa7bd98b215ba05eeebfb0b2f97aff87b40abec46abbbd",
+      "system_seconds": 0.48,
+      "user_seconds": 5.23
+    },
+    "original_observation_audit": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 21.63,
+      "exit_status": 0.0,
+      "kind": "prerequisite_audit",
+      "max_rss_kib": 808356.0,
+      "path": "results/whole_change/cell_identity_observation_audit_time.txt",
+      "sha256": "942b27332a4870094cf3728a7d9f263bee7258faf239a32c4abea65f09498fc6",
+      "system_seconds": 4.54,
+      "user_seconds": 20.25
+    }
+  },
+  "scope": "Three numerical attempts within the fixed-cell study; prior failures, prerequisite audits, fixed synthetic validations and recorded tests remain separate. Not total historical research or deployment inference cost.",
+  "supplementary_process_reports": [
+    {
+      "complete_cpu_wall_rss_exit": false,
+      "elapsed_seconds": 4.63,
+      "exit_status": 0.0,
+      "max_rss_kib": 2615132.0,
+      "path": "results/whole_change/cell_identity_synthetic_benchmark_time.txt",
+      "sha256": "486c65f7ae7c26b416dca3b72245728477c1bf8455c09b0b68c547b9d80cd72d"
+    }
+  ],
+  "wall_sums_are_not_end_to_end_elapsed_time": true,
+  "wall_sums_by_scope_seconds": {
+    "fixed_synthetic": 7.87,
+    "prerequisite_audit": 35.74,
+    "producer": 1144.53
+  }
+}

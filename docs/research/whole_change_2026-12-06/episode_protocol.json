@@ -1,0 +1,25 @@
+{
+  "status": "Diagnostic fixed before reference-based row classification; no new method predictions.",
+  "input_scope": "The 40 previously evaluated performances in the four complementary-evidence strata; all are exposed.",
+  "units": ["Every major/minor transition in the saved joint argmax path", "Every consecutive A-B-A triple of merged predicted chord runs"],
+  "observable_definitions": {
+    "local_projection": "Existing adjacent-onset-cell contrast for the observed A to B transition.",
+    "whole_run_projection": "Duration-weighted B-minus-A projection margin on the entire predicted B run minus that on the preceding predicted A run.",
+    "excursion_projection": "For A-B-A, compare the whole B-run B-minus-A projection margin separately with each whole flanking A run; require both changes positive.",
+    "event_support": "Mean and sum of E_j(B)-E_j(A) over detected events in the B run. Positive by construction under the joint argmax path; magnitudes are descriptive, without selected thresholds.",
+    "frame_support": "Duration-weighted mean E_t(B)-E_t(A) across the predicted B run, plus signs in its fixed first and second halves.",
+    "target_window_support": "Average E_t(B)-E_t(A) over the four frame indices index-1:index+3 around each saved detected event, then average across events in the B run. Window derives from the released training target, not outcome selection.",
+    "confidence": "Mean event top-two neural margin within the B run; no threshold chosen.",
+    "duration_count": "Whole predicted run duration and number of detected events, retained as descriptive covariates."
+  },
+  "zero_tolerance": 1e-12,
+  "evaluation_only": {
+    "transition_categories": "Correct ordered labels within 100 ms; otherwise reference-interior switch, unmatched near boundary, or outside support.",
+    "true_excursion": "Both ends of A-B-A are correctly matched reference changes within 100 ms.",
+    "false_excursion": "The entire B run, including both endpoints, lies in the 100-ms-trimmed interior of one constant reference A interval.",
+    "other_excursion": "Every remaining A-B-A episode; do not conflate these with false excursions."
+  },
+  "training_target_caveat": "Released data.py sets chord targets only at indices onset-1:onset+3 and zero elsewhere; lit.py applies unmasked frame BCE. Full-run neural means are output statistics, not a trained sustained-chord posterior.",
+  "forbidden": ["Parameter or duration-threshold sweep", "Predictions on unused audio", "Treating reference-based categories as inference inputs", "New prediction paths"],
+  "skill_reasoning": ["Problem reformulation: study complete proposed chord runs instead of independent transitions", "Constraint manipulation: remove the assumption that continuous neural outputs encode sustained chord occupancy", "Dialectical thinking: test false-excursion rejection and preservation of short real chords jointly"]
+}

@@ -1,0 +1,741 @@
+{
+  "acquisition_stages": [
+    {
+      "completed_record_events": 83,
+      "directory": "docs/datasets/whole_change_confirmation/attempts/20261206T095126_dd336040",
+      "failed_requests": 15,
+      "http_status_counts": {
+        "200": 82,
+        "206": 4,
+        "504": 15
+      },
+      "internal_wall_before_failure_write_seconds": 353.25937613658607,
+      "payload_bytes": 443756073,
+      "prevalidation_seconds": 0.10017492435872555,
+      "process_time": {
+        "exit_status": 1,
+        "max_rss_kbytes": 169424,
+        "system_seconds": 0.45,
+        "user_seconds": 4.83,
+        "wall_seconds": 353.33
+      },
+      "requests": 101,
+      "retries": 11,
+      "retry_wait_seconds": 15.002107933163643,
+      "stage": "member_attempt_1",
+      "status": "failed"
+    },
+    {
+      "completed_record_events": 83,
+      "directory": "docs/datasets/whole_change_confirmation/attempts/20261206T100108_e6f20ae3",
+      "failed_requests": 5,
+      "http_status_counts": {
+        "206": 1,
+        "504": 5
+      },
+      "internal_wall_before_failure_write_seconds": 362.70435247942805,
+      "payload_bytes": 30,
+      "prevalidation_seconds": 0.09804923087358475,
+      "process_time": {
+        "exit_status": 1,
+        "max_rss_kbytes": 157152,
+        "system_seconds": 0.18,
+        "user_seconds": 4.09,
+        "wall_seconds": 362.77
+      },
+      "requests": 6,
+      "retries": 4,
+      "retry_wait_seconds": 6.000669924542308,
+      "stage": "member_attempt_2",
+      "status": "failed"
+    },
+    {
+      "completed_record_events": 0,
+      "directory": "docs/datasets/whole_change_confirmation/range_recovery/attempts/range_01",
+      "failed_requests": 3,
+      "http_status_counts": {
+        "504": 3
+      },
+      "internal_wall_before_failure_write_seconds": 191.84340679645538,
+      "payload_bytes": 0,
+      "prevalidation_seconds": 0.11903204582631588,
+      "process_time": {
+        "exit_status": 1,
+        "max_rss_kbytes": 158052,
+        "system_seconds": 0.06,
+        "user_seconds": 0.11,
+        "wall_seconds": 191.87
+      },
+      "requests": 3,
+      "retries": 2,
+      "retry_wait_seconds": 3.0002242978662252,
+      "stage": "fixed_range_attempt_1",
+      "status": "failed"
+    }
+  ],
+  "audit_wall_seconds_before_output": 0.4182653371244669,
+  "confirmation_inference_run": false,
+  "cost_scope": "Archived attempt logs are counted once; mutable root aliases are not read. Process-wall sums measure cumulative process occupancy, not calendar elapsed time: HEAD overlapped the first acquisition. Retry waits and prevalidation are already inside those walls. Earlier historical metadata retrieval and command gaps are unmeasured. Payload bytes exclude HTTP/TLS overhead.",
+  "expected_files": 210,
+  "head_diagnostic": {
+    "body_bytes_read": 0,
+    "outcome": "All three HEAD routes timed out within the 35-second limit.",
+    "process_time": {
+      "exit_status": 0,
+      "max_rss_kbytes": 27056,
+      "system_seconds": 0.01,
+      "user_seconds": 0.06,
+      "wall_seconds": 35.41
+    },
+    "requests": 3
+  },
+  "interpretation": "The bounded recovery did not obtain a response body. Access failure supplies no new scientific comparison; the fixed 210-file study remains incomplete. Three HTTP retries belong to one process attempt and are not three goal turns.",
+  "missing_ids": [
+    "idmt_ibanez_fast_classical_2",
+    "idmt_ibanez_fast_classical_3",
+    "idmt_ibanez_fast_classical_4",
+    "idmt_ibanez_fast_classical_5",
+    "idmt_ibanez_fast_classical_6",
+    "idmt_ibanez_fast_classical_7",
+    "idmt_ibanez_fast_classical_8",
+    "idmt_ibanez_fast_country_1",
+    "idmt_ibanez_fast_country_2",
+    "idmt_ibanez_fast_country_3",
+    "idmt_ibanez_fast_country_4",
+    "idmt_ibanez_fast_country_5",
+    "idmt_ibanez_fast_folk_1",
+    "idmt_ibanez_fast_folk_2",
+    "idmt_ibanez_fast_folk_3",
+    "idmt_ibanez_fast_jazz_1",
+    "idmt_ibanez_fast_jazz_2",
+    "idmt_ibanez_fast_jazz_3",
+    "idmt_ibanez_fast_jazz_4",
+    "idmt_ibanez_fast_jazz_5",
+    "idmt_ibanez_fast_jazz_6",
+    "idmt_ibanez_fast_jazz_7",
+    "idmt_ibanez_fast_jazz_8",
+    "idmt_ibanez_fast_latin_1",
+    "idmt_ibanez_fast_latin_2",
+    "idmt_ibanez_fast_latin_3",
+    "idmt_ibanez_fast_latin_4",
+    "idmt_ibanez_fast_latin_5",
+    "idmt_ibanez_fast_latin_6",
+    "idmt_ibanez_fast_latin_7",
+    "idmt_ibanez_fast_latin_8",
+    "idmt_ibanez_fast_metal_1",
+    "idmt_ibanez_fast_metal_2",
+    "idmt_ibanez_fast_metal_3",
+    "idmt_ibanez_fast_metal_4",
+    "idmt_ibanez_fast_metal_5",
+    "idmt_ibanez_fast_metal_6",
+    "idmt_ibanez_fast_metal_7",
+    "idmt_ibanez_fast_metal_8",
+    "idmt_ibanez_fast_pop_1",
+    "idmt_ibanez_fast_pop_2",
+    "idmt_ibanez_fast_pop_3",
+    "idmt_ibanez_fast_pop_4",
+    "idmt_ibanez_fast_pop_5",
+    "idmt_ibanez_fast_pop_6",
+    "idmt_ibanez_fast_pop_7",
+    "idmt_ibanez_fast_pop_8",
+    "idmt_ibanez_fast_reggae_1",
+    "idmt_ibanez_fast_reggae_2",
+    "idmt_ibanez_fast_reggae_3",
+    "idmt_ibanez_fast_reggae_4",
+    "idmt_ibanez_fast_ska_1",
+    "idmt_ibanez_fast_ska_2",
+    "idmt_ibanez_fast_ska_3",
+    "idmt_ibanez_fast_ska_4",
+    "idmt_ibanez_fast_rock_1",
+    "idmt_ibanez_fast_rock_2",
+    "idmt_ibanez_fast_rock_3",
+    "idmt_ibanez_fast_rock_4",
+    "idmt_ibanez_fast_rock_5",
+    "idmt_ibanez_fast_rock_6",
+    "idmt_ibanez_fast_rock_7",
+    "idmt_ibanez_fast_rock_8",
+    "idmt_ibanez_slow_classical_1",
+    "idmt_ibanez_slow_classical_2",
+    "idmt_ibanez_slow_classical_3",
+    "idmt_ibanez_slow_classical_4",
+    "idmt_ibanez_slow_classical_5",
+    "idmt_ibanez_slow_classical_6",
+    "idmt_ibanez_slow_classical_7",
+    "idmt_ibanez_slow_classical_8",
+    "idmt_ibanez_slow_country_1",
+    "idmt_ibanez_slow_country_2",
+    "idmt_ibanez_slow_country_3",
+    "idmt_ibanez_slow_country_4",
+    "idmt_ibanez_slow_country_5",
+    "idmt_ibanez_slow_folk_1",
+    "idmt_ibanez_slow_folk_2",
+    "idmt_ibanez_slow_folk_3",
+    "idmt_ibanez_slow_jazz_1",
+    "idmt_ibanez_slow_jazz_2",
+    "idmt_ibanez_slow_jazz_3",
+    "idmt_ibanez_slow_jazz_4",
+    "idmt_ibanez_slow_jazz_5",
+    "idmt_ibanez_slow_jazz_6",
+    "idmt_ibanez_slow_jazz_7",
+    "idmt_ibanez_slow_jazz_8",
+    "idmt_ibanez_slow_latin_1",
+    "idmt_ibanez_slow_latin_2",
+    "idmt_ibanez_slow_latin_3",
+    "idmt_ibanez_slow_latin_4",
+    "idmt_ibanez_slow_latin_5",
+    "idmt_ibanez_slow_latin_6",
+    "idmt_ibanez_slow_latin_7",
+    "idmt_ibanez_slow_latin_8",
+    "idmt_ibanez_slow_metal_1",
+    "idmt_ibanez_slow_metal_2",
+    "idmt_ibanez_slow_metal_3",
+    "idmt_ibanez_slow_metal_4",
+    "idmt_ibanez_slow_metal_5",
+    "idmt_ibanez_slow_metal_6",
+    "idmt_ibanez_slow_metal_7",
+    "idmt_ibanez_slow_metal_8",
+    "idmt_ibanez_slow_pop_1",
+    "idmt_ibanez_slow_pop_2",
+    "idmt_ibanez_slow_pop_3",
+    "idmt_ibanez_slow_pop_4",
+    "idmt_ibanez_slow_pop_5",
+    "idmt_ibanez_slow_pop_6",
+    "idmt_ibanez_slow_pop_7",
+    "idmt_ibanez_slow_pop_8",
+    "idmt_ibanez_slow_reggae_1",
+    "idmt_ibanez_slow_reggae_2",
+    "idmt_ibanez_slow_reggae_3",
+    "idmt_ibanez_slow_reggae_4",
+    "idmt_ibanez_slow_ska_1",
+    "idmt_ibanez_slow_ska_2",
+    "idmt_ibanez_slow_ska_3",
+    "idmt_ibanez_slow_ska_4",
+    "idmt_ibanez_slow_rock_1",
+    "idmt_ibanez_slow_rock_2",
+    "idmt_ibanez_slow_rock_3",
+    "idmt_ibanez_slow_rock_4",
+    "idmt_ibanez_slow_rock_5",
+    "idmt_ibanez_slow_rock_6",
+    "idmt_ibanez_slow_rock_7",
+    "idmt_ibanez_slow_rock_8"
+  ],
+  "original_selection_freeze_unchanged": true,
+  "range_cache_exists": false,
+  "range_freeze_and_sources_unchanged": true,
+  "scientific_goal_complete": false,
+  "status": "incomplete_source_unavailable",
+  "totals": {
+    "acquisition_process_wall_sum_seconds": 907.97,
+    "all_process_wall_sum_including_head_seconds": 943.38,
+    "all_requests_including_head": 113,
+    "failed_requests": 23,
+    "maximum_rss_kbytes_across_processes": 169424,
+    "payload_bytes": 443756103,
+    "requests": 110,
+    "retries": 17,
+    "retry_wait_seconds": 24.003002155572176,
+    "system_seconds_including_head": 0.7,
+    "user_seconds_including_head": 9.09
+  },
+  "verified_input_hashes": 441,
+  "verified_present": [
+    {
+      "audio_bytes": 5688944,
+      "audio_sha256": "4b78ccfc376e4d40a4058c429e6b4f16a6d1e49ee526461ce5b40fe767474ec1",
+      "cohort": "klangio_primary",
+      "id": "recording_1006_phone"
+    },
+    {
+      "audio_bytes": 5688944,
+      "audio_sha256": "d69b3361e4d4602e065d0633579056f43c3317799ad60cef68f963d0dfbae808",
+      "cohort": "klangio_primary",
+      "id": "recording_1006_line"
+    },
+    {
+      "audio_bytes": 5715404,
+      "audio_sha256": "f680f9c29096e2737c9a9e9b00afd3197ab61078cb39e981e9cb1a37b952420c",
+      "cohort": "klangio_primary",
+      "id": "recording_1007_phone"
+    },
+    {
+      "audio_bytes": 5715404,
+      "audio_sha256": "c67f9b0b533947c9d1a0605581766fa16ba6d3b744aae0007759a3601444e4c2",
+      "cohort": "klangio_primary",
+      "id": "recording_1007_line"
+    },
+    {
+      "audio_bytes": 5464034,
+      "audio_sha256": "df81d9c513df5b8f08382488266c71367273d949f92b94cc2a2455aed1236ed1",
+      "cohort": "klangio_primary",
+      "id": "recording_1010_phone"
+    },
+    {
+      "audio_bytes": 5464034,
+      "audio_sha256": "ae4bf912e29c3e7168537763cf1d8e06f7adc613bc63396933a58a1dd21fc87a",
+      "cohort": "klangio_primary",
+      "id": "recording_1010_line"
+    },
+    {
+      "audio_bytes": 6112304,
+      "audio_sha256": "a0e5cca88b84570614773f0a02c9371179a47346977863a7b3902255dcb5fff7",
+      "cohort": "klangio_primary",
+      "id": "recording_1015_phone"
+    },
+    {
+      "audio_bytes": 6112304,
+      "audio_sha256": "1ad53b4e7e1360c815f7d8f7b05e74a2e704f12da2ff0390211e582e8af523a3",
+      "cohort": "klangio_primary",
+      "id": "recording_1015_line"
+    },
+    {
+      "audio_bytes": 5468534,
+      "audio_sha256": "cbf826a03ace1962c59d1639f34da6c2e2ba55c8365363e9c15e107cd81e139d",
+      "cohort": "klangio_primary",
+      "id": "recording_1018_phone"
+    },
+    {
+      "audio_bytes": 5468534,
+      "audio_sha256": "936062f3e5f4969945dbceb808d7dbce8818232295187dbc4bd1f24ad41d5e20",
+      "cohort": "klangio_primary",
+      "id": "recording_1018_line"
+    },
+    {
+      "audio_bytes": 5247944,
+      "audio_sha256": "ef8f5bc7c6ca4bdcfa0d8b55c424db36ce2ade170a03a27953d71016da8fe5bc",
+      "cohort": "klangio_primary",
+      "id": "recording_1019_phone"
+    },
+    {
+      "audio_bytes": 5247944,
+      "audio_sha256": "6c233cab0eadae0228d178d50109d5ec64c4c9a1639e10a1a7a436392b073b75",
+      "cohort": "klangio_primary",
+      "id": "recording_1019_line"
+    },
+    {
+      "audio_bytes": 5728634,
+      "audio_sha256": "5757219aa743f6e0eaaa11795e2ba10abf31bb522b7f4fded9e6678df02b094a",
+      "cohort": "klangio_primary",
+      "id": "recording_1020_phone"
+    },
+    {
+      "audio_bytes": 5728634,
+      "audio_sha256": "9e7c0b99bbc421d0a12b68ee5483e3791eb0fb38cdbbca04fe0bb704888ea24b",
+      "cohort": "klangio_primary",
+      "id": "recording_1020_line"
+    },
+    {
+      "audio_bytes": 5261174,
+      "audio_sha256": "6e898738013997e110f2fc6e00e558ea8e31b41aeddf830d2112e05c13a67b61",
+      "cohort": "klangio_primary",
+      "id": "recording_1025_phone"
+    },
+    {
+      "audio_bytes": 5261174,
+      "audio_sha256": "09467b88cdcaa276f25367880550a6d3f496d0833bb0c5a58eb782786d163e1f",
+      "cohort": "klangio_primary",
+      "id": "recording_1025_line"
+    },
+    {
+      "audio_bytes": 5235596,
+      "audio_sha256": "1adbe3edd87c3f06282f314fa34fccf336c555a17baff72fcfffb2832cf1acdf",
+      "cohort": "klangio_primary",
+      "id": "recording_1027_phone"
+    },
+    {
+      "audio_bytes": 5235596,
+      "audio_sha256": "efa16bfc8be43c8fa5a07e7e696917186087ea2fcdc92e8ee50fb3461c398707",
+      "cohort": "klangio_primary",
+      "id": "recording_1027_line"
+    },
+    {
+      "audio_bytes": 5234714,
+      "audio_sha256": "680bc5597e3c40e715f9218b95ef7729bcd68a05a2ec4aaeb258795f0cef5ed9",
+      "cohort": "klangio_primary",
+      "id": "recording_1028_phone"
+    },
+    {
+      "audio_bytes": 5234714,
+      "audio_sha256": "7efabdf96bf486d305df4732a2e00b69a4a429408d8dbd4f1606af0165e57eb5",
+      "cohort": "klangio_primary",
+      "id": "recording_1028_line"
+    },
+    {
+      "audio_bytes": 5177384,
+      "audio_sha256": "2ab4031a3ec1ed362d47a078cb578960ae2f203fd718b42027d47048b5fd6490",
+      "cohort": "klangio_primary",
+      "id": "recording_2002_phone"
+    },
+    {
+      "audio_bytes": 5177384,
+      "audio_sha256": "126e0fc8f204a6c49f68b223eb54cbf82d20af1f22ba27ac375302ca73b74866",
+      "cohort": "klangio_primary",
+      "id": "recording_2002_line"
+    },
+    {
+      "audio_bytes": 5190614,
+      "audio_sha256": "97b39351ba8343ce28d1140ec1e5ef50e77a0a80cd2e0dbb9b40e77134f9c163",
+      "cohort": "klangio_primary",
+      "id": "recording_2003_phone"
+    },
+    {
+      "audio_bytes": 5190614,
+      "audio_sha256": "7cc61598e1a7ed57fa1bf0edecddbdf11435c97b67e940aea560031abd69ab6e",
+      "cohort": "klangio_primary",
+      "id": "recording_2003_line"
+    },
+    {
+      "audio_bytes": 5486084,
+      "audio_sha256": "41f0e0e77d6d86aae74a2f59d8bfbdd23c9b4c56f0ed6991512ccd40653c919c",
+      "cohort": "klangio_primary",
+      "id": "recording_2006_phone"
+    },
+    {
+      "audio_bytes": 5486084,
+      "audio_sha256": "23cbeb665a33ecf72f1f4ceaadf4ac50dd7788c1d6c93403cff98425f51d7297",
+      "cohort": "klangio_primary",
+      "id": "recording_2006_line"
+    },
+    {
+      "audio_bytes": 5239124,
+      "audio_sha256": "4de4c5f0abf1305a54e08f596d30fd1d7063fdfc642fc3832ae04ee39d9f1767",
+      "cohort": "klangio_primary",
+      "id": "recording_2012_phone"
+    },
+    {
+      "audio_bytes": 5239124,
+      "audio_sha256": "58ee8cf87f5d843dc6eb022fcc419f4f6f61ac8b71bb6eedf4869c8fe3b7aa31",
+      "cohort": "klangio_primary",
+      "id": "recording_2012_line"
+    },
+    {
+      "audio_bytes": 5472854,
+      "audio_sha256": "1d34807d694a8c5e0ef558ca31949579f3e95a14670eab9a9a04786e55f3ce1e",
+      "cohort": "klangio_primary",
+      "id": "recording_2013_phone"
+    },
+    {
+      "audio_bytes": 5472854,
+      "audio_sha256": "5c01be04bbfe584d96e31b35635b2ccb17a085d225e9830d58708d25e06afe4c",
+      "cohort": "klangio_primary",
+      "id": "recording_2013_line"
+    },
+    {
+      "audio_bytes": 5247944,
+      "audio_sha256": "d70242c7ec70779854eb86f53968d6840a93ceb7c30364384778c82de97498cf",
+      "cohort": "klangio_primary",
+      "id": "recording_2014_phone"
+    },
+    {
+      "audio_bytes": 5247944,
+      "audio_sha256": "fd2da07f4f7495c28c37f2abf0f4955abb4d8fa874f40c9393622dbbd37451e3",
+      "cohort": "klangio_primary",
+      "id": "recording_2014_line"
+    },
+    {
+      "audio_bytes": 5468444,
+      "audio_sha256": "17578ac1ebf75a3e888021c5d6d268478e208a49c67de526e674fbce52401fcc",
+      "cohort": "klangio_primary",
+      "id": "recording_2015_phone"
+    },
+    {
+      "audio_bytes": 5468444,
+      "audio_sha256": "9aab4be1a8ef122a910b32018bba078033472a8d560b6b03e93e8bc03bd1d612",
+      "cohort": "klangio_primary",
+      "id": "recording_2015_line"
+    },
+    {
+      "audio_bytes": 5247944,
+      "audio_sha256": "f5bd9e45114ffc3e9b1e2f1f567c5df870c2df50866960c5cb1e91d581c8fb7e",
+      "cohort": "klangio_primary",
+      "id": "recording_2016_phone"
+    },
+    {
+      "audio_bytes": 5247944,
+      "audio_sha256": "39941719553e3fbf2fff7addf9cecfb1abe84cd8908acf3d1934afc3043fb528",
+      "cohort": "klangio_primary",
+      "id": "recording_2016_line"
+    },
+    {
+      "audio_bytes": 5309684,
+      "audio_sha256": "eff078f169083d147429cdfd401927e8e62e03981ba64a02dcb60342843733dd",
+      "cohort": "klangio_primary",
+      "id": "recording_2017_phone"
+    },
+    {
+      "audio_bytes": 5309684,
+      "audio_sha256": "0ae5591d6f0731f0fdd1fb4c6fc88d1fb6b329408b30641d26899783048279ce",
+      "cohort": "klangio_primary",
+      "id": "recording_2017_line"
+    },
+    {
+      "audio_bytes": 5239124,
+      "audio_sha256": "a2b69cfecf6200ebb3622db5554411fd83f267a448cf1f43c86cb68d86efbef6",
+      "cohort": "klangio_primary",
+      "id": "recording_2019_phone"
+    },
+    {
+      "audio_bytes": 5239124,
+      "audio_sha256": "9fcec20b4fd8ba378341b448d07a8942e45dec2c8728c475ab71ca6a92b23340",
+      "cohort": "klangio_primary",
+      "id": "recording_2019_line"
+    },
+    {
+      "audio_bytes": 5177384,
+      "audio_sha256": "a9577b4f3067e50ef9afb805d25ab54602ae0088ac1ebe6306d3f72b2c4dfdb5",
+      "cohort": "klangio_primary",
+      "id": "recording_2020_phone"
+    },
+    {
+      "audio_bytes": 5177384,
+      "audio_sha256": "6fa53508141c630c14c4044b3ef0c1995065acc1a7ecd97806735b3a1fd88ee5",
+      "cohort": "klangio_primary",
+      "id": "recording_2020_line"
+    },
+    {
+      "audio_bytes": 5419934,
+      "audio_sha256": "ea6cb2f2dfeae3831cd026e25a083cda3a922d751b785bceaad7487c93007798",
+      "cohort": "klangio_primary",
+      "id": "recording_2021_phone"
+    },
+    {
+      "audio_bytes": 5419934,
+      "audio_sha256": "7c510651214cc33c6b4cdbdc95c23124fb170699cccbcd90c0914d1dc6ecff39",
+      "cohort": "klangio_primary",
+      "id": "recording_2021_line"
+    },
+    {
+      "audio_bytes": 5455214,
+      "audio_sha256": "329c3757076b1e7a34ee8ffca20637ab4fe0295d48c6311f3e150993ec55a6d7",
+      "cohort": "klangio_primary",
+      "id": "recording_2023_phone"
+    },
+    {
+      "audio_bytes": 5455214,
+      "audio_sha256": "3d22cee048f979cd7a339b9941f38a6f17678a6763999eb1a21d237c01a61591",
+      "cohort": "klangio_primary",
+      "id": "recording_2023_line"
+    },
+    {
+      "audio_bytes": 5274404,
+      "audio_sha256": "fa724254203e5ea2327cd1f7ca5cd2d35538123ce71f90636b8a66b04d5cb9ad",
+      "cohort": "klangio_primary",
+      "id": "recording_2024_phone"
+    },
+    {
+      "audio_bytes": 5274404,
+      "audio_sha256": "a5ea32bae29bc72fb32a598920dc2404391790b9c507969344d486716642f6f0",
+      "cohort": "klangio_primary",
+      "id": "recording_2024_line"
+    },
+    {
+      "audio_bytes": 5494904,
+      "audio_sha256": "ac7c4fef4ada5228ce692d6f512885bf1791f3becb0640ccea84a0bba8237924",
+      "cohort": "klangio_primary",
+      "id": "recording_2025_phone"
+    },
+    {
+      "audio_bytes": 5494904,
+      "audio_sha256": "6c6472c9c1ad843ca2fdb5094ebc8752e0e4f8ee20dc07c961fef9b2ccb3ddf8",
+      "cohort": "klangio_primary",
+      "id": "recording_2025_line"
+    },
+    {
+      "audio_bytes": 5230304,
+      "audio_sha256": "a5df45f9cac88beddccd690bb5f21d660b097b522063d9383b19e1c6c4183617",
+      "cohort": "klangio_primary",
+      "id": "recording_2027_phone"
+    },
+    {
+      "audio_bytes": 5230304,
+      "audio_sha256": "60bc33023ac7adb21535bef384637e749dcb51b2cc745306f86f81f9136ab292",
+      "cohort": "klangio_primary",
+      "id": "recording_2027_line"
+    },
+    {
+      "audio_bytes": 5230304,
+      "audio_sha256": "3648518fb99d3886706e7f541dcc9693c9d7a2f4f0512ce3692a48d40b8e5ec9",
+      "cohort": "klangio_primary",
+      "id": "recording_2028_phone"
+    },
+    {
+      "audio_bytes": 5230304,
+      "audio_sha256": "386cf940c606b48a09eef717064e2e95871a2f04e19d94524c611d8fb5596674",
+      "cohort": "klangio_primary",
+      "id": "recording_2028_line"
+    },
+    {
+      "audio_bytes": 5658074,
+      "audio_sha256": "1e6396e78e4208fb5b8ce5cc51354ffb238659562b7e8e725fbc10546ff4cfe9",
+      "cohort": "klangio_primary",
+      "id": "recording_4002_phone"
+    },
+    {
+      "audio_bytes": 5658074,
+      "audio_sha256": "1612c39b84d7374260cc2456ad0a7f9363afc5bde20abd2f3d7900d113da299d",
+      "cohort": "klangio_primary",
+      "id": "recording_4002_line"
+    },
+    {
+      "audio_bytes": 4970114,
+      "audio_sha256": "da40c4faf81bc32b027c1fdaf30e0a831adec3ae3dcc8f03b4673a44baa13ac0",
+      "cohort": "klangio_primary",
+      "id": "recording_4006_phone"
+    },
+    {
+      "audio_bytes": 4970114,
+      "audio_sha256": "410d36bd7c1dcf9351ac07c01b0e8381d75ab10c4f95ed69783ab71fd7706f0d",
+      "cohort": "klangio_primary",
+      "id": "recording_4006_line"
+    },
+    {
+      "audio_bytes": 5455214,
+      "audio_sha256": "f775520e760a1f902bc0dc63822dd331fc10385193ae099e54b8122f7a739b05",
+      "cohort": "klangio_primary",
+      "id": "recording_4010_phone"
+    },
+    {
+      "audio_bytes": 5455214,
+      "audio_sha256": "9087ae30ad00cdac919926aa73157b093339203583a4bb73c4efc2da479845a6",
+      "cohort": "klangio_primary",
+      "id": "recording_4010_line"
+    },
+    {
+      "audio_bytes": 4943654,
+      "audio_sha256": "0a5508b3c8e91a7b734b1f13db468626b07c8ce8db327391938ced25ff75d93e",
+      "cohort": "klangio_primary",
+      "id": "recording_4012_phone"
+    },
+    {
+      "audio_bytes": 4943654,
+      "audio_sha256": "6f474c488bba5487dd64a30680db95dc85ed24db6c053be1efa729166007f7a0",
+      "cohort": "klangio_primary",
+      "id": "recording_4012_line"
+    },
+    {
+      "audio_bytes": 5261264,
+      "audio_sha256": "eefcf52724f9efcbcc5f3b3bb743d9f430fe0a915ea1ca8a2e110c8c6d7a5a76",
+      "cohort": "klangio_primary",
+      "id": "recording_4016_phone"
+    },
+    {
+      "audio_bytes": 5261264,
+      "audio_sha256": "ba134ef14a5c4b7fca3d7f77273dbdb16ce4ee742f9c425b50560683d24ba726",
+      "cohort": "klangio_primary",
+      "id": "recording_4016_line"
+    },
+    {
+      "audio_bytes": 5225894,
+      "audio_sha256": "ab38065f632bfc6e26f9b55c4afb8f4d4a3a3399d6496d204099f3818068db1d",
+      "cohort": "klangio_primary",
+      "id": "recording_4017_phone"
+    },
+    {
+      "audio_bytes": 5225894,
+      "audio_sha256": "519b1669876c4dd5e83ef59246fb95ba7e2fb820c4104147e0e50e5d6bf3ba1c",
+      "cohort": "klangio_primary",
+      "id": "recording_4017_line"
+    },
+    {
+      "audio_bytes": 6526844,
+      "audio_sha256": "0d93773432d96ab31ebbbbd5678df56d90f72cf42d39dd7c92df9e54e6b1c036",
+      "cohort": "klangio_primary",
+      "id": "recording_4018_phone"
+    },
+    {
+      "audio_bytes": 6526844,
+      "audio_sha256": "cd2337c9c04901074d7c0c34675ec9be4dc8a135d02e3add77b1427acb95c159",
+      "cohort": "klangio_primary",
+      "id": "recording_4018_line"
+    },
+    {
+      "audio_bytes": 5344964,
+      "audio_sha256": "da1d29c3d8d441374a836e070b4d22e9e5a764d37eeaf7a88f0b5d3be924e19a",
+      "cohort": "klangio_primary",
+      "id": "recording_4019_phone"
+    },
+    {
+      "audio_bytes": 5344964,
+      "audio_sha256": "f272ddab91c0f1697046d767a6a1e6ce4dcd27c4df30fc72c91cd6588004ffd3",
+      "cohort": "klangio_primary",
+      "id": "recording_4019_line"
+    },
+    {
+      "audio_bytes": 4939244,
+      "audio_sha256": "149187d58bef03bf4010f8d6b9e32d31c3d87f0d9ab082aae368caf69cd441ba",
+      "cohort": "klangio_primary",
+      "id": "recording_4020_phone"
+    },
+    {
+      "audio_bytes": 4939244,
+      "audio_sha256": "0bd82aed25e7138b9b0f8150b255f1cb9bb93d84db955863427f35d503ec0364",
+      "cohort": "klangio_primary",
+      "id": "recording_4020_line"
+    },
+    {
+      "audio_bytes": 5265584,
+      "audio_sha256": "e9949e2d88543168806a6cde6be3a3f15950ab065f0f464acedfdfac51226c9b",
+      "cohort": "klangio_primary",
+      "id": "recording_4021_phone"
+    },
+    {
+      "audio_bytes": 5265584,
+      "audio_sha256": "08c90f4aa967ec24bf94d591eb51977246efadee363c74020504532bc5d77ba3",
+      "cohort": "klangio_primary",
+      "id": "recording_4021_line"
+    },
+    {
+      "audio_bytes": 5230304,
+      "audio_sha256": "42cd5190ae5f07c1e9d1739882b146747aefbc84b674fa09e1e19c55a45478e8",
+      "cohort": "klangio_primary",
+      "id": "recording_4022_phone"
+    },
+    {
+      "audio_bytes": 5230304,
+      "audio_sha256": "5232829c44cea3c85556ebcf38b0dc20e38fdcb32b679f665cfcedb69aea1c9e",
+      "cohort": "klangio_primary",
+      "id": "recording_4022_line"
+    },
+    {
+      "audio_bytes": 5269994,
+      "audio_sha256": "312648793a0a4f3ca58989a354e957502f74015bcae45864ade26d19526c236f",
+      "cohort": "klangio_primary",
+      "id": "recording_4024_phone"
+    },
+    {
+      "audio_bytes": 5269994,
+      "audio_sha256": "973ace3c38042eea18c478edc14252c5fec9898ecc238452512eb17c47d10853",
+      "cohort": "klangio_primary",
+      "id": "recording_4024_line"
+    },
+    {
+      "audio_bytes": 5274404,
+      "audio_sha256": "2eda6ff613d4e64eadabd16c543a5fc17b8b2795d02bffd200c5a4969957c8e4",
+      "cohort": "klangio_primary",
+      "id": "recording_4027_phone"
+    },
+    {
+      "audio_bytes": 5274404,
+      "audio_sha256": "836a3e1ef7bdd3039e0a4c77a82987c1b150ee4aa571abe4b710293e611fb992",
+      "cohort": "klangio_primary",
+      "id": "recording_4027_line"
+    },
+    {
+      "audio_bytes": 5243534,
+      "audio_sha256": "2f7a0d809b871c5bb7201e8f297dcf6ef3a2c338e30ddc7e13c248e1e78ac5d9",
+      "cohort": "klangio_constant_control",
+      "id": "recording_4011_phone"
+    },
+    {
+      "audio_bytes": 5243534,
+      "audio_sha256": "977ec98c978a0ce093ceba86c6b02748dc8541811d36d0ea27f3444cd46332d1",
+      "cohort": "klangio_constant_control",
+      "id": "recording_4011_line"
+    },
+    {
+      "audio_bytes": 5292736,
+      "audio_sha256": "fde088d4163e95bf29c0c9283438b481ea7456ffc5337ce04547606eec950a43",
+      "cohort": "idmt_ibanez",
+      "id": "idmt_ibanez_fast_classical_1"
+    }
+  ]
+}

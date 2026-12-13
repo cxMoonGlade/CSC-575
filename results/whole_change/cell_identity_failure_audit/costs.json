@@ -1,0 +1,21 @@
+{
+  "completed_phase_seconds": {
+    "baseline_materialization_seconds": 0.5235786456614733,
+    "unlabelled_group_statistics_and_storage_seconds": 4.949504302814603,
+    "whitening_and_training_transform_seconds": 1.1662569623440504
+  },
+  "failed_fit_internal_seconds": 9.655793575569987,
+  "failed_fit_process": {
+    "complete_cpu_wall_rss_exit": true,
+    "elapsed_seconds": 10.4,
+    "exit_status": 1.0,
+    "max_rss_kib": 4830932.0,
+    "path": "results/whole_change/cell_identity_fit_predict_time.txt",
+    "system_seconds": 3.18,
+    "user_seconds": 10.42
+  },
+  "failing_solver_internal_seconds": 1.3204088192433119,
+  "global_research_cost_complete": false,
+  "observation_audit_run": "results/whole_change/cell_identity_observation_audit/run.json",
+  "scope": "Failed first fit and its existing moments/baseline preparation; nested times are not added to process wall. Prior extraction/observation/target stages are linked via the observation audit. The outer failure-audit timer is published after exit. No total historical or deployment-cost completeness claim."
+}

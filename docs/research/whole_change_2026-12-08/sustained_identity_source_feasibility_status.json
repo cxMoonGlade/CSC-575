@@ -1,0 +1,40 @@
+{
+  "status": "source_review_complete_design_not_frozen",
+  "source_report": "docs/research/whole_change_2026-12-08/sustained_identity_source_feasibility.json",
+  "source_report_sha256": "74911925b518cfbf5de26ed171eba99de25b037ef4baf95968d20b198381d3f7",
+  "subsequent_design_review": {
+    "preferred_question": "Match supervision to the fixed native-event output cell, rather than assume that dense supervision at other times will improve a point readout at attacks.",
+    "possible_fixed_contrast": "Point versus complete event-cell mean, crossed with local-only, projected-chroma-only and combined linear heads, all using the same full-cell mixed reference targets and prediction grid. This remains a proposal, not a selected protocol.",
+    "attribution_limit": "Such a comparison tests representation aggregation and source complementarity within the new head. It does not isolate the causal role of the released model's pulse-training objective or establish a dense-supervision advantage."
+  },
+  "authorization_and_current_geometry": {
+    "authorization": "The user's active goal already authorizes the necessary reversible local research. The source report's historical phrases 'after authorization' and 'if authorized' do not request new user permission. Execution is pending scientific design and a prospective freeze.",
+    "tail_observation": "All 38,567 current native events have indices inside the true-audio frame crop; zero event centres are at or after the audio end. The source report's tail warning concerns a generic implementation boundary, not an observed defect in these 418 files."
+  },
+  "data_constraint_reported_by_separate_review": {
+    "artifact": "results/whole_change/sustained_identity_data_feasibility_r2/feasibility.json",
+    "claim": "Fold 3 pooled and IDMT training have no A#:min reference support although held-out material does; Klangio has support for 12 of 24 classes. A#:min has two source groups, jazz_5 and jazz_7, both assigned to that old fold; it is not a singleton-group class.",
+    "independently_verified_in_this_source_review": false,
+    "consequence": "The old n13 split is a design choice, not a necessary restriction on a new study. Preserve its frozen data and results. Before any new fit, a separately prespecified source-group leave-one-group-out design can avoid training-class absence if every class has support in at least two groups. This does not justify dropping classes, leaking the held-out group's labels, or adding root/quality factorization without a separate scientific reason.",
+    "remaining_limit": "Two supporting groups permit class coverage in each leave-one-group-out training set but do not establish adequate within-class diversity. All current material remains exposed development material."
+  },
+  "new_split_design_review_not_selected": {
+    "recommendation": "Prefer transparent leave-one-source-group-out to a new multilabel group-balancing assignment if its cost is acceptable. No split seed is selected by outcomes; all 145 groups are held out once, with related channels, instruments and tempi together.",
+    "training_comparability": "All new ablations must use the same new splits. Existing n13 calibrated outputs can remain historical comparisons, but they were trained with different training-group sets and are not a matched readout ablation.",
+    "fits_for_three_heads": 435,
+    "fits_for_two_units_by_three_heads": 870,
+    "native_event_rows": 38567,
+    "training_rows_over_all_logo_fits_per_head": 5553648,
+    "training_row_work_ratio_to_fivefold_per_head": 36,
+    "one_logits_pass_MAC_over_three_heads_and_all_logo_fits": 207928581120,
+    "one_logits_pass_MAC_over_six_heads_and_all_logo_fits": 415857162240,
+    "combined_augmented_781_gram_bytes_float64": 4879688,
+    "all_145_group_gram_bytes_float64_per_readout_unit": 707554760,
+    "combined_event_gram_outer_product_terms_per_readout_unit": 23524365887,
+    "point_plus_cell_768_float32_bytes": 236955648,
+    "cost_scope": "Algebraic upper counts use all 38,567 cells, including cells that may carry no loss. MAC means one multiply-accumulate; gradients and optimizer iterations add work. Gram accumulation can reuse group totals but numerical decomposition and training remain additional. These are not timings or a commitment to this penalty, storage layout or solver. No network or fit was run."
+  },
+  "new_network_runs": 0,
+  "new_fits": 0,
+  "new_protocol_freezes": 0
+}

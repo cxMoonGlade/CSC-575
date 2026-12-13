@@ -1,0 +1,296 @@
+{
+  "available_and_missing_data": {
+    "already_saved": "n16 retains S and final E for each original segment, plus fixed native event geometry.",
+    "missing": "C was not exported by the returned output_dict or n16; its recovery is not provided by the current caches.",
+    "source_only_review": "No additional result tables or tensor payloads were opened for this stage review."
+  },
+  "conceptual_intervention": {
+    "contrast": "H(C_i,S_i) versus H(C_i,S_i_with_shared_interval_from_j), read at the original native event index.",
+    "failure_conditions": [
+      "A splice can create an artificial transition, and the combined C/S input may differ from joint training inputs.",
+      "A null intervention effect is conditional on the chosen recipient and does not prove S is irrelevant elsewhere.",
+      "An observed effect attributes an internal model pathway, not the specific timing mechanism needed by the research question."
+    ],
+    "identifiable": "Conditional computational effect of the shared-interval S tensor substitution on the final output, holding the recipient C and other inputs fixed.",
+    "input": "Existing audio, original overlapping segments and native event indices. C_i and S_i denote the recipient segment tensors; S_j comes from the existing alternate segment.",
+    "not_identifiable": [
+      "Pulse position alone: S substitution can change action-channel amplitudes, widths, positions and shapes together.",
+      "A complete C-versus-S decomposition of original context effects: nonshared inputs, recurrent states and interactions remain.",
+      "Pure chord identity versus final chord-pulse phase: the model does not expose independently supervised identity and pulse-gating variables.",
+      "Physical acoustic causation, prediction reliability, preservation of original matches, or full-path improvement."
+    ],
+    "operation": "Keep C_i and recipient S_i outside the shared absolute-time interval unchanged. Substitute S_j at corresponding shared global-frame positions and recompute only H at the unchanged recipient segment layout.",
+    "status": "not_executed_not_a_frozen_experiment"
+  },
+  "costs": {
+    "current_review": {
+      "cpu_seconds": null,
+      "formal_timing_recorded": false,
+      "model_forward_calls": 0,
+      "new_audio_reads": 0,
+      "new_predictions": 0,
+      "scope": "Source text/hash review and writing only; current review and prior interactive reasoning were not benchmarked.",
+      "wall_seconds": null
+    },
+    "hypothetical_future_intervention": {
+      "additional_C_dtype_assumption": "float32, matching current inference exports",
+      "additional_C_uncompressed_bytes_per_segment": 96096,
+      "extra_computation": "At least additional final-head evaluations for the specified substitutions, plus capture/export/IO/hash costs. No runtime estimate has been measured.",
+      "full_acoustic_schedule": "Original segmentation can be retained; obtaining unsaved C requires an instrumented replay.",
+      "guarantee": "Neither zero additional computation nor a method-level accuracy/recall guarantee is established."
+    }
+  },
+  "date": "2026-12-08",
+  "decision": {
+    "authorization_boundary": "This is a scientific design decision, not an approval block. The continuing research goal already authorizes reasonable necessary work.",
+    "execute_now": false,
+    "reason": "The proposed tensor intervention attributes a computational path but does not identify the required pulse-localization versus chord-identity decomposition. The unsupervised class-axis interpretation of the intermediate chord branch is also unsupported.",
+    "retained_use": "A conditional strum-input substitution remains an available model-graph diagnostic; it is not adopted as a layer, feature, or selector search."
+  },
+  "facts": [
+    {
+      "claim": "For the actual 10-second, 16-kHz input at 100 frames/s, each segment has 1001 centered analysis frames. C has shape (1,1001,24), S (1,1001,3), concatenation (1,1001,27), and final E (1,1001,24).",
+      "configuration_source": "Prior checkpoint audit establishes actual sample rate, fps and segment length; FFT/hop are constructor-defined.",
+      "evidence": [
+        {
+          "file": "model.py",
+          "lines": [
+            282,
+            335
+          ]
+        },
+        {
+          "file": "model.py",
+          "lines": [
+            344,
+            364
+          ]
+        }
+      ],
+      "status": "code_fact"
+    },
+    {
+      "claim": "C and S share logmel and initial batch normalization, but each uses its own four convolution blocks, two-layer bidirectional GRU with hidden size 256, linear projection, and sigmoid. Final H adds another one-layer bidirectional GRU with hidden size 256 and a 512-to-24 linear layer.",
+      "evidence": [
+        {
+          "file": "model.py",
+          "lines": [
+            101,
+            156
+          ]
+        },
+        {
+          "file": "model.py",
+          "lines": [
+            323,
+            360
+          ]
+        }
+      ],
+      "status": "code_fact"
+    },
+    {
+      "claim": "The returned chords_output is final E. The temporary C variable named chords_output is overwritten before the return. Training applies masked BCE to S and unmasked BCE to E, then adds the two losses. There is no separate loss on C in the read implementation.",
+      "evidence": [
+        {
+          "file": "model.py",
+          "lines": [
+            352,
+            365
+          ]
+        },
+        {
+          "file": "lit.py",
+          "lines": [
+            111,
+            126
+          ]
+        },
+        {
+          "file": "lit.py",
+          "lines": [
+            225,
+            234
+          ]
+        }
+      ],
+      "status": "code_fact"
+    },
+    {
+      "boundary_note": "The literal Python slice is recorded; edge-slice behavior is not silently replaced with an ideal four-frame target at segment boundaries.",
+      "claim": "Chord targets start at zero and set the event class at the literal slice bgn_frame-1:bgn_frame+3. Strum targets encode distance to action onsets clipped at 0.05 seconds and transformed as 1-20*distance, with masking. These are pulse targets, not sustained chord labels.",
+      "evidence": [
+        {
+          "file": "data.py",
+          "lines": [
+            169,
+            210
+          ]
+        },
+        {
+          "file": "data.py",
+          "lines": [
+            214,
+            245
+          ]
+        }
+      ],
+      "status": "code_fact"
+    },
+    {
+      "claim": "The detector thresholds and interpolates S after neural inference, then reads final E at round(event_time*fps). The concat and joint head contain no such detector or rounding operation.",
+      "evidence": [
+        {
+          "file": "lit.py",
+          "lines": [
+            237,
+            266
+          ]
+        },
+        {
+          "file": "lit.py",
+          "lines": [
+            311,
+            331
+          ]
+        },
+        {
+          "file": "model.py",
+          "lines": [
+            352,
+            360
+          ]
+        }
+      ],
+      "status": "code_fact"
+    },
+    {
+      "claim": "The optimizer uses self.model.parameters(); there is no detach in the C/S concat. Inference uses eval mode and no_grad, disabling dropout.",
+      "evidence": [
+        {
+          "file": "lit.py",
+          "lines": [
+            202,
+            222
+          ]
+        },
+        {
+          "file": "model.py",
+          "lines": [
+            352,
+            360
+          ]
+        },
+        {
+          "file": "infer_utils.py",
+          "lines": [
+            100,
+            108
+          ]
+        }
+      ],
+      "status": "code_fact"
+    }
+  ],
+  "inferences": [
+    {
+      "claim": "Final chord loss has gradient paths through both C and S; S also has its direct pulse loss. Therefore absence of direct C supervision does not mean C is untrained.",
+      "status": "graph_inference_not_author_claim"
+    },
+    {
+      "boundary": "This is a representational symmetry of the read graph/loss, not an empirical finding about the learned checkpoint or a claim that C contains no chord information.",
+      "claim": "The present objective does not identify C channel indices with chord labels: permuting the C output channels and compensating the corresponding input columns in both directions of the final GRU leaves S, final E, and the specified losses unchanged.",
+      "status": "graph_inference_not_author_claim"
+    },
+    {
+      "claim": "Holding the original event frame fixed excludes detector reselection of a different readout frame. It does not distinguish a phase/shape change of final class-specific pulses from a change of the encoded identity at that same frame.",
+      "status": "design_inference"
+    }
+  ],
+  "pinned_source_commit": "929e403f3256b055c1eea27064ae39f36905359e",
+  "prior_checkpoint_audit": {
+    "basis": "Previously read CPU checkpoint metadata and relevant state-dict shapes; current source code and hashes verified.",
+    "checkpoint_reloaded_in_current_review": false,
+    "checkpoint_sha256": "80297850d7d2150093d5ae2bcb090466566ad24fa835a5c1e67f16ca38a3ea44",
+    "path": "docs/research/whole_change_2026-12-08/overlap_context_source_audit.json",
+    "sha256": "9115131a5b4c2423aad661bf64537f8c3ebaf292ee3cffeda0d24c6aea8b4e8c"
+  },
+  "schema": "overlap_context_stage_review_v1",
+  "source_files": {
+    "/home/cx/Documents/csc475/Proj/chordrec/strum_external.py": {
+      "read_depth": "Original adapter reviewed in the preceding source/replay review; not re-executed or fully reread during the current stage review.",
+      "read_lines_inclusive": [
+        [
+          1,
+          240
+        ]
+      ],
+      "sha256": "44863db23868d03189782fffcb836ece13897843d7ebc8b43566da811522f283"
+    },
+    "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/data.py": {
+      "read_depth": "Relevant executable functions read directly; no network execution or inference in this review.",
+      "read_lines_inclusive": [
+        [
+          130,
+          245
+        ]
+      ],
+      "sha256": "4d4461fff7963e2f1e08a58803ccba44c7480561fdbc71f9cdfe93c54acb8627"
+    },
+    "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/infer_utils.py": {
+      "read_depth": "Relevant executable functions read directly; no network execution or inference in this review.",
+      "read_lines_inclusive": [
+        [
+          78,
+          113
+        ]
+      ],
+      "sha256": "b51f3bfee58deb83bcf6528a962cfb8be197fe3e633f2580b16763508b3db46d"
+    },
+    "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/lit.py": {
+      "read_depth": "Relevant executable functions read directly; no network execution or inference in this review.",
+      "read_lines_inclusive": [
+        [
+          1,
+          180
+        ],
+        [
+          185,
+          234
+        ],
+        [
+          237,
+          342
+        ]
+      ],
+      "sha256": "9f3ba413b536d25b6ef0bc71ec8acfd46dba1f74364ee0ac325ae14a89529dad"
+    },
+    "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/model.py": {
+      "read_depth": "Relevant executable functions read directly; no network execution or inference in this review.",
+      "read_lines_inclusive": [
+        [
+          1,
+          367
+        ]
+      ],
+      "sha256": "8724a077524662e037548549637fbbf2b09e8991259a128b2b620331924d6396"
+    }
+  },
+  "status": "source_review_complete_intervention_not_executed",
+  "terminology": {
+    "C": "Intermediate 24-channel chord-branch sigmoid tensor; not assumed to have supervised class-axis semantics.",
+    "E": "Final 24-class sigmoid tensor after the joint chord head.",
+    "H": "One-layer bidirectional chord GRU, final linear projection, and sigmoid; inference dropout is inactive.",
+    "S": "Three-channel strum-branch sigmoid tensor, directly supervised against action-specific onset regression targets.",
+    "native_event_index": "The original detector-derived rounded frame index; held fixed in n16."
+  },
+  "unknowns": [
+    "Exact historical checkpoint training logs and whether any earlier training stage used extra intermediate supervision were not read.",
+    "Actual semantic organization or calibration of C channels is unmeasured.",
+    "No empirical outcome for the conceptual substitution exists."
+  ],
+  "writing_scope": {
+    "claim_source": "Specific pinned implementation and prior checkpoint audit, not a field overview.",
+    "overview_reviews_requirement": "No broad overview claim is made; unrelated reviews are not added to this source-specific note."
+  }
+}

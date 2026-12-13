@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-06/third_state_timing.py", line 169, in <module>
+    benchmark(parser.parse_args().study)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-06/third_state_timing.py", line 83, in benchmark
+    hashes[str(path.relative_to(ROOT))] = digest(path)
+               ~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/cx/miniforge3/lib/python3.13/pathlib/_local.py", line 385, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: 'results/whole_change/third_state_confirmation/evaluation/predictions/idmt_ibanez_fast_classical_1/joint_model.csv' is not in the subpath of '/home/cx/Documents/csc475/Proj'

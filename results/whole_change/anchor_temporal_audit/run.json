@@ -1,0 +1,96 @@
+{
+  "annotation_counts": {
+    "edge_signal_rows": 167720,
+    "original_abas": 2274,
+    "original_runs": 9264,
+    "own_edges": 41930,
+    "paired_performances": 81,
+    "paired_source_grid_signal_rows": 648,
+    "records": 1122,
+    "zero_support_records": 26
+  },
+  "audit_internal_seconds_before_output": 20.114291291683912,
+  "audit_source_sha256": "5f578c15126faebbb3a6350c8778d99ebfebb0495c2afa1573693039dd5e5696",
+  "central_metric_matcher_reused": true,
+  "checked": {
+    "array_elements": 2118656,
+    "cells_support_checked": 66529,
+    "edge_signal_rows_checked": 260980,
+    "recursive_values": 13537863
+  },
+  "counts": {
+    "abas": 2274,
+    "cells": 66529,
+    "edges": 65245,
+    "files": 1122,
+    "grids": 1284,
+    "own_cells": 43052,
+    "own_edges": 41930,
+    "runs": 9264
+  },
+  "freeze_sha256": "41c1069aa3af0a307f62e4d63f8c2ce512a40c68c8b6b4902506ff32b9832401",
+  "internal_stage_wall_seconds": {
+    "annotate": 13.58978490717709,
+    "observe": 53.6406842879951,
+    "prepare": 3.2520796712487936
+  },
+  "limits": [
+    "Raw FFT and raw zero-frame fractions were not independently re-extracted. Their saved vector consistency, range and shared geometric support were checked.",
+    "Historical older Klangio frame hashes remain unknown; this audit checks the new freeze and preserved old-event bindings.",
+    "Paired channels use shared file clocks; acoustic offset and drift remain unknown.",
+    "This is an audit of an exposed-data diagnostic, not a predictive method confirmation."
+  ],
+  "maximum_absolute_numeric_differences": {
+    "distance": 6.661338147750939e-16,
+    "projected_pool": 4.440892098500626e-16,
+    "rank": 0.0
+  },
+  "numeric_scope": "All persisted vectors and distances; SciPy exact-tie ranks and Spearman; cached chroma pooling; complete frame-cell support geometry; all references, original IDs, ABA labels, own-grid summaries and prior outcome copies.",
+  "numerical_comparison_tolerance": "1e-12 absolute for alternate reduction orders; exact midranks; 1e-10 for recomputed old duration sums. These are audit precision checks, not signal thresholds.",
+  "populations": {
+    "confirmation": 24,
+    "constructed_exposed": 704,
+    "idmt_128_exposed": 128,
+    "idmt_ibanez": 128,
+    "klangio_constant_control": 2,
+    "klangio_primary": 80,
+    "onset_confirmation_exposed": 24,
+    "original_confirmation_exposed": 16,
+    "original_development": 16
+  },
+  "raw_extraction_repeated": false,
+  "reference_edge_categories": {
+    "matched_reference_change": 4675,
+    "outside_reference": 3328,
+    "stable_interior": 32915,
+    "unmatched_nonstable": 1012
+  },
+  "status": "passed",
+  "summary_rows": 44288,
+  "whole_process_diagnostic_costs": {
+    "annotate": {
+      "exit_status": 0.0,
+      "path": "results/whole_change/anchor_temporal_annotate_process_time.txt",
+      "peak_rss_kib": 540292.0,
+      "system_seconds": 0.77,
+      "user_seconds": 16.17,
+      "wall_seconds": 14.04
+    },
+    "observe": {
+      "exit_status": 0.0,
+      "path": "results/whole_change/anchor_temporal_observe_process_time.txt",
+      "peak_rss_kib": 452268.0,
+      "system_seconds": 3.35,
+      "user_seconds": 53.68,
+      "wall_seconds": 54.13
+    },
+    "prepare": {
+      "exit_status": 0.0,
+      "path": "results/whole_change/anchor_temporal_prepare_process_time.txt",
+      "peak_rss_kib": 130084.0,
+      "system_seconds": 0.39,
+      "user_seconds": 6.21,
+      "wall_seconds": 3.65
+    }
+  }
+}

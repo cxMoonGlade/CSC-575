@@ -1,0 +1,28 @@
+{
+  "populations_audited": [
+    "exposed",
+    "idmt"
+  ],
+  "verified_files": 6257,
+  "gates": {
+    "primary_klangio_joint_and_every_match_identity": true,
+    "every_control_preserves_duration_and_match_identity": true,
+    "idmt_pooled_duration_and_every_file_match_identity": true
+  },
+  "all_required_gates_available": true,
+  "all_required_gates_pass": true,
+  "frozen_gate_scope": "The original frozen gates preserve labelled changes; they are not changed by this later timing-only audit.",
+  "timing_only_preservation": {
+    "all40_timing_only_identities_preserved": false,
+    "controls_every_clip_timing_only_identities_preserved": false,
+    "idmt_every_file_timing_only_identities_preserved": false
+  },
+  "all_timing_only_identities_preserved": false,
+  "ready_for_fresh_confirmation": false,
+  "readiness_scope": "Passing frozen labelled gates alone does not meet the user's broader true-change preservation objective. Timing-only losses prevent progression to fresh confirmation; no new prediction is run.",
+  "audit_wall_before_final_write_seconds": 2.4560183044523,
+  "prediction_methods_run": false,
+  "new_predictions_persisted": false,
+  "scope": "Read-only verification of existing outputs. Isolated ABA effects are evaluator-only counterfactuals; no new selector or score search.",
+  "artifact_manifest_sha256": "5bc89d77466a7cfc0ced325c28733d21a06176fe42a5dd33e5e04ff7bb09abd5"
+}

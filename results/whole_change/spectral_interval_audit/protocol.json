@@ -1,0 +1,35 @@
+{
+  "recordings": [
+    "recording_4013",
+    "recording_4028"
+  ],
+  "channels": [
+    "phone",
+    "line"
+  ],
+  "selection": "Both exposed recordings changed by the prior relative decoder; every reference interval retained. This follows a contradictory example, not a representative sample.",
+  "window": "Centre min(1.0 s, reference duration) inside every reference interval. Flag whether full FFT support stays inside that interval.",
+  "spectral_settings": {
+    "sample_rate": 22050,
+    "fft": 8192,
+    "hop": 512,
+    "window": "hann",
+    "peak_frequency_range_hz": [
+      65,
+      2095
+    ],
+    "top_peaks": 20,
+    "cqt_midi_range": [
+      36,
+      95
+    ],
+    "bins_per_octave": 12,
+    "cqt_tuning": 0
+  },
+  "direct_fft_chroma": "Assign magnitude bins to nearest equal-tempered MIDI notes 36..95 and sum by pitch class; no note dictionary or chord fit.",
+  "harmonic_families": "Each retained peak at or below350Hz is only a candidate fundamental. Report other top20peaks within one FFT bin of its2nd..6th multiples. Missing matches do not establish missing partials.",
+  "template_description": "Equal triad templates rank directFFT/CQT/projection summaries descriptively; these ranks are not verified sounding chords or annotation corrections.",
+  "hypotheses": "Report full root-offset histograms and reference-to-template-label contingency tables. Exact fixed-permutation and time-offset compatibility are conditional checks on descriptive template labels, not ground truth tests. No offset is chosen to improve an evaluation score.",
+  "new_neural_inference": false,
+  "new_projection_extraction": false
+}

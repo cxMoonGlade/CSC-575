@@ -1,0 +1,482 @@
+{
+  "started_at_utc": "2026-12-04T19:22:05.092861+00:00",
+  "split": "confirmation",
+  "rounds": 1,
+  "config": {
+    "sample_rate": 22050,
+    "hop_length": 512,
+    "n_fft_long": 8192,
+    "midi_min": 36,
+    "n_octaves": 5,
+    "silence_db": -45.0
+  },
+  "freeze_sha256": "ca267a55355eb7398082807fa9b352acc9f01ed612595715420052382223cfae",
+  "source_sha256": {
+    "docs/research/complementary_evidence_2026-12-04/time_methods.py": "cb27b88b2732a61e75ff2035a70d2fdc08d41e030c4e45ed17db3ad790847072",
+    "chordrec/complement_decode.py": "73a3451a85fb54a10531c67af1c3eeb28f8428dcc8d77faebd8b2596b27e79eb",
+    "chordrec/projection.py": "456ba0e947aad670c0d5cbccb29bdb4547bc2c97ad8648f8cea7d7468733c1ea",
+    "chordrec/harmonic.py": "ed00fa91a67328b6f1cb1b94623dd0c276cf9835149ec927ff32c5d1a3ced9ad",
+    "chordrec/audio.py": "9036fce85a17ab723b7e10b9b148a9d93c04315da341bc92f211013e07f9bf35",
+    "chordrec/model.py": "b8cbface3a4e2156b5f82e0874df7f11a6dcb47e015b3713917e854f2f54d844",
+    "chordrec/strum_external.py": "44863db23868d03189782fffcb836ece13897843d7ebc8b43566da811522f283",
+    "chordrec/strum_study.py": "36cc76061cab2fc15c1cc8e93a324f4a621894a1b60fe60028f84876971545d8",
+    "chordrec/strum_timing.py": "a3f7065fed565d4bd47684c91dd3ec958a2e0dff1063cc9331f068e8bf11c2bd",
+    "chordrec/run.py": "7abe73e233a51a13f1204e13f655879f6cb07ea6089caaad98afbf82eb7acaed"
+  },
+  "input_sha256": {
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1005_line.wav": "fa19fa53e5b61e0c009104b8bce5871675c2fc63c9b81df8f552623a97c645ab",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1005_line/joint_model.csv": "d3b70deaebad2ec912757a2ce134f44aee384c8c41cc74b38995921c266fc225",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1005_line/relative.csv": "d3b70deaebad2ec912757a2ce134f44aee384c8c41cc74b38995921c266fc225",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1005_phone.wav": "943439c412fd7b7facaab23e9bf24a6fd5e87f65925eab21c60815432e6a3bf7",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1005_phone/joint_model.csv": "a6c4d90945d303f488d5258da0760df5d9bfcfd7a6da2bf6ea15fcd7943c1a12",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1005_phone/relative.csv": "a6c4d90945d303f488d5258da0760df5d9bfcfd7a6da2bf6ea15fcd7943c1a12",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1013_line.wav": "8df2f46a7724500dde96559dd9db2b3c7acb319a5d1ba1570c2ddc2f92c9f17b",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1013_line/joint_model.csv": "a87f6ac1a589edb07fce9f48af88aa4e036a21a57d8ca5a440a7aaa0ea373030",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1013_line/relative.csv": "a87f6ac1a589edb07fce9f48af88aa4e036a21a57d8ca5a440a7aaa0ea373030",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1013_phone.wav": "a4b08f1c864e44dcb072b1bc060223de7e5b488d8eea9e4d94b2364e4d3b7f38",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1013_phone/joint_model.csv": "410ba91e6d938aae68fe9509262d7a7206714fd5cf0affb85b306975cbccfbbf",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1013_phone/relative.csv": "410ba91e6d938aae68fe9509262d7a7206714fd5cf0affb85b306975cbccfbbf",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1017_line.wav": "b08c4696b5121331571f6005bcde50fab8678954acb05e7adc151618c7f2a4ca",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1017_line/joint_model.csv": "ae6e12bde289df201772e86b747bdcb5658597be2c7a8bf9087868ff7e927d13",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1017_line/relative.csv": "ae6e12bde289df201772e86b747bdcb5658597be2c7a8bf9087868ff7e927d13",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1017_phone.wav": "427f4442a8036abd59957d1ff49f025dd69c99bcc8daee65af74e346a697656b",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1017_phone/joint_model.csv": "e042dc7f6325feeefcc24f765942515c0e3c763778d85c02442efc94b2747d35",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1017_phone/relative.csv": "e042dc7f6325feeefcc24f765942515c0e3c763778d85c02442efc94b2747d35",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1021_line.wav": "e9d1e8bf255a8c4ad88db512bde260cae25909f4ddeaff29af730e7947a966bd",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1021_line/joint_model.csv": "1b48cf99ce7e70b71596449bfb091aed17c73e2393f5f0a867d1cbb45cee1395",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1021_line/relative.csv": "1b48cf99ce7e70b71596449bfb091aed17c73e2393f5f0a867d1cbb45cee1395",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1021_phone.wav": "ecca1b9b4e67ef59776d8936e647fa1b03e845a3613c9130d8ce0724447cbc9d",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1021_phone/joint_model.csv": "55e65a1d72391fadc3d0d867be768342a08223eabdc4fdc492b2d085ffdbf4fe",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_1021_phone/relative.csv": "55e65a1d72391fadc3d0d867be768342a08223eabdc4fdc492b2d085ffdbf4fe",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2004_line.wav": "bcf36817b4657ca555f191e9a4d223074e83982a2a2416e1052c45645c517651",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2004_line/joint_model.csv": "924fe4f8a1dd520c082dedc33311de65573adbe6aba598927d84592429b38f4e",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2004_line/relative.csv": "924fe4f8a1dd520c082dedc33311de65573adbe6aba598927d84592429b38f4e",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2004_phone.wav": "1f47df2ccbefc8b5e384ddce32e5c8089da812519a3dd9288f147c7c115c7d8a",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2004_phone/joint_model.csv": "fe85a86682eba8703b2fb8d3ad853caf0eb87e0feb945d700a987e732f13aa8b",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2004_phone/relative.csv": "fe85a86682eba8703b2fb8d3ad853caf0eb87e0feb945d700a987e732f13aa8b",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2005_line.wav": "fcbf7d5b2a958af52086ac70891c42f29a5d809f17fb39eeab611f7cdb535dde",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2005_line/joint_model.csv": "fd0f940de1e57216931494841c8e16345267d2bc7112f670473846c02baeec17",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2005_line/relative.csv": "fd0f940de1e57216931494841c8e16345267d2bc7112f670473846c02baeec17",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2005_phone.wav": "69fd21e4f2cbfa56979a57b27bbb3165ef6e638eff2b223bdc10e880af1a460b",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2005_phone/joint_model.csv": "a011781ece3f5da65e1671945779d2cbfa055d6f50011e95a1ca586709191493",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2005_phone/relative.csv": "a011781ece3f5da65e1671945779d2cbfa055d6f50011e95a1ca586709191493",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2008_line.wav": "a031780d29134cbcd7d57fcd4ab86e842f15a58e6cde9e6c252260dcfde4cc4d",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2008_line/joint_model.csv": "7b32e8a32ce65916a34d198e5287ab7a9df7f6462714dc308cedd0c8491ec372",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2008_line/relative.csv": "7b32e8a32ce65916a34d198e5287ab7a9df7f6462714dc308cedd0c8491ec372",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2008_phone.wav": "6cb38a994b3b0574191fc16aa5a9d01bd77efccb110cfa50ac2c30ea0e1452f5",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2008_phone/joint_model.csv": "833b7b06d87a5bf3d8027612274bc923a12fab1f83528851ffe02b3121b7cddb",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2008_phone/relative.csv": "833b7b06d87a5bf3d8027612274bc923a12fab1f83528851ffe02b3121b7cddb",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2011_line.wav": "971d676514694df1365ece609482bb35364b17067d6d34f7c44a8463e213f6d6",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2011_line/joint_model.csv": "47dfb7aea6b5b8cea161b5db4b0af5cd83e97d9096c6670a9f8b6fa93a0a9e36",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2011_line/relative.csv": "47dfb7aea6b5b8cea161b5db4b0af5cd83e97d9096c6670a9f8b6fa93a0a9e36",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2011_phone.wav": "caa7cd5e309de15948fd406d0e4f40fc30fdded5db5ecb6fe09a3385420bc420",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2011_phone/joint_model.csv": "43f50c650170cf5378edd715dedd1394e7d1fb9408fe94ea5b3fd9fff8823941",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_2011_phone/relative.csv": "43f50c650170cf5378edd715dedd1394e7d1fb9408fe94ea5b3fd9fff8823941",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4007_line.wav": "203a963aec47cca2d7b52767947baed789f111ec755227200e0ecb15813c938c",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4007_line/joint_model.csv": "e4193a09f51f8031ff40494fbd9549264e92921a76ceacbfd69a9f6fc20205f4",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4007_line/relative.csv": "e4193a09f51f8031ff40494fbd9549264e92921a76ceacbfd69a9f6fc20205f4",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4007_phone.wav": "083d78653d41dcc928e789e18b659a3aa1215c496305e3d814f5276dc7f60f07",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4007_phone/joint_model.csv": "3735f198e705a9205c41261e3d2c62d33306ac027c54450bc0efdadab62878b6",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4007_phone/relative.csv": "3735f198e705a9205c41261e3d2c62d33306ac027c54450bc0efdadab62878b6",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4013_line.wav": "16e9a43e57e661e0aae40ae264ed75c37dba288b1431aec1ae55c96cadbdf590",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4013_line/joint_model.csv": "cc356abced5c59913f348390a4cc84a74518d2b1e8b98f9abfd218ed2e566eb8",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4013_line/relative.csv": "4b8bd5633765151d1f655dfaf2619252ff8739f49f35520588d6ab97e4ee714a",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4013_phone.wav": "eb552ed356755c95f5544ce3ac5703870534c1604540a43c45b2f59f8c053d16",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4013_phone/joint_model.csv": "110b0e1cb2cacad4c92ebb53c01fc0e862bbf98fe15fa2eef93d64cca7836ae4",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4013_phone/relative.csv": "51207239f2dfee37b8e6f2189a540c956995929cd8dfbe967a250347f5432b47",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4015_line.wav": "0b44c0323f8c45883091fca7d489c0776d8ee3a29ffd4a112421e9d34316d336",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4015_line/joint_model.csv": "80b81bdc554c4afebba45b32de756e5cae6f62c7c6b72fa65269f2bf13c412ed",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4015_line/relative.csv": "80b81bdc554c4afebba45b32de756e5cae6f62c7c6b72fa65269f2bf13c412ed",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4015_phone.wav": "5d66ed6c966cda148144ee92240a769e6549d5950030e6fc0066db168e140d34",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4015_phone/joint_model.csv": "097bca0f7353bcd6d694d6a081373cbefa06965402d7a1fb5ab6d22680b976c5",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4015_phone/relative.csv": "097bca0f7353bcd6d694d6a081373cbefa06965402d7a1fb5ab6d22680b976c5",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4028_line.wav": "e62d248c3d3174a48b3a397b99f35560de2c0ea7ef7624dbf3031ae600706b9a",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4028_line/joint_model.csv": "c181ccd62b81a1f1b567b5599e03326e1b03459b6b752135331d4ffec68b1743",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4028_line/relative.csv": "08759875b4be5cfc1850323572f78d5d2dd6897ba5617d1adc4470ba632cf3bd",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4028_phone.wav": "7518380f34a2105a006a5487c37d05d64852b247d00b1497106a1be0802532a1",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4028_phone/joint_model.csv": "b35891f0c117b8f9616df6d0fe2c59dd6d16e91058f5fc5d45bf950080e855e5",
+    "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation/predictions/recording_4028_phone/relative.csv": "ab415ca5cd454317744bbfe6c82d09abd20421a95f54436c1b2030195e330ead",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/manifest.json": "1b51645bd10a77211e854dacf737441cefab3ed75f2e2e22ccc74fad89abde60",
+    "/home/cx/Documents/csc475/Proj/results/strumming_comparison/baseline_selection.json": "c3b786ae6fc8ea45fa6601c0c4b0c8ee9d03dd2ed3f1b13b40b4fab008f01b01",
+    "/home/cx/Documents/csc475/external/strumming-model/checkpoints/wc/step=19000-f1=0.8225.ckpt": "80297850d7d2150093d5ae2bcb090466566ad24fa835a5c1e67f16ca38a3ea44"
+  },
+  "job_order": [
+    [
+      "recording_1005_line",
+      "joint_model"
+    ],
+    [
+      "recording_1005_line",
+      "relative"
+    ],
+    [
+      "recording_1005_phone",
+      "relative"
+    ],
+    [
+      "recording_1005_phone",
+      "joint_model"
+    ],
+    [
+      "recording_1013_line",
+      "joint_model"
+    ],
+    [
+      "recording_1013_line",
+      "relative"
+    ],
+    [
+      "recording_1013_phone",
+      "relative"
+    ],
+    [
+      "recording_1013_phone",
+      "joint_model"
+    ],
+    [
+      "recording_1017_line",
+      "joint_model"
+    ],
+    [
+      "recording_1017_line",
+      "relative"
+    ],
+    [
+      "recording_1017_phone",
+      "relative"
+    ],
+    [
+      "recording_1017_phone",
+      "joint_model"
+    ],
+    [
+      "recording_1021_line",
+      "joint_model"
+    ],
+    [
+      "recording_1021_line",
+      "relative"
+    ],
+    [
+      "recording_1021_phone",
+      "relative"
+    ],
+    [
+      "recording_1021_phone",
+      "joint_model"
+    ],
+    [
+      "recording_2004_line",
+      "joint_model"
+    ],
+    [
+      "recording_2004_line",
+      "relative"
+    ],
+    [
+      "recording_2004_phone",
+      "relative"
+    ],
+    [
+      "recording_2004_phone",
+      "joint_model"
+    ],
+    [
+      "recording_2005_line",
+      "joint_model"
+    ],
+    [
+      "recording_2005_line",
+      "relative"
+    ],
+    [
+      "recording_2005_phone",
+      "relative"
+    ],
+    [
+      "recording_2005_phone",
+      "joint_model"
+    ],
+    [
+      "recording_2008_line",
+      "joint_model"
+    ],
+    [
+      "recording_2008_line",
+      "relative"
+    ],
+    [
+      "recording_2008_phone",
+      "relative"
+    ],
+    [
+      "recording_2008_phone",
+      "joint_model"
+    ],
+    [
+      "recording_2011_line",
+      "joint_model"
+    ],
+    [
+      "recording_2011_line",
+      "relative"
+    ],
+    [
+      "recording_2011_phone",
+      "relative"
+    ],
+    [
+      "recording_2011_phone",
+      "joint_model"
+    ],
+    [
+      "recording_4007_line",
+      "joint_model"
+    ],
+    [
+      "recording_4007_line",
+      "relative"
+    ],
+    [
+      "recording_4007_phone",
+      "relative"
+    ],
+    [
+      "recording_4007_phone",
+      "joint_model"
+    ],
+    [
+      "recording_4013_line",
+      "joint_model"
+    ],
+    [
+      "recording_4013_line",
+      "relative"
+    ],
+    [
+      "recording_4013_phone",
+      "relative"
+    ],
+    [
+      "recording_4013_phone",
+      "joint_model"
+    ],
+    [
+      "recording_4015_line",
+      "joint_model"
+    ],
+    [
+      "recording_4015_line",
+      "relative"
+    ],
+    [
+      "recording_4015_phone",
+      "relative"
+    ],
+    [
+      "recording_4015_phone",
+      "joint_model"
+    ],
+    [
+      "recording_4028_line",
+      "joint_model"
+    ],
+    [
+      "recording_4028_line",
+      "relative"
+    ],
+    [
+      "recording_4028_phone",
+      "relative"
+    ],
+    [
+      "recording_4028_phone",
+      "joint_model"
+    ]
+  ],
+  "order_policy": "Sorted recording and channel IDs; reverse the two method calls on each successive audio file.",
+  "includes": "Audio reads, resampling, neural spectrogram/inference/event decoding, process communication, and final intervals. Relative also computes projection features, onset-cell means and the constrained path. Both branches are recomputed on every relative call.",
+  "excludes": "Process startup, imports, model loading, warm-up, hashing, output checks, scoring and file writing.",
+  "cache_policy": "No saved features or onset arrays enter prediction. Filesystem caches, numerical kernels and the in-memory projection dictionary may remain warm. Simple onsets are not computed.",
+  "interpretation": "One descriptive timing round with CPU feature processing and GPU neural inference; offline throughput, not streaming latency.",
+  "worker": {
+    "source_commit": "929e403f3256b055c1eea27064ae39f36905359e",
+    "source_path": "/home/cx/Documents/csc475/external/strumming-model",
+    "source_sha256": {
+      "klangio/modules/strumming_crnn/__init__.py": "6221404c71910a7c1de8373a483fc7dee2d71fe48272e421a761b38e91144fb6",
+      "klangio/modules/strumming_crnn/augmentation.py": "1c050082d0ddf04a8389ce32e9d788c9083af8de2987b49ac2658ebf235b83f0",
+      "klangio/modules/strumming_crnn/config.py": "dac79ed88ec22eb9cec0a7f8b1766585e455378728c298691248f2c6de7d02d6",
+      "klangio/modules/strumming_crnn/constants.py": "36321735faa6c5148f6532bbc02430abd6453dc12aa5157e0a9c05fa3062e7fc",
+      "klangio/modules/strumming_crnn/data.py": "4d4461fff7963e2f1e08a58803ccba44c7480561fdbc71f9cdfe93c54acb8627",
+      "klangio/modules/strumming_crnn/infer_utils.py": "b51f3bfee58deb83bcf6528a962cfb8be197fe3e633f2580b16763508b3db46d",
+      "klangio/modules/strumming_crnn/lit.py": "9f3ba413b536d25b6ef0bc71ec8acfd46dba1f74364ee0ac325ae14a89529dad",
+      "klangio/modules/strumming_crnn/model.py": "8724a077524662e037548549637fbbf2b09e8991259a128b2b620331924d6396",
+      "klangio/modules/strumming_crnn/utilities.py": "18218bf3c949c5fdfcd2d5fb82e6a238f292ccfec0e5f0ce0ac31f12a5439fc5"
+    },
+    "checkpoint_path": "/home/cx/Documents/csc475/external/strumming-model/checkpoints/wc/step=19000-f1=0.8225.ckpt",
+    "checkpoint_sha256": "80297850d7d2150093d5ae2bcb090466566ad24fa835a5c1e67f16ca38a3ea44",
+    "torch_version": "2.11.0+cu128",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 5090",
+    "cpu_threads": 1,
+    "model_loading_seconds": 0.9468609411269426,
+    "adapter_sha256": "44863db23868d03189782fffcb836ece13897843d7ebc8b43566da811522f283",
+    "chord_labels": [
+      "C:maj",
+      "C#:maj",
+      "D:maj",
+      "D#:maj",
+      "E:maj",
+      "F:maj",
+      "F#:maj",
+      "G:maj",
+      "G#:maj",
+      "A:maj",
+      "A#:maj",
+      "B:maj",
+      "C:min",
+      "C#:min",
+      "D:min",
+      "D#:min",
+      "E:min",
+      "F:min",
+      "F#:min",
+      "G:min",
+      "G#:min",
+      "A:min",
+      "A#:min",
+      "B:min"
+    ],
+    "sample_rate": 16000,
+    "fps": 100.0,
+    "segment_seconds": 10.0,
+    "score_type": "Independent sigmoid outputs; scores do not sum to one.",
+    "training_note": "Released synthetic-pretrained, phone/pickup-finetuned checkpoint; public test split used for validation.",
+    "warmup_seconds": 0.24711200781166553,
+    "environment": {
+      "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+      "executable": "/home/cx/Documents/csc475/.venv-strumming/bin/python",
+      "platform": "Linux-6.17.0-1030-oem-x86_64-with-glibc2.39",
+      "packages": {
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "librosa": "0.10.1",
+        "soundfile": "0.14.0",
+        "torch": "2.11.0+cu128",
+        "pytorch-lightning": "2.6.6",
+        "threadpoolctl": "3.8.0"
+      },
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/cx/Documents/csc475/.venv-strumming/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-4b78795a.so",
+          "version": "0.3.34.237.2",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "filepath": "/home/cx/Documents/csc475/.venv-strumming/lib/python3.12/site-packages/torch/lib/libgomp.so.1",
+          "version": null
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/cx/Documents/csc475/.venv-strumming/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-5f890258.so",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ],
+      "thread_environment": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1",
+        "BLIS_NUM_THREADS": "1"
+      }
+    },
+    "torch_interop_threads": 1
+  },
+  "worker_startup_seconds": 2.8123973980545998,
+  "pipeline_warmup": {
+    "joint_model": {
+      "neural_audio_read_resample_seconds": 0.061272067949175835,
+      "neural_padding_enframe_seconds": 0.0022388510406017303,
+      "neural_network_spectrogram_seconds": 0.42204170674085617,
+      "neural_event_decode_seconds": 0.0023117288947105408,
+      "neural_compute_seconds": 0.4878643546253443,
+      "neural_worker_wall_seconds": 0.48969288170337677,
+      "projection_audio_features_seconds": 0.0,
+      "projection_cells_seconds": 0.0,
+      "constrained_path_seconds": 0.0,
+      "path_intervals_seconds": 0.0,
+      "wall_seconds": 0.4896967224776745
+    },
+    "relative": {
+      "neural_audio_read_resample_seconds": 0.00899585336446762,
+      "neural_padding_enframe_seconds": 0.0009456183761358261,
+      "neural_network_spectrogram_seconds": 0.420945743098855,
+      "neural_event_decode_seconds": 0.0023064687848091125,
+      "neural_compute_seconds": 0.4331936836242676,
+      "neural_worker_wall_seconds": 0.435856219381094,
+      "projection_audio_features_seconds": 0.6664932705461979,
+      "projection_cells_seconds": 0.00034773722290992737,
+      "constrained_path_seconds": 0.0008154697716236115,
+      "path_intervals_seconds": 7.128901779651642e-05,
+      "wall_seconds": 1.1035862285643816
+    }
+  },
+  "main_environment": {
+    "python": "3.13.13 | packaged by conda-forge | (main, Apr  8 2026, 02:00:33) [GCC 14.3.0]",
+    "executable": "/home/cx/Documents/csc475/Proj/.venv/bin/python",
+    "platform": "Linux-6.17.0-1030-oem-x86_64-with-glibc2.39",
+    "packages": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "librosa": "0.11.0",
+      "soundfile": "0.14.0",
+      "threadpoolctl": "3.8.0"
+    },
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "/home/cx/Documents/csc475/Proj/.venv/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-5f890258.so",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "/home/cx/Documents/csc475/Proj/.venv/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-f48b354e.so",
+        "version": "0.3.34.106.0",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      }
+    ],
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    }
+  },
+  "cpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  24\nOn-line CPU(s) list:                     0-23\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Core(TM) Ultra 9 285K\nCPU family:                              6\nModel:                                   198\nThread(s) per core:                      1\nCore(s) per socket:                      24\nSocket(s):                               1\nStepping:                                2\nCPU(s) scaling MHz:                      20%\nCPU max MHz:                             5700.0000\nCPU min MHz:                             800.0000\nBogoMIPS:                                7372.80\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdt_a rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni lam wbnoinvd dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid bus_lock_detect movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities\nVirtualization:                          VT-x\nL1d cache:                               768 KiB (20 instances)\nL1i cache:                               1.3 MiB (20 instances)\nL2 cache:                                40 MiB (12 instances)\nL3 cache:                                36 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-23\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS Not affected; BHI BHI_DIS_S\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace\n"
+}

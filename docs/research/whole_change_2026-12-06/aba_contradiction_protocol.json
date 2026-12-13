@@ -1,0 +1,14 @@
+{
+  "status": "Additional fixed diagnostic requested before inspecting the whole-run summaries; all four conditions retained.",
+  "inputs": "The 397 A-B-A episodes in episode_diagnostic.py run_rows.csv, from 40 exposed performances.",
+  "observable": "x equals duration-weighted mean P(B)-P(A) on each whole predicted run: left A, middle B, right A.",
+  "conditions": {
+    "inner_below_left": "x_middle < x_left - 1e-12",
+    "inner_below_right": "x_middle < x_right - 1e-12",
+    "inner_below_both": "Both preceding conditions",
+    "absolute_inner_negative": "x_middle < -1e-12, a descriptive absolute-score control"
+  },
+  "evaluation_only": "For each isolated episode, integrate reference-supported time in the B interval with reference A and B. Difference time(A)-time(B) is the correctness change from replacing that entire B run with A. Count original correctly matched A-B and B-A transitions that would be removed. No new prediction sequence is constructed.",
+  "joint_edit_warning": "Episodes can overlap or share anchors. Report isolated edits only; sums do not specify a jointly feasible editing method.",
+  "no_search": "No duration cutoff, strength threshold, parameter sweep, new predictions, or unused audio."
+}

@@ -1,0 +1,78 @@
+{"audited_fits": 30, "expected": 870}
+{"audited_fits": 60, "expected": 870}
+{"audited_fits": 90, "expected": 870}
+{"audited_fits": 120, "expected": 870}
+{"audited_fits": 150, "expected": 870}
+{"audited_fits": 180, "expected": 870}
+{"audited_fits": 210, "expected": 870}
+{"audited_fits": 240, "expected": 870}
+{"audited_fits": 270, "expected": 870}
+{"audited_fits": 300, "expected": 870}
+{"audited_fits": 330, "expected": 870}
+{"audited_fits": 360, "expected": 870}
+{"audited_fits": 390, "expected": 870}
+{"audited_fits": 420, "expected": 870}
+{"audited_fits": 450, "expected": 870}
+{"audited_fits": 480, "expected": 870}
+{"audited_fits": 510, "expected": 870}
+{"audited_fits": 540, "expected": 870}
+{"audited_fits": 570, "expected": 870}
+{"audited_fits": 600, "expected": 870}
+{"audited_fits": 630, "expected": 870}
+{"audited_fits": 660, "expected": 870}
+{"audited_fits": 690, "expected": 870}
+{"audited_fits": 720, "expected": 870}
+{"audited_fits": 750, "expected": 870}
+{"audited_fits": 780, "expected": 870}
+{"audited_fits": 810, "expected": 870}
+{"audited_fits": 840, "expected": 870}
+{"audited_fits": 870, "expected": 870}
+{
+  "status": "passed",
+  "counts": {
+    "records": 418,
+    "groups": 145,
+    "events": 38567,
+    "fits": 870,
+    "learned_prediction_rows": 2508,
+    "metric_rows": 3344,
+    "zero_full_support_records": 26
+  },
+  "maxima": {
+    "objective_abs_difference": 1.1510792319313623e-12,
+    "gradient_max_abs_difference": 1.532107773982716e-14,
+    "independent_gradient_inf": 9.996231546405276e-07,
+    "saved_cpu_gradient_inf": 9.99623154029905e-07,
+    "independent_whitened_covariance_max_abs_error": 3.2144261412835438e-12,
+    "eigen_residual_max_abs": 1.2206902155753596e-13,
+    "orthogonality_max_abs": 4.6629367034256575e-15
+  },
+  "candidate_contrasts": [
+    {
+      "dataset": "klangio",
+      "candidate": "cell_FC",
+      "candidate_minus_control_group_mean_ce": {
+        "cell_F": -0.016371959149041215,
+        "cell_C": -0.01173873112080015,
+        "point_FC": -0.05881010757408345
+      },
+      "combined_better_than_both_cell_sources": true,
+      "cell_better_than_combined_point": true,
+      "complete_output_criterion": false,
+      "numerical_comparison_tolerance": 1e-09
+    },
+    {
+      "dataset": "idmt",
+      "candidate": "cell_FC",
+      "candidate_minus_control_group_mean_ce": {
+        "cell_F": -0.20742956900756027,
+        "cell_C": 0.009839394325631856,
+        "point_FC": -0.27537242662521777
+      },
+      "combined_better_than_both_cell_sources": false,
+      "cell_better_than_combined_point": true,
+      "complete_output_criterion": false,
+      "numerical_comparison_tolerance": 1e-09
+    }
+  ]
+}

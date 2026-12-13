@@ -1,0 +1,33 @@
+{
+  "command": [
+    "/home/cx/Documents/csc475/Proj/../.venv-strumming/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_structured_sequence.py",
+    "tests/test_structured_sequence_kernel.py",
+    "tests/test_structured_sequence_independent.py",
+    "tests/test_structured_sequence_output.py",
+    "--junitxml=/home/cx/Documents/csc475/Proj/results/whole_change/structured_sequence_pre_execution_tests/junit.xml"
+  ],
+  "status": "passed",
+  "process_exit_status": 0,
+  "process_wall_seconds": 3.611872721463442,
+  "sources": {
+    "docs/research/whole_change_2026-12-08/structured_sequence.py": "c906aef07cfcebc7ea711c77eb0e34e03d0ea3e071671725c6c239534de4bcc0",
+    "docs/research/whole_change_2026-12-08/structured_sequence_kernel.py": "beb62bc2abdd10e84e057687ae4d828c4960245b4b69b5d1491c9b0944a8e2f6",
+    "docs/research/whole_change_2026-12-08/edge_reliability.py": "1c2efffb4f05da8db329b342e36964d87909f613eb364d5041c82960e696b036",
+    "docs/research/whole_change_2026-12-08/structured_sequence_protocol.md": "6bce69c118ee84259bb551446e68667b24100c7c41d5631b2b94233307a6be20",
+    "docs/research/whole_change_2026-12-08/structured_sequence_output.py": "7f6e4951734bd1251e6e19074098e4d2a06ff8428a3345d6ddfe5d97d6847381",
+    "tests/test_structured_sequence_output.py": "53deca91be7e0df00b91de2613a23d41a50d6a87f92ca0e87860837f438d14c0",
+    "tests/test_structured_sequence.py": "4f02f9ed6d00c58b4332aed4c81381d06e7027f1913c723b40f2040a5af45001",
+    "tests/test_structured_sequence_kernel.py": "bbf136e03d5e0c4c0cb49bc0f29ba9f0e5675acf029165dab54f7c9efa2bcbd4",
+    "tests/test_structured_sequence_independent.py": "a463c1b34369ab032e0fb4e287059bcf645676995aa5d6102916d8ff6f0755a6"
+  },
+  "sources_unchanged": true,
+  "tests": 55,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "scope": "Final source-bound synthetic sequence, workflow, independent enumeration, and gated-output checks. No new real-data fitting or effect evaluation."
+}

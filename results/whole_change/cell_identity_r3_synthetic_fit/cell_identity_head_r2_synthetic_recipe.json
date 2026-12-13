@@ -1,0 +1,22 @@
+{
+  "schema": "cell_identity_r2_fixed_synthetic_fit_v1",
+  "seed": 20261208,
+  "generator": "numpy.random.default_rng (PCG64)",
+  "N": 38567,
+  "feature_dimension": 780,
+  "classes": 24,
+  "groups": 145,
+  "dtype": "float64",
+  "draw_order": ["X = rng.standard_normal((N,d))", "teacher = rng.standard_normal((d,C))/sqrt(d)"],
+  "group_assignment": "synthetic:{j%145:03d}, retaining all generated rows",
+  "cell_seconds": "1 + (j%5)/5",
+  "teacher_logits": "X @ teacher, with no bias",
+  "target_seconds": "cell_seconds[:,None] * softmax(teacher_logits, axis=1)",
+  "training_scope": "One full-size fit on all 145 synthetic groups; no held-out evaluation",
+  "input_distribution": "Original equal-group duration weighting, including all generated input rows",
+  "whitening": "Unchanged R1 group covariance, retained-eigenvalue rule and training transform",
+  "optimizer": "One R2 L-BFGS-B fit from zeros; ftol=0, gtol=1e-8, maxiter=1000",
+  "backend": "torch float64 CUDA, final independent NumPy gradient gate 1e-6",
+  "failure_policy": "Save the first failure and stop; no changed recipe, restart or alternate solver",
+  "scope_limit": "Synthetic numerical validation only; not real-data fit, model-performance evidence or a guarantee for 870 LOGO fits"
+}

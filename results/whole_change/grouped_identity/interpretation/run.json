@@ -1,0 +1,31 @@
+{
+  "argmax_convention": "Original NumPy first-index argmax, exact equality; P and dual tie membership is also reported.",
+  "artifacts": {
+    "results/whole_change/grouped_identity/interpretation/cells.csv": "7de0f8959f580223dcf07a66dabceacb1e04d05a80dcf1cb7b8d38e55d9ab033",
+    "results/whole_change/grouped_identity/interpretation/input_hashes.json": "be103c1a58d063e5c527553da3fbc57b5b41183ceacfb11f9b754c1c0093f6e0",
+    "results/whole_change/grouped_identity/interpretation/per_group.json": "d5d10bbef58e90ea4355e9407cd813663b09cf29d8d3c4b74914396551acf519",
+    "results/whole_change/grouped_identity/interpretation/per_record.json": "2c7a7d764d344bbee123123824112fc3f3cdf13f5abbced1bdd99dda94cf1eb1",
+    "results/whole_change/grouped_identity/interpretation/summary.json": "d757ba7229ebe73b0c02c1cf34ff5c36a5f8d37a4d42031574e86b89ba9cf6d4"
+  },
+  "categories": [
+    "unchanged",
+    "changed_to_projection_argmax",
+    "changed_to_third_argmax"
+  ],
+  "ce_contributions": "Category contributions use the same fixed group/duration denominators and sum to published dual-minus-E contrasts. Undefined groups contribute zero to the numerator and are excluded from group-mean denominators.",
+  "cells": 38567,
+  "constructed_not_analyzed": 704,
+  "correctness": "Full mixed-cell reference seconds, without converting targets to a single label. Gains/losses split at exact zero only for accounting.",
+  "effective_groups": {
+    "idmt": 58,
+    "klangio": 81
+  },
+  "groups": 145,
+  "internal_seconds_before_run_write": 1.816616827622056,
+  "peak_rss_kib": 179512,
+  "real_records": 418,
+  "scope": "Post-hoc explanatory accounting of already fixed OOF outputs. No fitting, new prediction, selector or parameter search.",
+  "source": "docs/research/whole_change_2026-12-08/grouped_identity_explanation.py",
+  "source_sha256": "396f4b373b6228481032953208c5cf2f7cc3f262aded2b84a3353ea210a7c369",
+  "status": "complete"
+}

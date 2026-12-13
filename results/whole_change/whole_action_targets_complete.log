@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/whole_action_targets.py", line 428, in <module>
+    try: result = prepare(args.study, test_record=args.test_record) if args.stage == "prepare" else globals()[args.stage](args.study)
+                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/whole_action_targets.py", line 357, in complete
+    result = complete_record(record, observed, arrays, reference_info, target, documents, costs=costs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/whole_action_targets.py", line 300, in complete_record
+    same_metrics(baseline, reference_info["old_joint_metrics"])
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/whole_action_targets.py", line 35, in same_metrics
+    require(set(actual) == set(expected), "Baseline metric schema")
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/cell_identity_fit_audit.py", line 41, in require
+    raise ValueError(message)
+ValueError: Baseline metric schema

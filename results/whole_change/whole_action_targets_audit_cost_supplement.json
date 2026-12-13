@@ -1,0 +1,106 @@
+{
+  "R2_artifact_subtotals": {
+    "evaluation": 185792,
+    "prepare_manifest_and_snapshots": 1621018,
+    "records": 9702207
+  },
+  "audit_external_process_artifacts": [
+    {
+      "bytes": 559,
+      "path": "results/whole_change/whole_action_targets_audit.log",
+      "sha256": "a4edf9e7de508ae3463496fe5abfe8270ee226bb73116d49b9e2341f3df4f74b"
+    },
+    {
+      "bytes": 92,
+      "path": "results/whole_change/whole_action_targets_audit_time.txt",
+      "sha256": "8288f3e10a737947f4383eb9b5fb60fbce0e87ab7c826f4361969089653b41d2"
+    }
+  ],
+  "auditor_source": {
+    "bytes": 33528,
+    "path": "docs/research/whole_change_2026-12-08/whole_action_targets_audit.py",
+    "sha256": "f0aa5bfc04c42073bcd28857d4e933c79e7647974a1a3414f39895c3db7791d3"
+  },
+  "auditor_tests": {
+    "bytes": 10374,
+    "path": "tests/test_whole_action_targets_audit.py",
+    "sha256": "1746db42f2e7a92041a531acee6aa8a4d7367cddd531950f2d12d2d95247238a"
+  },
+  "formal_test_wrapper_seconds_total": 1.6350246760994196,
+  "formal_test_wrappers": [
+    {
+      "passed": 13,
+      "record": {
+        "bytes": 6469,
+        "path": "docs/research/whole_change_2026-12-08/whole_action_targets_pre_execution_tests.json",
+        "sha256": "ede75e3c5ce7012da6e5b427523816bf03310d3220c9ba5e2f30a1a2c09ec8e6"
+      },
+      "stage": "whole_action_targets",
+      "wall_seconds": 0.5398936029523611
+    },
+    {
+      "passed": 16,
+      "record": {
+        "bytes": 6882,
+        "path": "docs/research/whole_change_2026-12-08/whole_action_targets_r2_pre_execution_tests.json",
+        "sha256": "223b3737ad0b1d32ddd8a8e34c5ad6720b602b17cbab630f29edb97152d08586"
+      },
+      "stage": "whole_action_targets_r2",
+      "wall_seconds": 0.548219695687294
+    },
+    {
+      "passed": 10,
+      "record": {
+        "bytes": 523,
+        "path": "docs/research/whole_change_2026-12-08/whole_action_targets_audit_pre_execution_tests.json",
+        "sha256": "30f14ac0d7444837b0780572bb5af451eeda123b672dd1592a321fd8d37819d1"
+      },
+      "stage": "independent_audit",
+      "wall_seconds": 0.5469113774597645
+    }
+  ],
+  "formal_test_wrappers_plus_this_recorded_GNU_seconds": 14.86502467609942,
+  "independent_audit_GNU_wall_seconds": 4.78,
+  "input_sha256": {
+    "docs/research/whole_change_2026-12-08/whole_action_targets_audit.py": "f0aa5bfc04c42073bcd28857d4e933c79e7647974a1a3414f39895c3db7791d3",
+    "docs/research/whole_change_2026-12-08/whole_action_targets_audit_pre_execution_tests.json": "30f14ac0d7444837b0780572bb5af451eeda123b672dd1592a321fd8d37819d1",
+    "docs/research/whole_change_2026-12-08/whole_action_targets_pre_execution_tests.json": "ede75e3c5ce7012da6e5b427523816bf03310d3220c9ba5e2f30a1a2c09ec8e6",
+    "docs/research/whole_change_2026-12-08/whole_action_targets_r2_pre_execution_tests.json": "223b3737ad0b1d32ddd8a8e34c5ad6720b602b17cbab630f29edb97152d08586",
+    "results/whole_change/whole_action_targets/freeze.json": "9c129e73fff4a234f245dcfefdb5643c7a706aab344884552aeb4a54c450fd47",
+    "results/whole_change/whole_action_targets_audit.log": "a4edf9e7de508ae3463496fe5abfe8270ee226bb73116d49b9e2341f3df4f74b",
+    "results/whole_change/whole_action_targets_audit/run.json": "e79d9df12b4a00eb67ef23f6795f4d6826d4a1d686dccbaff3536bd8f8bb41bf",
+    "results/whole_change/whole_action_targets_audit_process_binding.json": "899d3763c25b7ba57434d1607d527dea40e1259fd66ba996da5182d8712a0aba",
+    "results/whole_change/whole_action_targets_audit_time.txt": "8288f3e10a737947f4383eb9b5fb60fbce0e87ab7c826f4361969089653b41d2",
+    "results/whole_change/whole_action_targets_pre_execution_tests/console.log": "6adde25cbc2bad6b02c7a00071a6cbeb636b7919276acdfb6b1d7b85109bf9b3",
+    "results/whole_change/whole_action_targets_pre_execution_tests/junit.xml": "d3ec76c708264c524a1720310c56c071110b0d145066eb1899574667f90aeaf5",
+    "results/whole_change/whole_action_targets_r2/freeze.json": "a7ad5f6bb9d6f2e4835023f97981053752757607187d744dcc1223af0d83077d",
+    "results/whole_change/whole_action_targets_r2_pre_execution_tests/console.log": "83822c73fd9e7ba0671d9a66c24db635b4bda28a733fa419c5017cb7c4676bb3",
+    "results/whole_change/whole_action_targets_r2_pre_execution_tests/junit.xml": "39197b429890d07400782feb7bb09b50bba42c483865d556455ca5e898cc4eac",
+    "tests/test_whole_action_targets_audit.py": "1746db42f2e7a92041a531acee6aa8a4d7367cddd531950f2d12d2d95247238a"
+  },
+  "prior_process_binding": {
+    "bytes": 1424,
+    "path": "results/whole_change/whole_action_targets_audit_process_binding.json",
+    "sha256": "899d3763c25b7ba57434d1607d527dea40e1259fd66ba996da5182d8712a0aba"
+  },
+  "producer_R1_including_failure_seconds": 2.56,
+  "producer_R2_seconds": 5.890000000000001,
+  "producer_and_audit_GNU_wall_seconds_total": 13.23,
+  "scope": "Read-only post-exit cost/storage supplement; no scoring or rerun. Directory totals and producer artifact subtotals overlap and must not be added. Historical extraction/scoring excluded.",
+  "status": "passed",
+  "storage": {
+    "whole_action_targets": {
+      "directory_bytes_including_markers": 2062808,
+      "files": 59
+    },
+    "whole_action_targets_audit": {
+      "directory_bytes_including_markers": 833797,
+      "files": 4
+    },
+    "whole_action_targets_r2": {
+      "directory_bytes_including_markers": 12069597,
+      "files": 482
+    }
+  },
+  "unrecorded_earlier_development_test_costs": "Not reconstructed; this is not total historical research cost."
+}

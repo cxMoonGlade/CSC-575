@@ -1,0 +1,11 @@
+{
+  "stage": "prepare",
+  "first_attempt": "Default python lacked numpy and exited during import, before manifest/source reading or output creation.",
+  "error": "ModuleNotFoundError: No module named 'numpy'",
+  "wall_seconds": 0.02,
+  "max_rss_kbytes": 19524,
+  "exit_status": 1,
+  "cost_record": "prepare_wrong_environment_time.txt",
+  "resolution": "Use the existing project .venv/bin/python. No source code, data selection or scientific rule changed.",
+  "successful_attempt_cost": "prepare_time.txt"
+}

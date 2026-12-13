@@ -1,0 +1,8 @@
+{
+  "audit_peak_rss_kib": 113040,
+  "audit_wall_seconds": 0.3818977940827608,
+  "exception": "AssertionError",
+  "message": "dict_keys:complete_observation_record/events/0",
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/overlap_anchor_audit.py\", line 523, in main\n    result = run(args.study)\n  File \"/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/overlap_anchor_audit.py\", line 454, in run\n    equal(observed, read(study / \"observations\" / (record[\"id\"] + \".json\")), \"complete_observation_record\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/overlap_context_audit.py\", line 83, in equal\n    equal(left[k], right[k], name + \"/\" + k, tolerance)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/overlap_context_audit.py\", line 87, in equal\n    equal(a, b, name + \"/\" + str(i), tolerance)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/overlap_context_audit.py\", line 81, in equal\n    require(isinstance(right, dict) and set(left) == set(right), f\"dict_keys:{name}\")\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/overlap_context_audit.py\", line 43, in require\n    raise AssertionError(name)\nAssertionError: dict_keys:complete_observation_record/events/0\n"
+}

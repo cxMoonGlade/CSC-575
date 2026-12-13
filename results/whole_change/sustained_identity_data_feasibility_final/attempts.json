@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "authoritative_result": "results/whole_change/sustained_identity_data_feasibility_final/feasibility.json",
+  "attempts": [
+    {
+      "path": "results/whole_change/sustained_identity_data_feasibility",
+      "timer": "results/whole_change/sustained_identity_data_feasibility_process_time.txt",
+      "status": "serialization_failure",
+      "change": "Python-int conversion only"
+    },
+    {
+      "path": "results/whole_change/sustained_identity_data_feasibility_r2",
+      "timer": "results/whole_change/sustained_identity_data_feasibility_r2_process_time.txt",
+      "status": "complete",
+      "change": "Final corrects resource-audit line range1-97 to actual1-82 and clarifies duplicate-event target-mass wording only"
+    },
+    {
+      "path": "results/whole_change/sustained_identity_data_feasibility_final",
+      "timer": "results/whole_change/sustained_identity_data_feasibility_final_process_time.txt",
+      "status": "complete",
+      "change": "No numerical statistics changed versus r2"
+    }
+  ],
+  "all_final_numerical_tables_exactly_equal_r2": true,
+  "script_sha256": "f28751785d11485a9b83c43a38813e21071bfb0f001a6a822ac5ef6b1da20634",
+  "unknown_costs": "Prior exploratory schema/source reads unmeasured; not complete research cost."
+}

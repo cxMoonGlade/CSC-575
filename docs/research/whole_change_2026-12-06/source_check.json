@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-06",
+  "repository": "Klangio/guitar-strumming-transcription",
+  "pinned_commit": "929e403f3256b055c1eea27064ae39f36905359e",
+  "reading_depth": {
+    "tree": {
+      "entries": 358,
+      "truncated": false,
+      "all_paths_inspected": true
+    },
+    "readme": "full text; base64 bytes decoded and blob verified",
+    "notebooks": "all source cells; outputs not executed",
+    "train_phone": "full file",
+    "constants": "full dictionary",
+    "data": "relevant audio shift and chord target code",
+    "annotations": "all rows of four exposed files",
+    "movement_csv": "first five lines only for 4013 and 4028",
+    "paper": "inherited Dec6 direct reading of printed pp477–479; six-field audit in resource_audit.md"
+  },
+  "readme_resolution": {
+    "official": {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/README.pinned.md",
+      "bytes": 3796,
+      "sha256": "4afc974fa0dac313d98d3cc6cf9396269a8b3fafa65a33915d9b626497482e64",
+      "git_blob_sha1": "68611efd45922b7b58fa16fadee53d1c496d50a8"
+    },
+    "local": {
+      "path": "/home/cx/Documents/csc475/external/strumming-model/README.md",
+      "bytes": 3797,
+      "sha256": "091fb15b537db96931921bb4333e5540e6528198d02f8df0ac7e3b54c2e822fd",
+      "git_blob_sha1": "043e9841213cb966067067b20c487621e84efc99"
+    },
+    "local_equals_official_plus_one_newline": true,
+    "substantive_text_difference": false,
+    "earlier_audit_unchanged": true
+  },
+  "pinned_source_files": [
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/README.pinned.md",
+      "bytes": 3796,
+      "sha256": "4afc974fa0dac313d98d3cc6cf9396269a8b3fafa65a33915d9b626497482e64",
+      "git_blob_sha1": "68611efd45922b7b58fa16fadee53d1c496d50a8",
+      "repository_path": "README.md",
+      "matches_pinned_blob": true
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/prepare_data_for_training.pinned.ipynb",
+      "bytes": 5746,
+      "sha256": "e883d1c54d608863fa32fec7846337e972c310637f9463a54e6bc2626f4080e8",
+      "git_blob_sha1": "136332e890c13787a74e2d314ca173a4755b56a3",
+      "repository_path": "scripts/prepare_data_for_training.ipynb",
+      "matches_pinned_blob": true
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/train_phone.pinned.py",
+      "bytes": 2413,
+      "sha256": "335a5a1a0de984650e0e05931c0390426775566168186eb43f0d71d58354a2ad",
+      "git_blob_sha1": "dc8def234acd741352e6e609ed839c9640805627",
+      "repository_path": "scripts/train_phone.py",
+      "matches_pinned_blob": true
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/evaluate.pinned.ipynb",
+      "bytes": 12166,
+      "sha256": "788819dc4b193bedc38beeb9db9f0c2871e4fe40d08862d54cd929a62d74fe8b",
+      "git_blob_sha1": "c257764cc85af83f04d28670f7bf216a90f16fc0",
+      "repository_path": "scripts/evaluate.ipynb",
+      "matches_pinned_blob": true
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/inference.pinned.ipynb",
+      "bytes": 14491,
+      "sha256": "8e1eb2e2e95f8717395120d0c3e7cd92742a5128812adc0f57b516146085d614",
+      "git_blob_sha1": "6df5ff47f88dd0d48b066ca9e2f3e4e472277727",
+      "repository_path": "scripts/inference.ipynb",
+      "matches_pinned_blob": true
+    }
+  ],
+  "verified_code": [
+    {
+      "path": "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/constants.py",
+      "bytes": 1381,
+      "sha256": "36321735faa6c5148f6532bbc02430abd6453dc12aa5157e0a9c05fa3062e7fc",
+      "git_blob_sha1": "f9d8310209bccc49178f1c0aea3ec6754019e62a",
+      "repository_path": "klangio/modules/strumming_crnn/constants.py",
+      "matches_pinned_blob": true
+    },
+    {
+      "path": "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/data.py",
+      "bytes": 9346,
+      "sha256": "4d4461fff7963e2f1e08a58803ccba44c7480561fdbc71f9cdfe93c54acb8627",
+      "git_blob_sha1": "fb34935eff3bf4a0e1146f3a1dfa0e7b0e25dcc4",
+      "repository_path": "klangio/modules/strumming_crnn/data.py",
+      "matches_pinned_blob": true
+    }
+  ],
+  "annotations": [
+    {
+      "path": "docs/datasets/klangio_gst/annotations/recording_4005.strums",
+      "bytes": 4834,
+      "sha256": "f6fc037e288f7694954239d30f71e7b3103240a7032d1dcbbaa29dbea55170e2",
+      "git_blob_sha1": "f418d611f7d0eefa24a3c054d5eb18b40bb66c44",
+      "recording_id": "4005",
+      "events": 171,
+      "raw_labels": [
+        "C-major",
+        "D-major",
+        "G-major"
+      ],
+      "project_mapping": {
+        "C-major": "C:maj",
+        "D-major": "D:maj",
+        "G-major": "G:maj"
+      },
+      "official_class_indices": {
+        "C-major": 0,
+        "D-major": 2,
+        "G-major": 7
+      },
+      "three_columns": true,
+      "matches_pinned_blob": true
+    },
+    {
+      "path": "docs/datasets/klangio_gst/annotations/recording_4013.strums",
+      "bytes": 4075,
+      "sha256": "1d9de48a50f93d4d829600974aeab937fa41a82f738ee400e631cbbc6a5e275a",
+      "git_blob_sha1": "d5cca56b804d51303ba9987a6ee962e52bc31dd6",
+      "recording_id": "4013",
+      "events": 145,
+      "raw_labels": [
+        "A-major",
+        "D-major",
+        "E-major"
+      ],
+      "project_mapping": {
+        "A-major": "A:maj",
+        "D-major": "D:maj",
+        "E-major": "E:maj"
+      },
+      "official_class_indices": {
+        "A-major": 9,
+        "D-major": 2,
+        "E-major": 4
+      },
+      "three_columns": true,
+      "matches_pinned_blob": true
+    },
+    {
+      "path": "docs/datasets/klangio_gst/annotations/recording_4025.strums",
+      "bytes": 3980,
+      "sha256": "5e8c95b262f1d5913353f2172b62a7ab10737410a868f6f959be4cd0f795feee",
+      "git_blob_sha1": "3b9ab6b79d6cf8dfb8b0fe2946fe5001cca23004",
+      "recording_id": "4025",
+      "events": 141,
+      "raw_labels": [
+        "A-major",
+        "D-major",
+        "E-major"
+      ],
+      "project_mapping": {
+        "A-major": "A:maj",
+        "D-major": "D:maj",
+        "E-major": "E:maj"
+      },
+      "official_class_indices": {
+        "A-major": 9,
+        "D-major": 2,
+        "E-major": 4
+      },
+      "three_columns": true,
+      "matches_pinned_blob": true
+    },
+    {
+      "path": "docs/datasets/klangio_gst/annotations/recording_4028.strums",
+      "bytes": 3450,
+      "sha256": "3c5107a3bfda64388aa332cfe64d227eac864637152faef4b9303435c154d812",
+      "git_blob_sha1": "67efdb43d2d58c9e9a9d531c3af6fcda5abcb7df",
+      "recording_id": "4028",
+      "events": 121,
+      "raw_labels": [
+        "Bb-major",
+        "C-major",
+        "F-major"
+      ],
+      "project_mapping": {
+        "Bb-major": "A#:maj",
+        "C-major": "C:maj",
+        "F-major": "F:maj"
+      },
+      "official_class_indices": {
+        "Bb-major": 10,
+        "C-major": 0,
+        "F-major": 5
+      },
+      "three_columns": true,
+      "matches_pinned_blob": true
+    }
+  ],
+  "scripts_in_tree": [
+    "scripts/evaluate.ipynb",
+    "scripts/inference.ipynb",
+    "scripts/prepare_data_for_training.ipynb",
+    "scripts/train_phone.py"
+  ],
+  "plan_or_annotation_generation_script_identified": false,
+  "public_checks": {
+    "commits": [
+      {
+        "sha": "929e403f3256b055c1eea27064ae39f36905359e",
+        "message": "initial commit",
+        "url": "https://api.github.com/repos/Klangio/guitar-strumming-transcription/commits/929e403f3256b055c1eea27064ae39f36905359e",
+        "html_url": "https://github.com/Klangio/guitar-strumming-transcription/commit/929e403f3256b055c1eea27064ae39f36905359e",
+        "diff": null,
+        "files": null,
+        "repository_full_name": "Klangio/guitar-strumming-transcription",
+        "comments": null,
+        "author": null,
+        "committer": null,
+        "created_at": "2025-09-21T14:31:50Z",
+        "git_author_email": null,
+        "display_url": "https://github.com/Klangio/guitar-strumming-transcription/commit/929e403f3256b055c1eea27064ae39f36905359e",
+        "display_title": "initial commit"
+      },
+      {
+        "sha": "16f6bc7443d0cd22c435212f60c527ffd8b83de7",
+        "message": "add boilerplate stuff",
+        "url": "https://api.github.com/repos/Klangio/guitar-strumming-transcription/commits/16f6bc7443d0cd22c435212f60c527ffd8b83de7",
+        "html_url": "https://github.com/Klangio/guitar-strumming-transcription/commit/16f6bc7443d0cd22c435212f60c527ffd8b83de7",
+        "diff": null,
+        "files": null,
+        "repository_full_name": "Klangio/guitar-strumming-transcription",
+        "comments": null,
+        "author": null,
+        "committer": null,
+        "created_at": "2025-09-21T00:13:34Z",
+        "git_author_email": null,
+        "display_url": "https://github.com/Klangio/guitar-strumming-transcription/commit/16f6bc7443d0cd22c435212f60c527ffd8b83de7",
+        "display_title": "add boilerplate stuff"
+      }
+    ],
+    "branches": [
+      {
+        "name": "main",
+        "commit": {
+          "sha": "929e403f3256b055c1eea27064ae39f36905359e",
+          "url": "https://api.github.com/repos/Klangio/guitar-strumming-transcription/commits/929e403f3256b055c1eea27064ae39f36905359e"
+        },
+        "protected": false
+      }
+    ],
+    "releases": [],
+    "tags_direct": {
+      "url": "https://api.github.com/repos/Klangio/guitar-strumming-transcription/tags?per_page=100",
+      "retrieved_on": "2026-12-06",
+      "reason": "GitHub connector rejects the tags endpoint; read-only direct official API fallback.",
+      "response": []
+    },
+    "issues": [
+      {
+        "number": 2,
+        "title": "Commercial use query",
+        "state": "open",
+        "comments": 0,
+        "url": "https://github.com/Klangio/guitar-strumming-transcription/issues/2"
+      },
+      {
+        "number": 1,
+        "title": "License clarification for checkpoint and example data; inference environment versions",
+        "state": "open",
+        "comments": 0,
+        "url": "https://github.com/Klangio/guitar-strumming-transcription/issues/1"
+      }
+    ],
+    "annotation_histories": {
+      "4013": [
+        "929e403f3256b055c1eea27064ae39f36905359e"
+      ],
+      "4028": [
+        "929e403f3256b055c1eea27064ae39f36905359e"
+      ]
+    },
+    "annotation_correction_identified": false,
+    "bounded_absence_not_global_proof": true
+  },
+  "queries": [
+    {
+      "record": "readme_pinned",
+      "url": "https://github.com/Klangio/guitar-strumming-transcription/blob/929e403f3256b055c1eea27064ae39f36905359e/README.md",
+      "archived_in": "source_evidence/github_responses.json",
+      "response_sha256": "9cd4b262d57abf2f228f8cafcf34a9a5dfbec4c9e7fb2b9f71b924731f08288c",
+      "scope": "see archived request/source"
+    },
+    {
+      "record": "readme_current",
+      "url": "https://github.com/Klangio/guitar-strumming-transcription/blob/main/README.md",
+      "archived_in": "source_evidence/github_responses.json",
+      "response_sha256": "aa03065f3789c434b061a572454753f73a25c2b1612be252869c9716884e1d46",
+      "scope": "see archived request/source"
+    },
+    {
+      "record": "readme_base64",
+      "url": "https://github.com/Klangio/guitar-strumming-transcription/blob/929e403f3256b055c1eea27064ae39f36905359e/README.md",
+      "archived_in": "source_evidence/github_responses.json",
+      "response_sha256": "7c2d6b470addfc543d0306c28fd1549aa16f0fd6a7945d045992aad554b3b883",
+      "scope": "see archived request/source"
+    },
+    {
+      "record": "prepare_notebook",
+      "url": "https://github.com/Klangio/guitar-strumming-transcription/blob/929e403f3256b055c1eea27064ae39f36905359e/scripts/prepare_data_for_training.ipynb",
+      "archived_in": "source_evidence/github_responses.json",
+      "response_sha256": "0390c6069a01ba8f18744c70b02d7d246e9f1b5fb937ed87df5606cf4a6479c9",
+      "scope": "see archived request/source"
+    },
+    {
+      "record": "train_phone",
+      "url": "https://github.com/Klangio/guitar-strumming-transcription/blob/929e403f3256b055c1eea27064ae39f36905359e/scripts/train_phone.py",
+      "archived_in": "source_evidence/github_responses.json",
+      "response_sha256": "f2f91c1c4fb18806351cccd3d2c906dbfda379e395aa8abb59ef51634df09eae",
+      "scope": "see archived request/source"
+    },
+    {
+      "record": "csv_4013_header",
+      "url": "https://github.com/Klangio/guitar-strumming-transcription/blob/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4013.csv",
+      "archived_in": "source_evidence/github_responses.json",
+      "response_sha256": "e9410d3afce0d0b625d25d5dd9de4bab87c873dc867bc1c095703176b09b6d4e",
+      "scope": "first five lines only"
+    },
+    {
+      "record": "csv_4028_header",
+      "url": "https://github.com/Klangio/guitar-strumming-transcription/blob/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4028.csv",
+      "archived_in": "source_evidence/github_responses.json",
+      "response_sha256": "f02b3c4f8030efdd299b634e1889e384bd4ae28ccef16701b26d25a194677729",
+      "scope": "first five lines only"
+    },
+    {
+      "record": "repo_branches",
+      "url": "https://api.github.com/repos/Klangio/guitar-strumming-transcription/branches?per_page=100",
+      "archived_in": "source_evidence/github_responses.json",
+      "response_sha256": "c81886567f5d7b92481a7d7659ec7deaecbab65789993191526f86da9dac7e21",
+      "scope": "see archived request/source"
+    },
+    {
+      "record": "repo_releases",
+      "url": "https://api.github.com/repos/Klangio/guitar-strumming-transcription/releases?per_page=100",
+      "archived_in": "source_evidence/github_responses.json",
+      "response_sha256": "3937c0e50b9d98ca00a4071ac7cc699db59cc2b28055f5a3b475f45f9bf289dd",
+      "scope": "see archived request/source"
+    },
+    {
+      "record": "issues_all",
+      "url": "https://api.github.com/repos/Klangio/guitar-strumming-transcription/issues?state=all&per_page=100",
+      "archived_in": "source_evidence/github_responses.json",
+      "response_sha256": "531876959833a8d70f03d9e7e58f0e03140f06c845bbedbe17760919e0e56ba2",
+      "scope": "all states, per_page=100"
+    },
+    {
+      "record": "commits",
+      "url": null,
+      "archived_in": "source_evidence/github_responses.json",
+      "response_sha256": "8f2bbac12b9caf262eae89f2b27ad5f6c07a996903c165c8bfc97a24ecbbb700",
+      "scope": "empty query, topn=50"
+    },
+    {
+      "record": "history_4013",
+      "url": "https://api.github.com/repos/Klangio/guitar-strumming-transcription/commits?path=dataset%2Fklangio-gst-mm-2025%2Frecording_4013.strums&per_page=100",
+      "archived_in": "source_evidence/github_responses.json",
+      "response_sha256": "ca16da2a9778c152fcbe734bf4b95c1935b3b9f71fe7cf19043f9bfce23900e4",
+      "scope": "file path, per_page=100"
+    },
+    {
+      "record": "history_4028",
+      "url": "https://api.github.com/repos/Klangio/guitar-strumming-transcription/commits?path=dataset%2Fklangio-gst-mm-2025%2Frecording_4028.strums&per_page=100",
+      "archived_in": "source_evidence/github_responses.json",
+      "response_sha256": "fd7272aefe7a7b1e275f6399c6070a66aabcde705f52fcf301eb23d91aa4285d",
+      "scope": "file path, per_page=100"
+    },
+    {
+      "record": "evaluate_notebook",
+      "url": "https://github.com/Klangio/guitar-strumming-transcription/blob/929e403f3256b055c1eea27064ae39f36905359e/scripts/evaluate.ipynb",
+      "archived_in": "source_evidence/github_followup.json",
+      "response_sha256": "17ccb8296b5ae72e4b700e3a8fde23edef54704714f751bbafc9a923d87fb50c",
+      "scope": "see archived request/source"
+    },
+    {
+      "record": "inference_notebook",
+      "url": "https://github.com/Klangio/guitar-strumming-transcription/blob/929e403f3256b055c1eea27064ae39f36905359e/scripts/inference.ipynb",
+      "archived_in": "source_evidence/github_followup.json",
+      "response_sha256": "dfe91d2cc0cadaeec78b312571bcb3e3830b75b553b65f99e19af6a83a24fad9",
+      "scope": "see archived request/source"
+    },
+    {
+      "record": "repo_tags",
+      "url": null,
+      "archived_in": "source_evidence/github_followup.json",
+      "response_sha256": "04c572922f559249111a67f01828607fac59945a0861430145eae47ccfaf6a6b",
+      "scope": "see archived request/source"
+    }
+  ],
+  "observations": [
+    "raw chord strings copied into HDF5 unchanged",
+    "group 1 test; other filename groups train in public preparation recipe",
+    "training augmentation shifts audio and chord index together",
+    "evaluation SHIFT 0.0; raw labels scored at reference event times",
+    "no malformed row or unintended pitch remapping found for four files"
+  ],
+  "unknowns": [
+    "actual sounding chord identity in each event",
+    "per-recording capo/tuning/instrument",
+    "shape versus sounding-pitch annotation convention",
+    "unpublished recording plan and annotation assignment procedure",
+    "exact complete checkpoint training membership",
+    "unpublished corrections"
+  ],
+  "scope": {
+    "new_audio_downloaded": false,
+    "audio_rendered": false,
+    "manual_listening_claimed": false,
+    "model_run": false,
+    "reference_modified": false,
+    "github_writes": false
+  },
+  "input_hashes": [
+    {
+      "path": "docs/datasets/klangio_gst/source_tree.json",
+      "bytes": 120859,
+      "sha256": "fc3452c95ad33c4787c38993a26fd175930256822d1d5467646b6af49340ed77",
+      "git_blob_sha1": "c2f751cb19b8fd473375b9ac3e6b84243f39eaa6"
+    },
+    {
+      "path": "chordrec/strum_data.py",
+      "bytes": 20431,
+      "sha256": "f140d5fbb329eda261593e49974213c53a6c5082fb08720a546041b9393fd9c7",
+      "git_blob_sha1": "2f02fb5d69e08d09fee04d4b9fa3bf6b37aaac56"
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/resource_audit.md",
+      "bytes": 10112,
+      "sha256": "145b4743f8222e906c7f696ae60244c2cc58823f0becc3da3ade66812ab1239e",
+      "git_blob_sha1": "e621f2cf0ff73a8692cf69e35c19e0365eddee9d"
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/resource_audit_inputs.json",
+      "bytes": 94137,
+      "sha256": "9599d9a09bb320c6571b6be9d9e2474e51b74b14c51bae68b7d4ee03fb1a4ad7",
+      "git_blob_sha1": "00dc3399a8865016026ba3b1e03d918bc5e61556"
+    }
+  ],
+  "archived_evidence_hashes": [
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/README.pinned.md",
+      "bytes": 3796,
+      "sha256": "4afc974fa0dac313d98d3cc6cf9396269a8b3fafa65a33915d9b626497482e64",
+      "git_blob_sha1": "68611efd45922b7b58fa16fadee53d1c496d50a8"
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/evaluate.pinned.ipynb",
+      "bytes": 12166,
+      "sha256": "788819dc4b193bedc38beeb9db9f0c2871e4fe40d08862d54cd929a62d74fe8b",
+      "git_blob_sha1": "c257764cc85af83f04d28670f7bf216a90f16fc0"
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/evaluate.pinned.ipynb.source.txt",
+      "bytes": 5496,
+      "sha256": "03b621e75dee6f1cddf67a885795410ddcfac1779f6aef0041899f3ecb7b9b8d",
+      "git_blob_sha1": "6345a27643e9bc2aad84a036c7f2c5784b3574c2"
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/github_followup.json",
+      "bytes": 29800,
+      "sha256": "78f161fd29673bd623b29e89a9d9872aba230c1b63982c8205f7f9fd084ae588",
+      "git_blob_sha1": "26464f01adbe882b26646a05bb682c5779e09e9a"
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/github_responses.json",
+      "bytes": 58258,
+      "sha256": "942e8ec56ce90ad7376e7d934cb6681d8a299f06ceebdccdbdbbfa2ca58066be",
+      "git_blob_sha1": "8a9801b310d893a6204c880fef23f41ac99fcb67"
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/inference.pinned.ipynb",
+      "bytes": 14491,
+      "sha256": "8e1eb2e2e95f8717395120d0c3e7cd92742a5128812adc0f57b516146085d614",
+      "git_blob_sha1": "6df5ff47f88dd0d48b066ca9e2f3e4e472277727"
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/inference.pinned.ipynb.source.txt",
+      "bytes": 443,
+      "sha256": "221b9716219eb92127834f59fb3fe24f72a4961d473b9aae98cd85e34d68b715",
+      "git_blob_sha1": "818fc896acdf25a0f4ddf974ddd957ef378bc5cb"
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/prepare_data_for_training.pinned.ipynb",
+      "bytes": 5746,
+      "sha256": "e883d1c54d608863fa32fec7846337e972c310637f9463a54e6bc2626f4080e8",
+      "git_blob_sha1": "136332e890c13787a74e2d314ca173a4755b56a3"
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/prepare_data_for_training.pinned.ipynb.source.txt",
+      "bytes": 3623,
+      "sha256": "7e7f1a2a056c614c4d114ee872f0dcd2aca493a50d7d544e12afa29d0082287f",
+      "git_blob_sha1": "455a2b97772ff7d665114856a95299458cd67599"
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/tags_direct.json",
+      "bytes": 250,
+      "sha256": "ffd947f564b5ad59019c6187b862145acec22b6a8363a7a0a5b2905c639d82b0",
+      "git_blob_sha1": "4f6e7035781cb0b25c2a6c657353d7d92141cde3"
+    },
+    {
+      "path": "docs/research/whole_change_2026-12-06/source_evidence/train_phone.pinned.py",
+      "bytes": 2413,
+      "sha256": "335a5a1a0de984650e0e05931c0390426775566168186eb43f0d71d58354a2ad",
+      "git_blob_sha1": "dc8def234acd741352e6e609ed839c9640805627"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Cell-identity R2 amendment writing plan
+
+Use the established nature-writing manuscript / algorithmic / method+experiments / en / generic route, followed by academic-language-audit. Keep the English amendment within 300 words and link the original frozen protocol. This is a numerical amendment to the same fixed scientific question, not a new method or an alternative chosen by held-out performance.
+
+Begin with the observed execution failure: optimizer relative-function success did not satisfy the independent NumPy gradient gate. State objective scale, iteration/evaluation counts, residual, backend agreement and the failed stage's measured cost. Distinguish zero candidate predictions from saved copies of baseline outputs. No held-out metrics exist. Acknowledge that the original synthetic tests did not exercise complete full-size optimizer stopping.
+
+Define the single change, ftol=1e−12 to 0, and list the retained objective, regularization, initialization, gtol, iteration limit, backend and acceptance gate. Preserve six heads, all 145 LOGO splits, the sole combined-cell candidate and complete evaluation criteria by reference. Start all 870 fits from zero in a new independently frozen study; reuse original observations and targets read-only, never splice runs or continue a partial fit.
+
+End with the finite numerical limitation: zero ftol can still encounter equal objective values, line-search or iteration-limit failures. A further failure stops this study for a separate numerical diagnosis; it does not authorize per-fit tuning. The independent failure audit and the single prebound full-size synthetic fit have passed. The synthetic run still stopped on equal function values, not its gtol criterion; report only its success at the original external gradient gate. The amendment is ready for source tests and preparation freeze; R2 real fitting has not begun. Do not change the original protocol, old results or any index.

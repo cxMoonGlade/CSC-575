@@ -1,0 +1,112 @@
+{
+  "downloaded_at_utc": "2026-10-22T22:01:06.450913+00:00",
+  "requested_resource_count": 10,
+  "completed_resource_count": 10,
+  "resources": [
+    {
+      "name": "Beatles / Isophonics",
+      "category": "dataset",
+      "requested_url": "http://isophonics.net/content/reference-annotations-beatles",
+      "local_path": "datasets/beatles",
+      "status": "downloaded",
+      "metadata": "datasets/beatles/sources.json"
+    },
+    {
+      "name": "chordify/CASD",
+      "category": "dataset",
+      "requested_url": "https://github.com/chordify/CASD",
+      "local_path": "datasets/CASD",
+      "status": "downloaded_and_extracted",
+      "commit": "f9f8f7d4542f7cd75c0c29fe867da89f350ea7b1",
+      "metadata": "repos_sources.json"
+    },
+    {
+      "name": "smashub/choco",
+      "category": "dataset",
+      "requested_url": "https://github.com/smashub/choco",
+      "local_path": "datasets/choco",
+      "status": "downloaded_and_extracted",
+      "commit": "5fe168fd55be5c84512abcfbc4e6f1b1f8f0092a",
+      "metadata": "repos_sources.json"
+    },
+    {
+      "name": "MTG/JAAH",
+      "category": "dataset",
+      "requested_url": "https://github.com/MTG/JAAH",
+      "local_path": "datasets/JAAH",
+      "status": "downloaded_and_extracted",
+      "commit": "6fec3f6dd1d60c21cf9af855ea173be38e6d7243",
+      "metadata": "repos_sources.json"
+    },
+    {
+      "name": "librosa chroma example",
+      "category": "code",
+      "requested_url": "https://librosa.org/doc/main/auto_examples/plot_chroma.html",
+      "downloaded_url": "https://librosa.org/doc/0.11.0/auto_examples/plot_chroma.html",
+      "local_path": "code/librosa_chroma",
+      "status": "downloaded",
+      "metadata": "code/librosa_chroma/sources.json",
+      "notes": "The requested main URL returns 404; the identical example is archived in official librosa 0.11.0 documentation."
+    },
+    {
+      "name": "christofw/pitchclass_cnn",
+      "category": "code",
+      "requested_url": "https://github.com/christofw/pitchclass_cnn",
+      "local_path": "code/pitchclass_cnn",
+      "status": "downloaded_and_extracted",
+      "commit": "37356ec8111c7fd79bc3992089a441d1d62f34fd",
+      "metadata": "repos_sources.json"
+    },
+    {
+      "name": "krist311/chords-recognition",
+      "category": "code",
+      "requested_url": "https://github.com/krist311/chords-recognition",
+      "local_path": "code/chords-recognition",
+      "status": "downloaded_and_extracted",
+      "commit": "7935102e366f611c324e73a6f3b6fe853ca09f17",
+      "metadata": "repos_sources.json"
+    },
+    {
+      "name": "Automatic Chord Estimation from Audio: A Review of the State of the Art",
+      "category": "paper",
+      "local_path": "papers/McVicar_et_al_2014_Automatic_Chord_Estimation_from_Audio_A_Review.pdf",
+      "status": "downloaded",
+      "year": 2014,
+      "DOI": "10.1109/TASLP.2013.2294580",
+      "source_url": "https://biblio.ugent.be/publication/6936363",
+      "download_url": "https://romisatriawahono.net/lecture/rm/survey/computer%20vision/Vicar%20-%20Automatic%20Chord%20Estimation%20from%20Audio%20-%202014.pdf",
+      "metadata": "papers/sources.json"
+    },
+    {
+      "name": "Joint Estimation of Chords and Downbeats From an Audio Signal",
+      "category": "paper",
+      "local_path": "papers/Papadopoulos_Peeters_2011_Joint_Estimation_of_Chords_and_Downbeats.pdf",
+      "status": "downloaded",
+      "year": 2011,
+      "DOI": "10.1109/TASL.2010.2045236",
+      "source_url": "https://hal.science/hal-00525172v2",
+      "download_url": "https://web.archive.org/web/20240416071304id_/https://hal.science/hal-00525172/file/Papadopoulos_chords_downbeats_IEEE_2010_V2.pdf",
+      "metadata": "papers/sources.json"
+    },
+    {
+      "name": "20 Years of Automatic Chord Recognition from Audio",
+      "category": "paper",
+      "local_path": "papers/Pauwels_et_al_2019_20_Years_of_Automatic_Chord_Recognition_from_Audio.pdf",
+      "status": "downloaded",
+      "year": 2019,
+      "DOI": "10.5281/zenodo.3527739",
+      "source_url": "https://zenodo.org/records/3527739",
+      "download_url": "https://archives.ismir.net/ismir2019/paper/000004.pdf",
+      "metadata": "papers/sources.json"
+    }
+  ],
+  "additional_resources": [
+    {
+      "name": "ChoCo official v1.0.0 data release",
+      "local_path": "datasets/choco_release/v1.0.0",
+      "metadata": "repos_sources.json"
+    }
+  ],
+  "verification": "Archive integrity, extracted paths, PDF identity/readability, notebook JSON, local offline page links and expected file sizes verified. Repository code and models were not executed.",
+  "checksums": "CHECKSUMS.sha256"
+}

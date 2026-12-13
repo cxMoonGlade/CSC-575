@@ -1,0 +1,344 @@
+{
+  "run": {
+    "objective": "Continue the existing chord-identity/change-timing study: find observable complementary evidence and a method that reduces within-chord switches while preserving true-change recall and duration accuracy; no parameter or postprocessing score chase.",
+    "metric_direction": "max",
+    "dev_eval": "Fixed evidence diagnostics and mechanism controls on the 40 already exposed Klangio performances, retaining all original strata and paired channels; distinguish local certificate validity from complete predictions.",
+    "test_eval": "Freeze one evidence-supported candidate and controls before new confirmation; compare against complete joint model using the joint criterion and full inference cost. No promotion from development scores alone.",
+    "material": "/home/cx/Documents/csc475/Proj/chordrec/strum_external.py",
+    "branching": 4,
+    "max_depth": 3,
+    "budget_cycles": 11,
+    "cycles_used": 11,
+    "best_node": null,
+    "best_test_score": null,
+    "best_branch_ref": null,
+    "created_at": 1796545215,
+    "continuation_batches": [
+      {
+        "prior_snapshot": "docs/research/whole_change_2026-12-06/.arbor/batches/first_six_cycles.json",
+        "new_cycles": 1,
+        "reason": "One fixed source-group out-of-fold calibration test of learnable N/P complementarity, not previously tested. The original research objective is unchanged."
+      },
+      {
+        "prior_snapshot": "docs/research/whole_change_2026-12-06/.arbor/batches/grouped_calibration_cycle_seven.json",
+        "new_cycles": 1,
+        "reason": "A fixed decision-supervision study prompted by the audited difference between probability improvement and source substitution harm; no weight, threshold or smoothing search. Active user goal remains unbudgeted."
+      },
+      {
+        "prior_snapshot": "docs/research/whole_change_2026-12-06/.arbor/batches/disagreement_choice_cycle_eight.json",
+        "new_cycles": 1,
+        "reason": "One fixed intervention on continued recorded-source material, prompted by the audited absence of acoustic superposition in earlier controls. No margin refit, timing/mix scan, or method promotion. The user goal remains active and unbudgeted."
+      },
+      {
+        "prior_snapshot": "docs/research/whole_change_2026-12-06/.arbor/batches/continued_source_cycle_nine.json",
+        "new_cycles": 1,
+        "reason": "One original-overlap-context evidence diagnostic on all 418 exposed natural recordings, motivated by n15 context sensitivity and missing wrong-P controls. Fixed native event/candidate geometry, exact baseline reproduction and target-free observations precede reference attachment. No segmentation sweep, learner, fusion or output-method promotion; the user goal remains active and unbudgeted."
+      },
+      {
+        "prior_snapshot": "docs/research/whole_change_2026-12-06/.arbor/batches/overlap_context_cycle_ten.json",
+        "new_cycles": 1,
+        "reason": "One fixed cached anchor-uncertainty evidence diagnostic from n16 additional argmax candidates and the prior wrong-anchor failure. All natural ABA and37 old actions retained; full-score ambiguity, middle and coverage controls; no new inference, output path, veto, learner or window search. Active user goal remains unbudgeted."
+      }
+    ]
+  },
+  "tree": {
+    "_counter": 17,
+    "root": "n0",
+    "nodes": {
+      "n0": {
+        "id": "n0",
+        "parent": null,
+        "depth": 0,
+        "status": "root",
+        "hypothesis": "Continue the existing chord-identity/change-timing study: find observable complementary evidence and a method that reduces within-chord switches while preserving true-change recall and duration accuracy; no parameter or postprocessing score chase.",
+        "insight": "[from n1] Carry forward both requirements: usable label-free complementarity and control of whole-output consequences. More permitted true local transitions is not a recall guarantee. All40previous performances are exposed; any new confirmation needs fresh IDs and known pretrained-exposure qualifications.\n[from n3] Do not equate a safe edit geometry with a reliable chord replacement. Any excursion repair must verify the proposed replacement state using observable evidence and retain mixed-error cases in validation, not only clean false excursions.\n[from n4] Respect the learned head target: the released chord output is onset-local pulse evidence, not sustained occupancy. Inter-event low scores cannot serve as an independent no-chord or uncertainty signal.\n[from n5] Shared agreement is not a correctness guarantee. The failure is concentrated in a few files, where raw spectral checks now suggest reference/observed-pitch conflicts; keep label validity distinct from classifier accuracy and do not revise reference labels to favour methods.\n[from n6] Reference-consistency concerns are a distinct uncertainty from classifier or evidence failure; do not relabel to reward a method. Explicitly constructed paired sequences can test the narrower mechanism while source validation remains pending.\n[from n7] A mechanism control with no target false excursions cannot establish a useful deletion selector. Preserve the null result and resolve the original reference/acoustic uncertainty before treating apparent selector mistakes as trustworthy training evidence.\n[from n10] A wrong middle identity and a false boundary are distinct errors. Full-class evidence can change the former at fixed times; a same-time control isolates that contribution. Positive cases are concentrated, and the unchanged deletion branch still loses real timing identities. Confirm the fixed question on new recordings without treating a pooled gain as complete preservation.\n[from n10] Agreement on anchor labels does not establish anchor correctness or acoustic constancy. Removing a briefly correct middle between wrong anchors can reduce stable-switch counts while harming identity and true-change recall. Third-class assignment gave no fresh identity benefit; bounded IDMT deletion gains cannot offset Klangio failure.\n[from n11] A constant neural label can conceal event-level acoustic changes already visible in projected chroma. Measured continuity does not determine the replacement chord: briefly correct middles between wrong anchors can also have low changes. Raw-spectrum ranks have not established extra usable decision evidence; conditional internal-window separation has severe missingness and source concentration. Examine chord-identity information before any new method, without assuming anchors are correct.\n[from n12] Explaining the full unit-template difference resolves extra ideal inner-product ties, but fixed-scale event means often favour staying at real changes. Structural ambiguity and source concentration limit the apparent top-set gains. Absolute projection scores retain more missed local identities, yet their stable-region change errors prevent oracle complementarity from serving as a usable selector. These are fixed local evidence results, not a new decoder or an impossibility proof for learned fusion.\n[from n13] Supervised development labels are compatible with truth-free prediction. Fixed global fusion lowered source-group-held-out cross-entropy against both single sources, but did not preserve complete outputs: probability calibration and chord/transition decisions have distinct outcomes. Keep source reliability, temporal consistency and new confirmation separate; this result does not justify tuning the fusion weight or treating calibration gain as a completed method.\n[from n14] Changing from full-class calibration to relative source-candidate supervision did not produce reliable corrections in the fixed monotone-margin family. The fitted projection-margin weight is zero, but projection still supplies candidate identities; this bounds the chosen objective/penalty, not projection information or learning generally. Neither better duration accuracy in one corpus nor lower conditional loss establishes fewer false switches or retention of original change identities. Seek a new observable distinction before another method; do not rescue this family by parameter or threshold search.\n[from n15] The fixed known-source superposition diagnostic did not furnish the missing negative examples for source choice: P chose the new source at every matched new event and common-window probe, although full paths remained imperfect. Neural sensitivity to removal/history is real in this construction but does not identify a deployable selector. Keep natural correct-E/wrong-P and both-wrong cases central; do not tune constructions to induce a preferred mechanism.\n[from n16] A reference-supported alternative outside the two argmax candidates establishes candidate availability, not a safe label choice or safe whole-excursion edit. Agreement of the two original candidates is not a correctness certificate. Preserve mixed-cell support, incorrect alternatives and source concentration before designing how to use uncertainty; no segmentation or voting rescue of the fixed context diagnostic.\n[from n17] Additional context candidate support does not establish reliable whole-action selection. Prediction-time contradictions may affect correct middles and anchors, while harmful edits may leave both anchors context-stable. Preserve this negative result; the next structural question concerns sustained identity representation under a fixed event locator, not a more elaborate veto.",
+        "metadata": {
+          "dev_score": null,
+          "test_score": null,
+          "result": "",
+          "branch_ref": null
+        },
+        "created_at": 1796545215,
+        "updated_at": 1796753853
+      },
+      "n1": {
+        "id": "n1",
+        "parent": "n0",
+        "depth": 1,
+        "status": "pruned",
+        "hypothesis": "A local projection directional gate on a full24-state path can suppress false changes without losing correctly labelled changes.",
+        "insight": "Local transition eligibility does not control the resulting sequence. A full-state constrained optimizer can route through incorrect intermediate labels; rejecting a locally unsupported step can remove a later correct ordered transition. A new method must justify its evidence and track complete change provenance.",
+        "metadata": {
+          "dev_score": 0.0,
+          "test_score": null,
+          "result": "Inherited Dec4 frozen result: failed all three exposed strata and new12-performance confirmation. Confirmation stable71->60, correct changes311->308, accuracy88.40981->88.29312;47false transitions removed,36introduced;runtime11.14->20.20s.",
+          "branch_ref": "/home/cx/Documents/csc475/Proj/results/complementary_evidence/source_snapshot",
+          "prune_reason": "The fixed full-state relative-gate method failed its prespecified joint criterion. Do not revive it by threshold or penalty tuning on the inspected sets."
+        },
+        "created_at": 1796545215,
+        "updated_at": 1796545225
+      },
+      "n2": {
+        "id": "n2",
+        "parent": "n0",
+        "depth": 1,
+        "status": "pending",
+        "hypothesis": "Whole closed excursions proposed by the joint recognizer contain observable acoustic contradictions; removing only certified excursions can reduce false changes without creating replacement transitions or deleting correct changes.",
+        "insight": "[from n3] Do not equate a safe edit geometry with a reliable chord replacement. Any excursion repair must verify the proposed replacement state using observable evidence and retain mixed-error cases in validation, not only clean false excursions.\n[from n4] Respect the learned head target: the released chord output is onset-local pulse evidence, not sustained occupancy. Inter-event low scores cannot serve as an independent no-chord or uncertainty signal.\n[from n5] Shared agreement is not a correctness guarantee. The failure is concentrated in a few files, where raw spectral checks now suggest reference/observed-pitch conflicts; keep label validity distinct from classifier accuracy and do not revise reference labels to favour methods.\n[from n10] A wrong middle identity and a false boundary are distinct errors. Full-class evidence can change the former at fixed times; a same-time control isolates that contribution. Positive cases are concentrated, and the unchanged deletion branch still loses real timing identities. Confirm the fixed question on new recordings without treating a pooled gain as complete preservation.\n[from n10] Agreement on anchor labels does not establish anchor correctness or acoustic constancy. Removing a briefly correct middle between wrong anchors can reduce stable-switch counts while harming identity and true-change recall. Third-class assignment gave no fresh identity benefit; bounded IDMT deletion gains cannot offset Klangio failure.",
+        "metadata": {
+          "dev_score": null,
+          "test_score": null,
+          "result": "",
+          "branch_ref": null
+        },
+        "created_at": 1796545225,
+        "updated_at": 1796742139
+      },
+      "n3": {
+        "id": "n3",
+        "parent": "n2",
+        "depth": 2,
+        "status": "pruned",
+        "hypothesis": "For neural A-B-A excursions, an inner B-versus-A projection mean below BOTH bracketing A-run means identifies contradictory whole-excursion evidence; it preferentially selects false excursions without removing true matched changes.",
+        "insight": "A closed excursion constrains edit shape but does not establish that its anchor chord is correct. Whole-run acoustic contradiction remains insufficient when anchors and boundaries are wrong. Clean false/true subsets omit most harmful mixed cases.",
+        "metadata": {
+          "dev_score": 0.0,
+          "test_score": null,
+          "result": "Fixed diagnostic on40exposed performances:397ABA runs. Strict inner-below-both-flanks selects58 isolated edits:17improve,35harm,6neutral;12original correct matches erased.34/35harm cases mix label errors with real changes. No combined method prediction generated.",
+          "branch_ref": "/home/cx/Documents/csc475/Proj/results/whole_change/diagnostic/aba_contradiction",
+          "prune_reason": "Bilateral whole-run contrast alone would introduce more incorrect than corrected isolated edits. No deployment or fresh confirmation is justified by this rule."
+        },
+        "created_at": 1796545275,
+        "updated_at": 1796545418
+      },
+      "n4": {
+        "id": "n4",
+        "parent": "n2",
+        "depth": 2,
+        "status": "pruned",
+        "hypothesis": "Continuous neural chord frames provide directly supervised sustained chord identity that can independently validate an excursion between detected onsets.",
+        "insight": "Off-onset chord scores are not trained sustained-chord posteriors. Low off-onset activation cannot certify lack of a sustained chord, and whole-time pooling changes target semantics.",
+        "metadata": {
+          "dev_score": null,
+          "test_score": null,
+          "result": "Official data.py sets chord_roll only within onset_frame-1:onset_frame+3; lit.py applies BCE to the pulse targets including zeros between onsets. Both independent agents verified the local released source. No new method prediction run.",
+          "branch_ref": "/home/cx/Documents/csc475/external/strumming-model",
+          "prune_reason": "The proposed interpretation contradicts the actual supervised pulse targets. Frame statistics may be diagnosed with explicit semantics, but not assumed sustained identity evidence."
+        },
+        "created_at": 1796545275,
+        "updated_at": 1796545275
+      },
+      "n5": {
+        "id": "n5",
+        "parent": "n2",
+        "depth": 2,
+        "status": "executed",
+        "hypothesis": "Agreement of the neural and projection recognizers on both anchor runs distinguishes a trustworthy replacement chord from mixed-error excursions; assess this observable before defining any compound edit rule.",
+        "insight": "Cross-method anchor agreement reduces some mixed-case failures but can jointly endorse an incorrect reference-relative anchor. Overlapping neural confidence ranges do not supply a clear threshold. Source-independent acoustic/reference consistency must be checked before designing additional conditions.\n[from n9] Whole-output deletion prevents new transitions but can erase correctly located changes whose intermediate chord was already mislabelled. Preserve timing-only reference identities as well as labelled matches; reject the inference that evidence against B establishes a constant A segment.\n[from n10] A wrong middle identity and a false boundary are distinct errors. Full-class evidence can change the former at fixed times; a same-time control isolates that contribution. Positive cases are concentrated, and the unchanged deletion branch still loses real timing identities. Confirm the fixed question on new recordings without treating a pooled gain as complete preservation.\n[from n10] Agreement on anchor labels does not establish anchor correctness or acoustic constancy. Removing a briefly correct middle between wrong anchors can reduce stable-switch counts while harming identity and true-change recall. Third-class assignment gave no fresh identity benefit; bounded IDMT deletion gains cannot offset Klangio failure.",
+        "metadata": {
+          "dev_score": 0.0,
+          "test_score": null,
+          "result": "Fixed anchor-agreement strata on58previous bilateral candidates: both projection anchors agree with neural A in10;5isolated edits improve,3harm,2neutral,0original true matches removed. Disagreement48:12improve32harm4neutral,12true matches removed.3harm agreement cases have almost no referenceA in anchors; no compound selector created.",
+          "branch_ref": "/home/cx/Documents/csc475/Proj/results/whole_change/diagnostic/anchor_reliability"
+        },
+        "created_at": 1796545418,
+        "updated_at": 1796742139
+      },
+      "n6": {
+        "id": "n6",
+        "parent": "n0",
+        "depth": 1,
+        "status": "executed",
+        "hypothesis": "Independent spectral observations and source provenance can distinguish projection-specific errors from unresolved chord-reference inconsistencies in the concentrated failure cases.",
+        "insight": "Model disagreement cannot adjudicate uncertain references. Use independent acoustic observations to localize the ambiguity, retain original labels, and separate a controlled mechanism test from fresh-real-recording confirmation.\n[from n7] A mechanism control with no target false excursions cannot establish a useful deletion selector. Preserve the null result and resolve the original reference/acoustic uncertainty before treating apparent selector mistakes as trustworthy training evidence.\n[from n11] A constant neural label can conceal event-level acoustic changes already visible in projected chroma. Measured continuity does not determine the replacement chord: briefly correct middles between wrong anchors can also have low changes. Raw-spectrum ranks have not established extra usable decision evidence; conditional internal-window separation has severe missingness and source concentration. Examine chord-identity information before any new method, without assuming anchors are correct.\n[from n12] Explaining the full unit-template difference resolves extra ideal inner-product ties, but fixed-scale event means often favour staying at real changes. Structural ambiguity and source concentration limit the apparent top-set gains. Absolute projection scores retain more missed local identities, yet their stable-region change errors prevent oracle complementarity from serving as a usable selector. These are fixed local evidence results, not a new decoder or an impossibility proof for learned fusion.\n[from n15] The fixed known-source superposition diagnostic did not furnish the missing negative examples for source choice: P chose the new source at every matched new event and common-window probe, although full paths remained imperfect. Neural sensitivity to removal/history is real in this construction but does not identify a deployable selector. Keep natural correct-E/wrong-P and both-wrong cases central; do not tune constructions to induce a preferred mechanism.\n[from n16] A reference-supported alternative outside the two argmax candidates establishes candidate availability, not a safe label choice or safe whole-excursion edit. Agreement of the two original candidates is not a correctness certificate. Preserve mixed-cell support, incorrect alternatives and source concentration before designing how to use uncertainty; no segmentation or voting rescue of the fixed context diagnostic.\n[from n17] Additional context candidate support does not establish reliable whole-action selection. Prediction-time contradictions may affect correct middles and anchors, while harmful edits may leave both anchors context-stable. Preserve this negative result; the next structural question concerns sustained identity representation under a fixed event locator, not a more elaborate veto.",
+        "metadata": {
+          "dev_score": null,
+          "test_score": null,
+          "result": "All 72 central reference-interval windows from 4013/4028 and 18 harmful-anchor windows inspected using raw FFT and CQT. In 4013, within-pair FFT similarities exceed between-pair values in both channels; source parser and pinned annotation hashes match. Exact played chord identity and reference correction remain unresolved.",
+          "branch_ref": "docs/research/whole_change_2026-12-06/spectral_audit_note.md"
+        },
+        "created_at": 1796545639,
+        "updated_at": 1796753853
+      },
+      "n7": {
+        "id": "n7",
+        "parent": "n6",
+        "depth": 2,
+        "status": "executed",
+        "hypothesis": "Local or whole-run projection contradictions also occur at correctly recognized changes in fixed constructed AAA/ABA controls, where chord target scheduling is explicit. Test with the frozen 704-condition protocol; no new selector, stimulus revision, or parameter search.",
+        "insight": "This fixed construction tests true-change preservation but supplies no target false excursions. Do not redesign stimuli to manufacture errors or infer a deletion rule from a zero-positive-class comparison. Local gate violations require full-path and acoustic-support tracing; two observed violations preserved recall through time relocation.",
+        "metadata": {
+          "dev_score": 0.0,
+          "test_score": null,
+          "result": "Frozen 704 constructed controls completed with 33 passing semantic tests. Joint accuracy 98.41254%, stable switches 7, matched changes 639/704; relative 98.43018%,7,641/704; projection 89.56773%,0,86/704. Constant-chord AAA clips have no neural chord changes; false ABA=0. Two correct raw transitions have nonpositive local evidence, both directly include trailing padding; relative shifts them to earlier events and retains their reference matches. All312trueABA have positive whole-run and absolute centre evidence. One bilateral candidate restores15.18ms but removes0stable switches. Three paths changed; no new candidate selected.",
+          "branch_ref": "results/whole_change/controlled"
+        },
+        "created_at": 1796546445,
+        "updated_at": 1796547075
+      },
+      "n8": {
+        "id": "n8",
+        "parent": "n6",
+        "depth": 2,
+        "status": "executed",
+        "hypothesis": "The apparent acoustic-recurrence comparison has comparable within-run STFT support and recording composition across reference-defined false and true ABA cases.",
+        "insight": "Do not interpret a distance separation as usable complementarity when source composition, observation support and reference validity differ. Whole-run projection averages are not necessarily based solely on the named run; global tuning is an additional dependence.",
+        "metadata": {
+          "dev_score": 0.0,
+          "test_score": null,
+          "result": "397 ABA: 13 false from5recordings,259true from17; only4005 overlaps, exact sharedchannel4005_line.12/13false centres shorter than minimumtrue2.357s. Three runs all have complete nominal8192-point windows in6/13false vs259/259true. Source audit78native whole-run spectra:9false-defined cases have reference/spectral conflicts,4compatible; no labels changed.",
+          "branch_ref": "results/whole_change/frame_support_real"
+        },
+        "created_at": 1796547722,
+        "updated_at": 1796547722
+      },
+      "n9": {
+        "id": "n9",
+        "parent": "n5",
+        "depth": 3,
+        "status": "pruned",
+        "hypothesis": "A single-pass original-ABA rule combining exact two-anchor projection argmax agreement with a strict bilateral B-minus-A evidence valley yields mutually nonadjacent deletions, preventing replacement changes; on independent development material it may reduce false switches while preserving original matched changes and duration accuracy.",
+        "insight": "Exact deletion geometry prevents replacement transitions, not erased true changes with wrong intermediate labels. Labelled-match preservation is too narrow for the user objective; full-state chord alternatives and timing-only identities need explicit scrutiny before any confirmation.",
+        "metadata": {
+          "dev_score": 0.0,
+          "test_score": null,
+          "result": "Frozen anchored candidate: all40 Klangio stable178->161, labelled1156 unchanged, correct+3.4406s; IDMT128 stable921->894,labelled242 unchanged,correct+6.3217s; controls1edit+0.01518s. Original labelled gates pass, but timing-only matches drop3/2/2 respectively. No fresh data consumed.",
+          "branch_ref": "/tmp/csc475-anchored-excursion-20261206",
+          "prune_reason": "The original labelled gates pass, but the fixed method deletes seven timing-only matched real boundaries across three exposed pools. It does not satisfy the broader preservation objective; no fresh confirmation is authorized for this frozen candidate."
+        },
+        "created_at": 1796547722,
+        "updated_at": 1796548705
+      },
+      "n10": {
+        "id": "n10",
+        "parent": "n5",
+        "depth": 3,
+        "status": "pruned",
+        "hypothesis": "For the fixed eligible original ABA episodes, retaining a third projection chord C at the original two boundary times can separate identity correction from deletion. A fixed veto-only control has identical times; their labelled/duration difference tests third-class assignment, while all original timing and labelled identities and the known4013 deletion failures remain explicit.",
+        "insight": "Agreement on anchor labels does not establish anchor correctness or acoustic constancy. Removing a briefly correct middle between wrong anchors can reduce stable-switch counts while harming identity and true-change recall. Third-class assignment gave no fresh identity benefit; bounded IDMT deletion gains cannot offset Klangio failure.",
+        "metadata": {
+          "dev_score": 0.0,
+          "test_score": null,
+          "result": "Frozen R2 mechanism test completed on912exposed audio instances,5472six-method rows. Original rule unchanged; R1 verifier failure retained and R2 numerical-equivalence recovery independently audited. IDMT primary stable921->898,labelled242->244,timing423 unchanged,correct+7.943772420s; identical-time veto getslabel242,correct+5.707508041s. Controlsprimary+2label,+0.484251022s,timing647unchanged; no stable improvement. Klangio remains stable178->161,label1156,timing1257->1254,known4013losses retained.17498hashes and allidentity/time properties verified. Confirmation frozen before acquisition/inference, all210records/1260rows independently audited (5578files). Klangio80: stable55->51, correct4470.492454927->4465.850438727s, labelled1380->1378,timing1454->1452; two original identities lost in4027_line. Ibanez128: stable1182->1177,correct1294.143410203->1295.973187856s,label225,timing393 alloldIDs retained. Constant2 unchanged/noopportunity. Three third-C actions allwrong and neutral; no identity gain over veto.420full timedcalls exact: joint68.470284s,primary121.600713s. Fixedcandidate failed combinedconfirmation, notpromoted.",
+          "branch_ref": "/tmp/csc475-anchored-excursion-20261206",
+          "prune_reason": "The fixed prospective candidate fails Klangio preservation and supplies no fresh third-identity gain. Do not tune, switch to veto, relabel, or add material to rescue this confirmation."
+        },
+        "created_at": 1796548886,
+        "updated_at": 1796742139
+      },
+      "n11": {
+        "id": "n11",
+        "parent": "n6",
+        "depth": 2,
+        "status": "executed",
+        "hypothesis": "Raw spectral changes on the existing neural event grid reveal temporal structure hidden by mean evidence inside unchanged anchor labels. A fixed diagnostic on all1122now-exposed files, including paired Klangio channels, will test this against window support, repeated attacks, recording-condition and reference-consistency explanations before any new decoder is considered.",
+        "insight": "A constant neural label can conceal event-level acoustic changes already visible in projected chroma. Measured continuity does not determine the replacement chord: briefly correct middles between wrong anchors can also have low changes. Raw-spectrum ranks have not established extra usable decision evidence; conditional internal-window separation has severe missingness and source concentration. Examine chord-identity information before any new method, without assuming anchors are correct.\n[from n12] Explaining the full unit-template difference resolves extra ideal inner-product ties, but fixed-scale event means often favour staying at real changes. Structural ambiguity and source concentration limit the apparent top-set gains. Absolute projection scores retain more missed local identities, yet their stable-region change errors prevent oracle complementarity from serving as a usable selector. These are fixed local evidence results, not a new decoder or an impossibility proof for learned fusion.",
+        "metadata": {
+          "dev_score": null,
+          "test_score": null,
+          "result": "Fixed diagnostic completed on all 1122 exposed files; 1284 grids, 66529 cells, 65245 edges. 535 reference-matched edges lie inside constant neural runs; 501 were not originally timing-matched. Existing projected chroma also separates many such edges from stable interiors. Complete internal STFT support remains for only 126/535 and 10830/41930 own edges. All 37 old actions: correct duration increases23, decreases6, unchanged8; three duration gains still lose timing identities. Raw endpoint ranks overlap (gain median0.429, harm0.434), including low measured change around a correct short F erased in4027_line. Independent audit14263hashes;22semantic tests; prepare/observe/annotate/audit process walls3.65/54.13/14.04/20.52s. No new prediction or cutoff.",
+          "branch_ref": null
+        },
+        "created_at": 1796742336,
+        "updated_at": 1796744894
+      },
+      "n12": {
+        "id": "n12",
+        "parent": "n11",
+        "depth": 3,
+        "status": "executed",
+        "hypothesis": "A fixed comparison with complete unit-template differences can remove the extra ordered-pair ambiguities of the old directional inner product. Test Q(a,b)=2R(a,b)-norm(T_b-T_a)^2 against R and absolute neural/projection pair scores on every exposed event edge, including stable repetition and all stay hypotheses, before designing any decoder. Ideal identifiability alone does not establish real-data selection or preservation.",
+        "insight": "Explaining the full unit-template difference resolves extra ideal inner-product ties, but fixed-scale event means often favour staying at real changes. Structural ambiguity and source concentration limit the apparent top-set gains. Absolute projection scores retain more missed local identities, yet their stable-region change errors prevent oracle complementarity from serving as a usable selector. These are fixed local evidence results, not a new decoder or an impossibility proof for learned fusion.",
+        "metadata": {
+          "dev_score": null,
+          "test_score": null,
+          "result": "Fixed four-score diagnostic completed on1122exposedfiles,41930edges,37590known/4340null targets,37oldactions,26zero-support. Among535internal reference-matched edges, unique true pair N0,S157,R16,Q18; Q target-in-top51,stay234. Of all4675matched edges,Qtop712 but unique284 versusR623/623;Qstay1353. Among32915stable edges,Qpreferschange2813 versusN2325,S4891;Ralwayspreferschange as expected from its algebra. All18Qinternal unique hits areIDMT/fivepieces;11sharepop_7. Noneof9oldactionmatched-changeendpoints entersQtop,7preferstay. Independentaudit7989files,11072summaries;all12semantic tests passed. GNUtimeprepare.81/observe6.82/annotate17.07/audit33.43s. No new path, weight, scale or threshold.",
+          "branch_ref": null
+        },
+        "created_at": 1796744242,
+        "updated_at": 1796744894
+      },
+      "n13": {
+        "id": "n13",
+        "parent": "n0",
+        "depth": 1,
+        "status": "executed",
+        "hypothesis": "A single predeclared two-coefficient, class-shared nonnegative softmax calibration can use neural and projection event scores jointly on held-out source groups better than identically calibrated single-source controls. Test one grouped out-of-fold development protocol with complete cell soft targets, fixed unit regularization and no held-out model selection; retain all sequence-level harms and require new confirmation for any generalization claim.",
+        "insight": "Supervised development labels are compatible with truth-free prediction. Fixed global fusion lowered source-group-held-out cross-entropy against both single sources, but did not preserve complete outputs: probability calibration and chord/transition decisions have distinct outcomes. Keep source reliability, temporal consistency and new confirmation separate; this result does not justify tuning the fusion weight or treating calibration gain as a completed method.\n[from n14] Changing from full-class calibration to relative source-candidate supervision did not produce reliable corrections in the fixed monotone-margin family. The fitted projection-margin weight is zero, but projection still supplies candidate identities; this bounds the chosen objective/penalty, not projection information or learning generally. Neither better duration accuracy in one corpus nor lower conditional loss establishes fewer false switches or retention of original change identities. Seek a new observable distinction before another method; do not rescue this family by parameter or threshold search.",
+        "metadata": {
+          "dev_score": null,
+          "test_score": null,
+          "result": "Frozen n13 completed once: 418 real files/145 groups, 704 nontraining constructions, 18 fits, 15 semantic tests. Independent audit passed13614 hashes/4488 output rows/716 summaries. Dual-minus-E/P group CE: Klangio -0.006004/-0.559938; IDMT -0.345480/-0.066426. Klangio correct seconds -87.155966, stable233->234, lost old labelled/timing34/31. IDMT correct seconds+210.672690, stable2103->2247, lost20/26. Constructions dual accuracy99.3951%,stable2,label686, whereas P-only99.5503%,stable0,label703. Real sequence criteria failed. GNU seconds preparation2.38,fit/predict9.22,evaluate7.19,audit8.10. No new confirmation or promoted method.",
+          "branch_ref": null
+        },
+        "created_at": 1796745245,
+        "updated_at": 1796748060
+      },
+      "n14": {
+        "id": "n14",
+        "parent": "n13",
+        "depth": 2,
+        "status": "pruned",
+        "hypothesis": "Directly learning relative correctness of the two disagreeing source candidates from their fixed score margins can yield usable source choices on held-out groups. Test one predeclared constrained logistic selector against intercept and single-margin controls, always-source outputs and the old fusion readout; preserve the original complete-output goal and never substitute a winning ablation. This uses existing evidence with a different supervision target, not a new signal or temporal model.",
+        "insight": "Changing from full-class calibration to relative source-candidate supervision did not produce reliable corrections in the fixed monotone-margin family. The fitted projection-margin weight is zero, but projection still supplies candidate identities; this bounds the chosen objective/penalty, not projection information or learning generally. Neither better duration accuracy in one corpus nor lower conditional loss establishes fewer false switches or retention of original change identities. Seek a new observable distinction before another method; do not rescue this family by parameter or threshold search.",
+        "metadata": {
+          "dev_score": null,
+          "test_score": null,
+          "result": "R1 fixed execution stopped numerically with rho1.061170440e-6 above1e-6; no partial outcomes evaluated, independently audited and preserved. Separately frozen R2 changed only numerical fitting and completed24fits/8976rows; maxKKT8.976e-9, all600roots and32262files independently audited. Primary both has wP=0 in all6fits and exactly matches E-margin paths. Klangio correctseconds-76.431371,stable233->316,lostlabel49/timing30. IDMT correctseconds+156.880193,stable2103->2475,lost50/29. Construction improvement does not rescue either real cohort. R2wall1.83+9.06+14.34+14.06s; R1prepare1.58+failedfit2.00+audit1.40s. No promoted model or fresh confirmation.",
+          "branch_ref": null,
+          "prune_reason": "The frozen primary learner failed the complete-output goal on both real datasets; its extra projection-margin term supplied no observed benefit over the fixed E-margin control. Keep numerical recovery separate from this method-level negative result."
+        },
+        "created_at": 1796746775,
+        "updated_at": 1796748060
+      },
+      "n15": {
+        "id": "n15",
+        "parent": "n6",
+        "depth": 2,
+        "status": "executed",
+        "hypothesis": "Keeping the new recorded source fixed, continuation versus fixed removal of a known old source changes neural/projection identity evidence beyond differences in native event matching; early removal with identical post-2-second audio diagnoses history and preprocessing effects. This is a bounded source-superposition diagnostic, not a natural-guitar model or a usable selector.",
+        "insight": "Fixed continuation/removal interventions affect neural labels and detection, while this constructed material provides no wrong-P or both-wrong new-event examples. Outputs matching an old label are not sufficient evidence of old-source interference: the same new source can yield that wrong label on a self-repeat. Whole-window input geometry and exact post2 native-waveform equality do not isolate a particular preprocessing/context mechanism. Return to natural wrong-P substitutions before selecting another method; do not increase mixing strength or change timings to manufacture errors.\n[from n16] A reference-supported alternative outside the two argmax candidates establishes candidate availability, not a safe label choice or safe whole-excursion edit. Agreement of the two original candidates is not a correctness certificate. Preserve mixed-cell support, incorrect alternatives and source concentration before designing how to use uncertainty; no segmentation or voting rescue of the fixed context diagnostic.\n[from n17] Additional context candidate support does not establish reliable whole-action selection. Prediction-time contradictions may affect correct middles and anchors, while harmful edits may leave both anchors context-stable. Preserve this negative result; the next structural question concerns sustained identity representation under a fixed event locator, not a more elaborate veto.",
+        "metadata": {
+          "dev_score": null,
+          "test_score": null,
+          "result": "Frozen768 constructs from88 exposed sources,256 metadata pairs x3 continuation/removal conditions. Complete joint/rawP/PV8 outputs saved before evaluation. Independent audit passed8770 hashes/2304 metrics; no FFT or network rerun. At matched new events P is correct743/743, and common-window P selects new source768/768;25 native new-event misses retained. Native common matches: retain-to-at246pairs,3 E corrections and0 P identity changes; at-to-early245pairs,2 E corrections and1 new E error. E fixed2s diagnostics change more than native decisions. Whole P paths still have errors. Core recorded process80.42s includes0.02s wrong-interpreter startup; audit7.68s. No recognizer promoted.",
+          "branch_ref": null
+        },
+        "created_at": 1796749129,
+        "updated_at": 1796753853
+      },
+      "n16": {
+        "id": "n16",
+        "parent": "n15",
+        "depth": 3,
+        "status": "executed",
+        "hypothesis": "At unchanged original native events and fixed E/P candidates, the discarded original overlapping context provides a source-choice signal that persists in fully supported contexts and within fixed E/P-margin strata. Preserve wrong-P, both-wrong, third-class and missing-view cases, then assess group concentration and original boundary flags without constructing a new path.",
+        "insight": "Original discarded contexts supply some reference-supported identities outside the E/P argmax pair, without establishing independent information beyond their full score vectors or a reliable correction rule. Context support remains dataset-, margin- and source-dependent; even a stable-switch label may be correct, and wrong E/P consensus is possible. Keep candidate availability, identity selection and whole-action boundary preservation distinct. Do not rescue this diagnostic by shifting windows, voting, threshold tuning or selecting source groups.",
+        "metadata": {
+          "dev_score": null,
+          "test_score": null,
+          "result": "Frozen natural-context diagnostic completed on all418 records/38567 native events,26 zero-support records and3480 original segments; original arrays and CSVs reproduced exactly before observation/reference attachment. Independent audit passed9664 paths and complete fixed tables; no new path/learner. Core alternate-support-P counts: Klangio38 beneficial/151 harmful/24both-wrong; IDMT81/23/40 plus28unsupported. Core third labels on E/P agreements include47 Klangio and13 IDMT events with reference support absent from both argmax candidates, but class replacement would also lose supported duration;43/47 Klangio cases concentrate in five performances. Complete all/core, fixed-margin and source-group tables retained. Recorded stages+audits179.67s; formal regrouping0.39s and read-only review0.537656s separate.",
+          "branch_ref": null
+        },
+        "created_at": 1796750984,
+        "updated_at": 1796751858
+      },
+      "n17": {
+        "id": "n17",
+        "parent": "n15",
+        "depth": 3,
+        "status": "executed",
+        "hypothesis": "Following n16, original alternate-context contradictions at E/P-agreeing anchor events track anchor non-A reference support beyond existing P contradictions and full-score ambiguity, and leave beneficial identity-preserving whole-run actions distinguishable from harmful ones. This is a fixed cached evidence diagnostic on all natural ABA and37 legacy actions, not a veto or new path.",
+        "insight": "Context contradiction is neither a correctness certificate nor an action-safety decision. Anchor reference support and whole-edit consequences are separate: wrong anchors can be context-stable, and correct anchors can be context-sensitive while a deletion remains useful. Complete evidence does not establish additional action discrimination beyond existing score ambiguity. Close the simple context-anchor-veto route without selecting aggregations, cutoffs or source exceptions; examine identity representation and sustained supervision under fixed localization before another method.",
+        "metadata": {
+          "dev_score": null,
+          "test_score": null,
+          "result": "Frozen n17 completed on418 natural recordings/38567 events/1955ABA plus one construction, preserving all37 old full-state cases and74 branch traces. All64 primary and580 source tables independently reconstructed; audit R3 passed3397 paths, two audit-only coding failures retained. Context contradictions correlate with non-A anchor duration but coincide with weak E margins and source concentration;71/75 core-agreement Klangio flips are in five known groups. Correct IDMT anchors can flip during useful edits; harmful4013/4025 edits can have no anchor flip. No veto/path/learner evaluated. Recorded core+all audits+interpretation+cost supplement60.09s; tests separate; artifacts533.76MiB.",
+          "branch_ref": null
+        },
+        "created_at": 1796752637,
+        "updated_at": 1796753853
+      }
+    }
+  }
+}

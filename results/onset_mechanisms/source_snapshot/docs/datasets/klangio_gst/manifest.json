@@ -1,0 +1,2609 @@
+{
+  "version": 1,
+  "source_commit": "929e403f3256b055c1eea27064ae39f36905359e",
+  "seed": 20261204,
+  "selection": "Annotation-only, three minor-containing and five major-only recordings per split; major-only strata include down, up and mixed directions. Development uses recording groups 2/4; confirmation uses group 1. Groups are filename prefixes, not verified performer identities.",
+  "independence": "Confirmation labels are reserved from new method development. The released neural checkpoint used its nominal test split for validation, so this is not an independent test of its learned weights.",
+  "reference_policy": {
+    "maximum_gap_seconds": 2.0,
+    "leading_audio": "excluded",
+    "after_last_onset": "excluded",
+    "rest_annotations": "not provided",
+    "long_gaps": "exclude the whole interval; do not infer silence"
+  },
+  "source_tree_sha256": "fc3452c95ad33c4787c38993a26fd175930256822d1d5467646b6af49340ed77",
+  "catalog": [
+    {
+      "recording": "recording_1001",
+      "recording_group": "1",
+      "events": 49,
+      "first_onset": 0.4511111111111114,
+      "last_onset": 58.19913832199546,
+      "chord_changes": 12,
+      "repeated_strums": 36,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D"
+      ],
+      "direction_group": "D",
+      "maximum_gap": 1.3003174603174603,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1002",
+      "recording_group": "1",
+      "events": 113,
+      "first_onset": 0.5706122448979594,
+      "last_onset": 67.74594104308389,
+      "chord_changes": 28,
+      "repeated_strums": 84,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "U"
+      ],
+      "direction_group": "U",
+      "maximum_gap": 0.6501587301587364,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1003",
+      "recording_group": "1",
+      "events": 56,
+      "first_onset": 0.5795918367346946,
+      "last_onset": 65.92054421768708,
+      "chord_changes": 13,
+      "repeated_strums": 42,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D"
+      ],
+      "direction_group": "D",
+      "maximum_gap": 1.834376417233571,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1004",
+      "recording_group": "1",
+      "events": 80,
+      "first_onset": 0.4783673469387759,
+      "last_onset": 59.38739229024944,
+      "chord_changes": 19,
+      "repeated_strums": 60,
+      "minor_events": 20,
+      "unsupported_events": 0,
+      "directions": [
+        "U"
+      ],
+      "direction_group": "U",
+      "maximum_gap": 1.137777777777778,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:min",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1005",
+      "recording_group": "1",
+      "events": 121,
+      "first_onset": 0.2334693877551021,
+      "last_onset": 58.16725623582767,
+      "chord_changes": 12,
+      "repeated_strums": 108,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.2770975056689338,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A#:maj",
+        "C:maj",
+        "F:maj"
+      ]
+    },
+    {
+      "recording": "recording_1006",
+      "recording_group": "1",
+      "events": 209,
+      "first_onset": 0.5511111111111111,
+      "last_onset": 62.91990929705216,
+      "chord_changes": 26,
+      "repeated_strums": 182,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587293,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1007",
+      "recording_group": "1",
+      "events": 190,
+      "first_onset": 0.5353287981859411,
+      "last_onset": 63.55428571428571,
+      "chord_changes": 21,
+      "repeated_strums": 168,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.789478458049885,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1008",
+      "recording_group": "1",
+      "events": 289,
+      "first_onset": 0.5316099773242637,
+      "last_onset": 58.16353741496599,
+      "chord_changes": 24,
+      "repeated_strums": 264,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.3482993197278912,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "C#:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_1009",
+      "recording_group": "1",
+      "events": 157,
+      "first_onset": 0.5173696145124715,
+      "last_onset": 58.19573696145125,
+      "chord_changes": 12,
+      "repeated_strums": 144,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587302,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1010",
+      "recording_group": "1",
+      "events": 201,
+      "first_onset": 0.4995691609977326,
+      "last_onset": 60.54637188208618,
+      "chord_changes": 20,
+      "repeated_strums": 180,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.4179591836734744,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1011",
+      "recording_group": "1",
+      "events": 201,
+      "first_onset": 0.4799092970521545,
+      "last_onset": 60.50349206349206,
+      "chord_changes": 20,
+      "repeated_strums": 180,
+      "minor_events": 50,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.580498866213162,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:min",
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1012",
+      "recording_group": "1",
+      "events": 209,
+      "first_onset": 0.5172108843537409,
+      "last_onset": 62.93244897959183,
+      "chord_changes": 26,
+      "repeated_strums": 182,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.34829931972790007,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_1013",
+      "recording_group": "1",
+      "events": 73,
+      "first_onset": 0.533469387755102,
+      "last_onset": 58.118956916099776,
+      "chord_changes": 12,
+      "repeated_strums": 60,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.3003174603174603,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1014",
+      "recording_group": "1",
+      "events": 121,
+      "first_onset": 0.6083900226757368,
+      "last_onset": 60.56231292517006,
+      "chord_changes": 20,
+      "repeated_strums": 100,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.7894784580498868,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "B:maj",
+        "E:maj",
+        "F#:maj"
+      ]
+    },
+    {
+      "recording": "recording_1015",
+      "recording_group": "1",
+      "events": 169,
+      "first_onset": 0.506530612244898,
+      "last_onset": 67.70507936507937,
+      "chord_changes": 28,
+      "repeated_strums": 140,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6269387755102045,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_1016",
+      "recording_group": "1",
+      "events": 61,
+      "first_onset": 0.5226303854875276,
+      "last_onset": 58.15455782312925,
+      "chord_changes": 12,
+      "repeated_strums": 48,
+      "minor_events": 15,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.253877551020409,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:min",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1017",
+      "recording_group": "1",
+      "events": 169,
+      "first_onset": 0.5011111111111113,
+      "last_onset": 67.67643990929706,
+      "chord_changes": 28,
+      "repeated_strums": 140,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6269387755102045,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A#:maj",
+        "C:maj",
+        "F:maj"
+      ]
+    },
+    {
+      "recording": "recording_1018",
+      "recording_group": "1",
+      "events": 141,
+      "first_onset": 0.5331519274376424,
+      "last_onset": 60.5102947845805,
+      "chord_changes": 20,
+      "repeated_strums": 120,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.7662585034013611,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A#:maj",
+        "C:maj",
+        "F:maj"
+      ]
+    },
+    {
+      "recording": "recording_1019",
+      "recording_group": "1",
+      "events": 121,
+      "first_onset": 0.5226303854875276,
+      "last_onset": 58.1081179138322,
+      "chord_changes": 24,
+      "repeated_strums": 96,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6269387755102116,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "B:maj",
+        "E:maj",
+        "F#:maj"
+      ]
+    },
+    {
+      "recording": "recording_1020",
+      "recording_group": "1",
+      "events": 106,
+      "first_onset": 0.410090702947846,
+      "last_onset": 63.429047619047616,
+      "chord_changes": 21,
+      "repeated_strums": 84,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.1842176870748293,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1021",
+      "recording_group": "1",
+      "events": 193,
+      "first_onset": 0.526190476190477,
+      "last_onset": 58.1581179138322,
+      "chord_changes": 24,
+      "repeated_strums": 168,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587328,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj",
+        "F#:maj"
+      ]
+    },
+    {
+      "recording": "recording_1023",
+      "recording_group": "1",
+      "events": 109,
+      "first_onset": 0.4850113378684808,
+      "last_onset": 65.36156462585033,
+      "chord_changes": 13,
+      "repeated_strums": 95,
+      "minor_events": 24,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.2538775510204072,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:min",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1024",
+      "recording_group": "1",
+      "events": 201,
+      "first_onset": 0.5119501133786848,
+      "last_onset": 60.53553287981861,
+      "chord_changes": 20,
+      "repeated_strums": 180,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.4179591836734815,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1025",
+      "recording_group": "1",
+      "events": 169,
+      "first_onset": 0.531451247165533,
+      "last_onset": 58.14015873015872,
+      "chord_changes": 24,
+      "repeated_strums": 144,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587328,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_1026",
+      "recording_group": "1",
+      "events": 55,
+      "first_onset": 0.6280498866213158,
+      "last_onset": 58.14387755102041,
+      "chord_changes": 6,
+      "repeated_strums": 48,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.9040362811791383,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_1027",
+      "recording_group": "1",
+      "events": 265,
+      "first_onset": 0.5272108843537415,
+      "last_onset": 58.15913832199546,
+      "chord_changes": 24,
+      "repeated_strums": 240,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.34829931972789296,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "C#:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_1028",
+      "recording_group": "1",
+      "events": 241,
+      "first_onset": 0.5172108843537409,
+      "last_onset": 58.149138321995466,
+      "chord_changes": 24,
+      "repeated_strums": 216,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.34829931972789296,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2001",
+      "recording_group": "2",
+      "events": 105,
+      "first_onset": 0.5455328798185941,
+      "last_onset": 62.93755102040816,
+      "chord_changes": 26,
+      "repeated_strums": 78,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D"
+      ],
+      "direction_group": "D",
+      "maximum_gap": 0.673378684807254,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2002",
+      "recording_group": "2",
+      "events": 96,
+      "first_onset": 0.4848526077097506,
+      "last_onset": 57.55950113378685,
+      "chord_changes": 23,
+      "repeated_strums": 72,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "U"
+      ],
+      "direction_group": "U",
+      "maximum_gap": 0.6733786848072612,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_2003",
+      "recording_group": "2",
+      "events": 96,
+      "first_onset": 0.5419727891156465,
+      "last_onset": 57.29154195011338,
+      "chord_changes": 23,
+      "repeated_strums": 72,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D"
+      ],
+      "direction_group": "D",
+      "maximum_gap": 0.9752380952380975,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_2004",
+      "recording_group": "2",
+      "events": 56,
+      "first_onset": 0.4938321995464854,
+      "last_onset": 66.06698412698412,
+      "chord_changes": 13,
+      "repeated_strums": 42,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "U"
+      ],
+      "direction_group": "U",
+      "maximum_gap": 1.9504761904761914,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "B:maj",
+        "E:maj",
+        "F#:maj"
+      ]
+    },
+    {
+      "recording": "recording_2005",
+      "recording_group": "2",
+      "events": 121,
+      "first_onset": 0.5080725623582771,
+      "last_onset": 58.18643990929706,
+      "chord_changes": 12,
+      "repeated_strums": 108,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.3235374149659904,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_2006",
+      "recording_group": "2",
+      "events": 161,
+      "first_onset": 0.6117913832199546,
+      "last_onset": 60.51927437641724,
+      "chord_changes": 20,
+      "repeated_strums": 140,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.8126984126984134,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2007",
+      "recording_group": "2",
+      "events": 181,
+      "first_onset": 0.5402721088435376,
+      "last_onset": 60.51741496598639,
+      "chord_changes": 20,
+      "repeated_strums": 160,
+      "minor_events": 45,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.8126984126984205,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:min",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2008",
+      "recording_group": "2",
+      "events": 289,
+      "first_onset": 0.4560544217687075,
+      "last_onset": 58.18086167800454,
+      "chord_changes": 24,
+      "repeated_strums": 264,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.34829931972789296,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2009",
+      "recording_group": "2",
+      "events": 170,
+      "first_onset": 0.5240136054421769,
+      "last_onset": 63.00891156462585,
+      "chord_changes": 13,
+      "repeated_strums": 156,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587293,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A#:maj",
+        "C:maj",
+        "F:maj"
+      ]
+    },
+    {
+      "recording": "recording_2010",
+      "recording_group": "2",
+      "events": 208,
+      "first_onset": 0.5673696145124714,
+      "last_onset": 62.657528344671206,
+      "chord_changes": 20,
+      "repeated_strums": 187,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.41795918367347085,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2011",
+      "recording_group": "2",
+      "events": 141,
+      "first_onset": 0.5331519274376424,
+      "last_onset": 67.70848072562359,
+      "chord_changes": 14,
+      "repeated_strums": 126,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.9520181405895656,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "E:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2012",
+      "recording_group": "2",
+      "events": 193,
+      "first_onset": 0.5151927437641728,
+      "last_onset": 58.17034013605442,
+      "chord_changes": 24,
+      "repeated_strums": 168,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.34829931972790007,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_2013",
+      "recording_group": "2",
+      "events": 121,
+      "first_onset": 0.5221541950113378,
+      "last_onset": 60.429637188208616,
+      "chord_changes": 20,
+      "repeated_strums": 100,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.8359183673469417,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2014",
+      "recording_group": "2",
+      "events": 73,
+      "first_onset": 0.4009523809523809,
+      "last_onset": 58.148979591836735,
+      "chord_changes": 12,
+      "repeated_strums": 60,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.3235374149659975,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "B:maj",
+        "E:maj",
+        "F#:maj"
+      ]
+    },
+    {
+      "recording": "recording_2015",
+      "recording_group": "2",
+      "events": 121,
+      "first_onset": 0.4706122448979593,
+      "last_onset": 60.42453514739229,
+      "chord_changes": 20,
+      "repeated_strums": 100,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.85913832199547,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2016",
+      "recording_group": "2",
+      "events": 121,
+      "first_onset": 0.5294331065759637,
+      "last_onset": 58.207800453514736,
+      "chord_changes": 24,
+      "repeated_strums": 96,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587364,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_2017",
+      "recording_group": "2",
+      "events": 73,
+      "first_onset": 0.6241723356009072,
+      "last_onset": 58.09356009070295,
+      "chord_changes": 12,
+      "repeated_strums": 60,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.3235374149659842,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2018",
+      "recording_group": "2",
+      "events": 169,
+      "first_onset": 0.5275736961451245,
+      "last_onset": 58.2059410430839,
+      "chord_changes": 24,
+      "repeated_strums": 144,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587364,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2019",
+      "recording_group": "2",
+      "events": 61,
+      "first_onset": 0.5346938775510197,
+      "last_onset": 58.16662131519274,
+      "chord_changes": 12,
+      "repeated_strums": 48,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.3235374149659904,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A#:maj",
+        "C:maj",
+        "F:maj"
+      ]
+    },
+    {
+      "recording": "recording_2020",
+      "recording_group": "2",
+      "events": 96,
+      "first_onset": 0.5080725623582771,
+      "last_onset": 57.32730158730159,
+      "chord_changes": 19,
+      "repeated_strums": 76,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.1842176870748293,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2021",
+      "recording_group": "2",
+      "events": 160,
+      "first_onset": 0.53671201814059,
+      "last_onset": 59.67793650793651,
+      "chord_changes": 19,
+      "repeated_strums": 140,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.7894784580498921,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2022",
+      "recording_group": "2",
+      "events": 145,
+      "first_onset": 0.5526530612244898,
+      "last_onset": 58.27746031746032,
+      "chord_changes": 12,
+      "repeated_strums": 132,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6733786848072612,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_2023",
+      "recording_group": "2",
+      "events": 161,
+      "first_onset": 0.5404308390022674,
+      "last_onset": 60.51757369614513,
+      "chord_changes": 20,
+      "repeated_strums": 140,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.7894784580498921,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2024",
+      "recording_group": "2",
+      "events": 121,
+      "first_onset": 0.5507936507936506,
+      "last_onset": 58.15950113378685,
+      "chord_changes": 12,
+      "repeated_strums": 108,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6733786848072612,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2025",
+      "recording_group": "2",
+      "events": 141,
+      "first_onset": 0.5028117913832197,
+      "last_onset": 60.43351473922903,
+      "chord_changes": 20,
+      "repeated_strums": 120,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.8126984126984116,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "B:maj",
+        "E:maj",
+        "F#:maj"
+      ]
+    },
+    {
+      "recording": "recording_2026",
+      "recording_group": "2",
+      "events": 91,
+      "first_onset": 0.6170521541950111,
+      "last_onset": 60.38521541950114,
+      "chord_changes": 10,
+      "repeated_strums": 80,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.1609977324263063,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2027",
+      "recording_group": "2",
+      "events": 265,
+      "first_onset": 0.5507936507936506,
+      "last_onset": 58.18272108843537,
+      "chord_changes": 24,
+      "repeated_strums": 240,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.34829931972790007,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_2028",
+      "recording_group": "2",
+      "events": 241,
+      "first_onset": 0.5043537414965984,
+      "last_onset": 58.18272108843537,
+      "chord_changes": 24,
+      "repeated_strums": 216,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.3947392290249496,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_4001",
+      "recording_group": "4",
+      "events": 80,
+      "first_onset": 0.5786848072562361,
+      "last_onset": 59.71990929705216,
+      "chord_changes": 19,
+      "repeated_strums": 60,
+      "minor_events": 20,
+      "unsupported_events": 0,
+      "directions": [
+        "D"
+      ],
+      "direction_group": "D",
+      "maximum_gap": 0.8359183673469381,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:min",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_4002",
+      "recording_group": "4",
+      "events": 84,
+      "first_onset": 0.5834693877551027,
+      "last_onset": 62.72006802721088,
+      "chord_changes": 20,
+      "repeated_strums": 63,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "U"
+      ],
+      "direction_group": "U",
+      "maximum_gap": 0.8359183673469346,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_4003",
+      "recording_group": "4",
+      "events": 80,
+      "first_onset": 0.5048299319727887,
+      "last_onset": 59.34419501133787,
+      "chord_changes": 19,
+      "repeated_strums": 60,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D"
+      ],
+      "direction_group": "D",
+      "maximum_gap": 1.1842176870748276,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_4004",
+      "recording_group": "4",
+      "events": 64,
+      "first_onset": 0.4739002267573688,
+      "last_onset": 47.81938775510204,
+      "chord_changes": 15,
+      "repeated_strums": 48,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "U"
+      ],
+      "direction_group": "U",
+      "maximum_gap": 1.3467573696145116,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A#:maj",
+        "C:maj",
+        "F:maj"
+      ]
+    },
+    {
+      "recording": "recording_4005",
+      "recording_group": "4",
+      "events": 171,
+      "first_onset": 0.4783673469387759,
+      "last_onset": 58.80689342403628,
+      "chord_changes": 17,
+      "repeated_strums": 153,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.9055782312925169,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_4006",
+      "recording_group": "4",
+      "events": 145,
+      "first_onset": 0.4955782312925159,
+      "last_onset": 54.48197278911565,
+      "chord_changes": 18,
+      "repeated_strums": 126,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.7894784580498886,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A#:maj",
+        "C:maj",
+        "F:maj"
+      ]
+    },
+    {
+      "recording": "recording_4007",
+      "recording_group": "4",
+      "events": 163,
+      "first_onset": 0.4861224489795912,
+      "last_onset": 54.47251700680272,
+      "chord_changes": 18,
+      "repeated_strums": 144,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.7662585034013603,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_4008",
+      "recording_group": "4",
+      "events": 145,
+      "first_onset": 0.5443083900226755,
+      "last_onset": 58.106575963718825,
+      "chord_changes": 12,
+      "repeated_strums": 132,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.673378684807254,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_4009",
+      "recording_group": "4",
+      "events": 261,
+      "first_onset": 0.4749659863945572,
+      "last_onset": 60.52176870748299,
+      "chord_changes": 20,
+      "repeated_strums": 240,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.4179591836734815,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_4010",
+      "recording_group": "4",
+      "events": 201,
+      "first_onset": 0.4970748299319729,
+      "last_onset": 60.52065759637188,
+      "chord_changes": 20,
+      "repeated_strums": 180,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.4179591836734673,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "B:maj",
+        "E:maj",
+        "F#:maj"
+      ]
+    },
+    {
+      "recording": "recording_4011",
+      "recording_group": "4",
+      "events": 241,
+      "first_onset": 0.5141269841269835,
+      "last_onset": 58.07639455782313,
+      "chord_changes": 0,
+      "repeated_strums": 240,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.48761904761904873,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj"
+      ]
+    },
+    {
+      "recording": "recording_4012",
+      "recording_group": "4",
+      "events": 145,
+      "first_onset": 0.5299092970521544,
+      "last_onset": 54.46986394557823,
+      "chord_changes": 18,
+      "repeated_strums": 126,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.46439909297052395,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_4013",
+      "recording_group": "4",
+      "events": 145,
+      "first_onset": 0.5684807256235818,
+      "last_onset": 58.13074829931973,
+      "chord_changes": 24,
+      "repeated_strums": 120,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587364,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_4014",
+      "recording_group": "4",
+      "events": 109,
+      "first_onset": 0.5963265306122452,
+      "last_onset": 54.5130612244898,
+      "chord_changes": 18,
+      "repeated_strums": 90,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.8126984126984169,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_4015",
+      "recording_group": "4",
+      "events": 97,
+      "first_onset": 0.5749659863945578,
+      "last_onset": 48.47773242630385,
+      "chord_changes": 16,
+      "repeated_strums": 80,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.8359183673469386,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj",
+        "F#:maj"
+      ]
+    },
+    {
+      "recording": "recording_4016",
+      "recording_group": "4",
+      "events": 121,
+      "first_onset": 0.4689115646258504,
+      "last_onset": 58.14727891156463,
+      "chord_changes": 24,
+      "repeated_strums": 96,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6965986394557859,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "B:maj",
+        "E:maj",
+        "F#:maj"
+      ]
+    },
+    {
+      "recording": "recording_4017",
+      "recording_group": "4",
+      "events": 115,
+      "first_onset": 0.5642857142857141,
+      "last_onset": 57.47639455782313,
+      "chord_changes": 19,
+      "repeated_strums": 95,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.8359183673469399,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_4018",
+      "recording_group": "4",
+      "events": 106,
+      "first_onset": 0.560408163265306,
+      "last_onset": 72.51904761904763,
+      "chord_changes": 15,
+      "repeated_strums": 90,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.23065759637187,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_4019",
+      "recording_group": "4",
+      "events": 62,
+      "first_onset": 0.7300680272108844,
+      "last_onset": 58.73351473922903,
+      "chord_changes": 12,
+      "repeated_strums": 49,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.3467573696145152,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "E:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_4020",
+      "recording_group": "4",
+      "events": 91,
+      "first_onset": 0.3994104308390023,
+      "last_onset": 54.33936507936508,
+      "chord_changes": 18,
+      "repeated_strums": 72,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.1842176870748276,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_4021",
+      "recording_group": "4",
+      "events": 97,
+      "first_onset": 0.5142857142857142,
+      "last_onset": 58.09977324263039,
+      "chord_changes": 12,
+      "repeated_strums": 84,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.3235374149659904,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_4022",
+      "recording_group": "4",
+      "events": 289,
+      "first_onset": 0.4771428571428568,
+      "last_onset": 58.13229024943311,
+      "chord_changes": 24,
+      "repeated_strums": 264,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.34829931972789296,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_4023",
+      "recording_group": "4",
+      "events": 193,
+      "first_onset": 0.5020634920634937,
+      "last_onset": 58.15721088435375,
+      "chord_changes": 24,
+      "repeated_strums": 168,
+      "minor_events": 48,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587293,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:min",
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_4024",
+      "recording_group": "4",
+      "events": 121,
+      "first_onset": 0.585963718820862,
+      "last_onset": 58.14823129251701,
+      "chord_changes": 12,
+      "repeated_strums": 108,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587328,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_4025",
+      "recording_group": "4",
+      "events": 141,
+      "first_onset": 0.5410657596371884,
+      "last_onset": 60.49498866213152,
+      "chord_changes": 20,
+      "repeated_strums": 120,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.7894784580498921,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj"
+      ]
+    },
+    {
+      "recording": "recording_4027",
+      "recording_group": "4",
+      "events": 133,
+      "first_onset": 0.4702947845804988,
+      "last_onset": 58.05578231292517,
+      "chord_changes": 12,
+      "repeated_strums": 120,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6269387755102045,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ]
+    },
+    {
+      "recording": "recording_4028",
+      "recording_group": "4",
+      "events": 121,
+      "first_onset": 0.5836281179138325,
+      "last_onset": 58.0762358276644,
+      "chord_changes": 12,
+      "repeated_strums": 108,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6733786848072576,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A#:maj",
+        "C:maj",
+        "F:maj"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "recording": "recording_2007",
+      "recording_group": "2",
+      "events": 181,
+      "first_onset": 0.5402721088435376,
+      "last_onset": 60.51741496598639,
+      "chord_changes": 20,
+      "repeated_strums": 160,
+      "minor_events": 45,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.8126984126984205,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:min",
+        "D:maj",
+        "G:maj"
+      ],
+      "split": "development",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_2007.strums",
+      "annotation_sha256": "599bbe5bf7cd4b617d431ffb86615263a7a538b7a66bff0fee23d5e3744424fa",
+      "annotation_git_blob": "7dae51d70601b5790b3e230cac98478f859a5347",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_2007_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_2007_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "0e8f31b6f30b3bffa32e6aebd88dce898e5e60eb",
+          "bytes": 5486084,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2007_phone.wav"
+        },
+        "line": {
+          "git_blob": "d525d5a27eb11f99f03ba4918808219999a0e996",
+          "bytes": 5486084,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2007_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_2009",
+      "recording_group": "2",
+      "events": 170,
+      "first_onset": 0.5240136054421769,
+      "last_onset": 63.00891156462585,
+      "chord_changes": 13,
+      "repeated_strums": 156,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587293,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A#:maj",
+        "C:maj",
+        "F:maj"
+      ],
+      "split": "development",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_2009.strums",
+      "annotation_sha256": "d54ff544ab04057b547b0946e775c66eea74464276a9fe587d9c92990085b606",
+      "annotation_git_blob": "df81b037bfe0bc7212eb6c36c2e3d17a2d353d52",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_2009_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_2009_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "3af0e457d62f61050329b0d8d1a0f5f0af0f366b",
+          "bytes": 5666894,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2009_phone.wav"
+        },
+        "line": {
+          "git_blob": "9ed8d6813eb3474ce9f758514757f40cf00cbd03",
+          "bytes": 5666894,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2009_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_2022",
+      "recording_group": "2",
+      "events": 145,
+      "first_onset": 0.5526530612244898,
+      "last_onset": 58.27746031746032,
+      "chord_changes": 12,
+      "repeated_strums": 132,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6733786848072612,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "E:maj"
+      ],
+      "split": "development",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_2022.strums",
+      "annotation_sha256": "6b390fc2ca8b7e5398736adc2f9ca2e2c25a037205e65a73f9262b7969d9ce9f",
+      "annotation_git_blob": "29a37f7f34636e5a1dc4205be3edf07e0526171e",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_2022_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_2022_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "55d967754dc25ae0a8d9107c913ad10a8b429f6a",
+          "bytes": 5265584,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2022_phone.wav"
+        },
+        "line": {
+          "git_blob": "44539046480f741d25705cd341bb79ffd2350061",
+          "bytes": 5265584,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2022_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_4001",
+      "recording_group": "4",
+      "events": 80,
+      "first_onset": 0.5786848072562361,
+      "last_onset": 59.71990929705216,
+      "chord_changes": 19,
+      "repeated_strums": 60,
+      "minor_events": 20,
+      "unsupported_events": 0,
+      "directions": [
+        "D"
+      ],
+      "direction_group": "D",
+      "maximum_gap": 0.8359183673469381,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:min",
+        "D:maj",
+        "G:maj"
+      ],
+      "split": "development",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_4001.strums",
+      "annotation_sha256": "65ab69e484a633d80ef5a216e71775e32c066599af9aa16602a716e1a8213953",
+      "annotation_git_blob": "1228030d784fd545ac75f91e7c6f44c37f85e6bb",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_4001_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_4001_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "392370b877768432fa00e6acf3c7c9b1adb8a51b",
+          "bytes": 5406704,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4001_phone.wav"
+        },
+        "line": {
+          "git_blob": "f4458054ce0f36c51979e044bb1cec0171b40def",
+          "bytes": 5406704,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4001_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_4003",
+      "recording_group": "4",
+      "events": 80,
+      "first_onset": 0.5048299319727887,
+      "last_onset": 59.34419501133787,
+      "chord_changes": 19,
+      "repeated_strums": 60,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D"
+      ],
+      "direction_group": "D",
+      "maximum_gap": 1.1842176870748276,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "E:maj"
+      ],
+      "split": "development",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_4003.strums",
+      "annotation_sha256": "ad47f4c87b358c1c5244193ef972700953ecb3378d0156f2a66eab746c2df8d7",
+      "annotation_git_blob": "f55c2f9e28ada9815e136d9d39cb1b7e79565011",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_4003_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_4003_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "502e174739087a2493eb8ad60bdd2a55a6dd66ce",
+          "bytes": 5411114,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4003_phone.wav"
+        },
+        "line": {
+          "git_blob": "fefae0a0df5d62a373a876c6b3b7fa086daa5d28",
+          "bytes": 5411114,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4003_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_4004",
+      "recording_group": "4",
+      "events": 64,
+      "first_onset": 0.4739002267573688,
+      "last_onset": 47.81938775510204,
+      "chord_changes": 15,
+      "repeated_strums": 48,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "U"
+      ],
+      "direction_group": "U",
+      "maximum_gap": 1.3467573696145116,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A#:maj",
+        "C:maj",
+        "F:maj"
+      ],
+      "split": "development",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_4004.strums",
+      "annotation_sha256": "69dd4da49bb4ab306bb240c859bb6984827c327f31b946537425a85b9e66707e",
+      "annotation_git_blob": "ddc1c74d760efd8752404f24ebf404cce6ec501f",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_4004_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_4004_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "944218fe4ebd69e7a74973e7dc2ae61ae4a9f70b",
+          "bytes": 4352714,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4004_phone.wav"
+        },
+        "line": {
+          "git_blob": "b2526b833ae631f0cf4dc103897923fdc3fdb97d",
+          "bytes": 4352714,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4004_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_4014",
+      "recording_group": "4",
+      "events": 109,
+      "first_onset": 0.5963265306122452,
+      "last_onset": 54.5130612244898,
+      "chord_changes": 18,
+      "repeated_strums": 90,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.8126984126984169,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "G:maj"
+      ],
+      "split": "development",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_4014.strums",
+      "annotation_sha256": "51b2eba3d60a6f7a41f40c55831ac8348e9798ddb45a74a1314405e8294a10ec",
+      "annotation_git_blob": "64e55f8bb8d4fe6e78aafcfcfdd975c7556feee8",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_4014_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_4014_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "1b839bc5b3759b034a868b158e24af4670b8c05c",
+          "bytes": 4912784,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4014_phone.wav"
+        },
+        "line": {
+          "git_blob": "11bc097031ba305e1da07cd0152d7258fa6acc36",
+          "bytes": 4912784,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4014_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_4023",
+      "recording_group": "4",
+      "events": 193,
+      "first_onset": 0.5020634920634937,
+      "last_onset": 58.15721088435375,
+      "chord_changes": 24,
+      "repeated_strums": 168,
+      "minor_events": 48,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587293,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:min",
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ],
+      "split": "development",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_4023.strums",
+      "annotation_sha256": "147dbd49a24c4eb739b228cf25dc0f97d0bfd3022bfbf189ad95baa068793087",
+      "annotation_git_blob": "3a1f648e8cec5d1959c881ce898127233232044a",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_4023_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_4023_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "4218d5167395b049349fdc367f75d0643609dcd2",
+          "bytes": 5252444,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4023_phone.wav"
+        },
+        "line": {
+          "git_blob": "0e1cfa873b2d8ea41db0644e265d41a2999a30e4",
+          "bytes": 5252444,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4023_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_1002",
+      "recording_group": "1",
+      "events": 113,
+      "first_onset": 0.5706122448979594,
+      "last_onset": 67.74594104308389,
+      "chord_changes": 28,
+      "repeated_strums": 84,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "U"
+      ],
+      "direction_group": "U",
+      "maximum_gap": 0.6501587301587364,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_1002.strums",
+      "annotation_sha256": "15e5b42c13cca732f0597c44f4a987373777bcfeb2eef586256d63bb1f35cd1c",
+      "annotation_git_blob": "72dd16bde0245a294059e37f3a46016b1f115414",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_1002_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_1002_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "c8fd9ff4b91de5b46be50c8b681109fa894a68e0",
+          "bytes": 6094664,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1002_phone.wav"
+        },
+        "line": {
+          "git_blob": "4e3e2f30ff70f4cf0de1b43f98b218dbd8f13077",
+          "bytes": 6094664,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1002_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_1003",
+      "recording_group": "1",
+      "events": 56,
+      "first_onset": 0.5795918367346946,
+      "last_onset": 65.92054421768708,
+      "chord_changes": 13,
+      "repeated_strums": 42,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D"
+      ],
+      "direction_group": "D",
+      "maximum_gap": 1.834376417233571,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "G:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_1003.strums",
+      "annotation_sha256": "2aebb0d11eecf0255180bd619dc676d1d1eb21359b2e1536dec537f4103b2cc7",
+      "annotation_git_blob": "28f8883bca8551fd3c971b2302590880124ba3e1",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_1003_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_1003_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "d7c92530443e0598af0bd75bc94a44e0db9a5624",
+          "bytes": 5944814,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1003_phone.wav"
+        },
+        "line": {
+          "git_blob": "85f373455c1eef971db0ffd235d4f6ca551f0d8a",
+          "bytes": 5944814,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1003_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_1011",
+      "recording_group": "1",
+      "events": 201,
+      "first_onset": 0.4799092970521545,
+      "last_onset": 60.50349206349206,
+      "chord_changes": 20,
+      "repeated_strums": 180,
+      "minor_events": 50,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.580498866213162,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:min",
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_1011.strums",
+      "annotation_sha256": "f9a8e48dd506e946f3caf4f637190973926efeb789935940e36db2e365d28a09",
+      "annotation_git_blob": "f65b460565f05a3054815b81849584f28fa30e96",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_1011_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_1011_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "b985249f9a5a722ff8ebef651b9a495f64293e15",
+          "bytes": 5468444,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1011_phone.wav"
+        },
+        "line": {
+          "git_blob": "de3577331970e9ff81915b26ebf839a05475c42f",
+          "bytes": 5468444,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1011_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_1012",
+      "recording_group": "1",
+      "events": 209,
+      "first_onset": 0.5172108843537409,
+      "last_onset": 62.93244897959183,
+      "chord_changes": 26,
+      "repeated_strums": 182,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.34829931972790007,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "E:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_1012.strums",
+      "annotation_sha256": "becf841705283cb5e8df4101c2e130f6070ee7ca9ab8882fe8d0974facb1d9ae",
+      "annotation_git_blob": "ce870b5c0334e9bd8f058954f62a0e4fb0d6abf9",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_1012_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_1012_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "b2386512acc62ea58481194374ea3d87c68539dc",
+          "bytes": 5658074,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1012_phone.wav"
+        },
+        "line": {
+          "git_blob": "bcf7dee913039aafe9c0b69aed61cec041f20b5e",
+          "bytes": 5658074,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1012_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_1014",
+      "recording_group": "1",
+      "events": 121,
+      "first_onset": 0.6083900226757368,
+      "last_onset": 60.56231292517006,
+      "chord_changes": 20,
+      "repeated_strums": 100,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.7894784580498868,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "B:maj",
+        "E:maj",
+        "F#:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_1014.strums",
+      "annotation_sha256": "18e2b800644895a0c52ad4be7409cfb248732f22296f1787829f10305abebc71",
+      "annotation_git_blob": "cc3b3673b15ab4d9bf0ebc4b4b76700e7edc0bf6",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_1014_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_1014_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "54ec373e9b66695296ff06f73b11da12bb6eba2c",
+          "bytes": 5450804,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1014_phone.wav"
+        },
+        "line": {
+          "git_blob": "60943fc4ff409f424e2cc957afc786cd022cd4b5",
+          "bytes": 5450804,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1014_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_1016",
+      "recording_group": "1",
+      "events": 61,
+      "first_onset": 0.5226303854875276,
+      "last_onset": 58.15455782312925,
+      "chord_changes": 12,
+      "repeated_strums": 48,
+      "minor_events": 15,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.253877551020409,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:min",
+        "D:maj",
+        "G:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_1016.strums",
+      "annotation_sha256": "9efa829957527df16e9941b755ffcc85e51a5636f6c220e5e4b037bd6c8c2c76",
+      "annotation_git_blob": "57689aa4307b753ade7d0ec3b27eacbf0ca78b55",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_1016_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_1016_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "ee347672eccabae6f62595bdb012d722c09d2298",
+          "bytes": 5256764,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1016_phone.wav"
+        },
+        "line": {
+          "git_blob": "7707b53c317042167a110c906e11cafa2c5457a2",
+          "bytes": 5256764,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1016_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_1023",
+      "recording_group": "1",
+      "events": 109,
+      "first_onset": 0.4850113378684808,
+      "last_onset": 65.36156462585033,
+      "chord_changes": 13,
+      "repeated_strums": 95,
+      "minor_events": 24,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.2538775510204072,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:min",
+        "D:maj",
+        "G:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_1023.strums",
+      "annotation_sha256": "b51bdef07c9813130b454d209ec092e989a1f628bdcdaa65937daaec385f1a5f",
+      "annotation_git_blob": "635111cf4703aed38a1598fd7a388f5168c30c8e",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_1023_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_1023_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "815d03d02888446c3e0076b98ed7a85ae88e00d7",
+          "bytes": 5913854,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1023_phone.wav"
+        },
+        "line": {
+          "git_blob": "9973853745dccda50f49c878bccc4e80a1b6f21b",
+          "bytes": 5913854,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1023_line.wav"
+        }
+      }
+    },
+    {
+      "recording": "recording_1024",
+      "recording_group": "1",
+      "events": 201,
+      "first_onset": 0.5119501133786848,
+      "last_onset": 60.53553287981861,
+      "chord_changes": 20,
+      "repeated_strums": 180,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.4179591836734815,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_gst/annotations/recording_1024.strums",
+      "annotation_sha256": "27746a161c2bc292f982e5cb84bb5722a6c0d42c3f6fe1766674c15e68b39d42",
+      "annotation_git_blob": "c6943e84a6bb8cd45e6949c1641ba0315218b77b",
+      "phone_audio": "docs/datasets/klangio_gst/audio/recording_1024_phone.wav",
+      "line_audio": "docs/datasets/klangio_gst/audio/recording_1024_line.wav",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "73c359b478303a4b3b7de6fc5993623c90db2c63",
+          "bytes": 5472854,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1024_phone.wav"
+        },
+        "line": {
+          "git_blob": "f00ff0662b02f292464ccada644251e2dbf653f1",
+          "bytes": 5472854,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1024_line.wav"
+        }
+      }
+    }
+  ]
+}

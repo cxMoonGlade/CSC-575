@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "scope": "Post-audit cost assembly only; completed audit/process binding unchanged.",
+  "source_sha256": "402ed73cf3b8b16075812e4fe1d55ed1a5ee4559a99b0fe4c060a190e01096a7",
+  "error": "KeyError: wall_seconds",
+  "cause": "The two producer formal-test records use elapsed_seconds; audit formal-test records use wall_seconds.",
+  "process_wall_seconds": null,
+  "no_model_or_score_recomputation": true
+}

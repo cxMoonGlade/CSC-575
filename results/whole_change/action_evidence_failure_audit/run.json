@@ -1,0 +1,71 @@
+{
+  "accepted_fits": 282,
+  "artifacts": {
+    "results/whole_change/action_evidence_failure_audit/accepted_numeric_reports.json": "f3bc96acf937e9c8a3a73991532ced86914937e314751400b7cf7366247990c7",
+    "results/whole_change/action_evidence_failure_audit/input_hashes.json": "d3ececcd22ba547d2dcc579c6cd6f683b292ee0c526828caf352dfd2201140d7"
+  },
+  "cause_boundary": "Observed relative-function termination before the strict gradient certificate. No line-search trace was saved; a specific line-search or conditioning cause is not established.",
+  "complete_score_or_evaluation_markers": false,
+  "costs": {
+    "GNU_wall_seconds": 6.470000000000001,
+    "failure_internal_seconds_nested": 3.9096519723534584,
+    "phase_seconds_nested": {
+      "feature_load_and_group_moments": 0.004304114729166031,
+      "heldout_score": 0.12918652966618538,
+      "model_fit": 1.8274248111993074,
+      "output_write_and_hash": 0.45906680077314377,
+      "target_loading": 0.9273373782634735,
+      "whitening_and_training_transform": 0.41955593787133694
+    },
+    "producer_stages_including_failure": {
+      "fit_predict": {
+        "elapsed_seconds": 4.33,
+        "exit_status": 1,
+        "max_rss_kib": 120992,
+        "system_seconds": 0.32,
+        "user_seconds": 6.18
+      },
+      "prepare": {
+        "elapsed_seconds": 2.14,
+        "exit_status": 0,
+        "max_rss_kib": 122712,
+        "system_seconds": 0.16,
+        "user_seconds": 4.27
+      }
+    },
+    "scope": "This n21 attempt, including failure. Prior research, formal tests and own audit process time are separate."
+  },
+  "failed_fit": {
+    "fold_index": 76,
+    "heldout_group": "klangio:recording_1014",
+    "method": "p"
+  },
+  "failed_numeric_reconstruction": {
+    "basis_recovery": "Frozen R3 group-statistics/whitener convention; independent moment/spectrum checks follow. No optimizer called.",
+    "combined_acceptance_passes": false,
+    "decisive_training_actions": 1721,
+    "functional_covariance_maxabs_error": 1.2154471475931657e-14,
+    "gradient_computation": "Independent two-column softmax CE and .5 Frobenius penalty using only training targets.",
+    "gradient_maxabs_difference": 1.1657341758564144e-15,
+    "independent_grad_inf": 1.1046295213951174e-06,
+    "independent_gradient_condition_passes": false,
+    "independent_objective": 29.37519030516249,
+    "mean_maxabs": 7.549516567451064e-15,
+    "objective_abs_difference": 5.684341886080802e-14,
+    "optimizer_success_condition_passes": true,
+    "rank": 12,
+    "training_cases": 1935,
+    "training_groups": 110,
+    "zero_loss_training_groups": 10
+  },
+  "heldout_metrics_computed": false,
+  "optimizer_or_inference_called": false,
+  "own_heldout_target_contents_read": false,
+  "partial_score_archives": 282,
+  "partial_score_contents_read": false,
+  "source_sha256": "b2f096451103d3b9bac5e223ac596a23ead17aa6129ad6f0fed289588e3b3929",
+  "status": "passed",
+  "study_freeze_sha256": "0c1d75bb76002687185b6f68e04048100c9adc2402f7f3dbb9d5c749929386c4",
+  "verified_files": 2820,
+  "wall_seconds_before_final_write": 0.5507088210433722
+}

@@ -1,0 +1,86 @@
+{
+  "historical_total_cost_complete": false,
+  "independently_verified_file_payload_bytes": {
+    "evaluate": 85328511,
+    "predict": 68222842,
+    "prepare": 2761103
+  },
+  "nested_costs": {
+    "evaluate": {
+      "artifact_bytes": 85328511,
+      "internal_seconds_before_marker": 6.0135267823934555,
+      "peak_rss_kib": 183340,
+      "phases_seconds_nested": {
+        "post_validation_seconds": 1.0015934817492962,
+        "pre_validation_seconds": 1.3445868752896786,
+        "scoring_seconds": 1.3899490609765053,
+        "summary_and_write_seconds": 0.828650951385498,
+        "target_and_baseline_seconds": 0.603689095005393,
+        "write_seconds": 0.8326244223862886
+      },
+      "scope": "This stage only. Phase times are nested; upstream extraction/training/audits are reused, not added."
+    },
+    "predict": {
+      "artifact_bytes": 68222842,
+      "internal_seconds_before_marker": 10.03942778520286,
+      "peak_rss_kib": 157808,
+      "phases_seconds_nested": {
+        "model_load_seconds": 2.7280756793916225,
+        "observation_load_seconds": 0.2551448419690132,
+        "post_validation_seconds": 0.6579838935285807,
+        "pre_validation_seconds": 0.9769623018801212,
+        "prediction_and_diagonal_validation_seconds": 4.4620850048959255,
+        "storage_seconds": 0.9372466150671244
+      },
+      "scope": "This stage only. Phase times are nested; upstream extraction/training/audits are reused, not added."
+    },
+    "prepare_seconds_before_freeze": 5.702236492186785
+  },
+  "nested_times_added": false,
+  "new_producer_process_wall_sum_seconds": 23.439999999999998,
+  "own_external_process_binding_after_exit": true,
+  "own_log_after_exit": "results/whole_change/cell_identity_cross_readout_audit.log",
+  "own_timer_after_exit": "results/whole_change/cell_identity_cross_readout_audit_time.txt",
+  "pre_execution_test_record": {
+    "passed": 20,
+    "path": "docs/research/whole_change_2026-12-08/cross_readout_pre_execution_tests.json",
+    "scope": "Separate test wrapper wall time; no CPU/RSS claim.",
+    "sha256": "76febcc5c5ac590f18cb72574cd83472ee0c48fe05a8bfff899b02294135061f",
+    "wrapper_wall_seconds": 1.1191309317946434
+  },
+  "required_process_reports": {
+    "evaluate": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 6.45,
+      "exit_status": 0.0,
+      "max_rss_kib": 183340.0,
+      "path": "results/whole_change/cell_identity_cross_readout_evaluate_time.txt",
+      "sha256": "0f589806c4038c8ab646966b898a1ba41df2215f023d05daa877486811c25b3e",
+      "system_seconds": 0.93,
+      "user_seconds": 7.76
+    },
+    "predict": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 10.85,
+      "exit_status": 0.0,
+      "max_rss_kib": 157808.0,
+      "path": "results/whole_change/cell_identity_cross_readout_predict_time.txt",
+      "sha256": "6c101187feb514ce6abc26be647e4fb9cdd5a2169ff6e445be26b97c0e06dbcb",
+      "system_seconds": 1.65,
+      "user_seconds": 78.83
+    },
+    "prepare": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 6.14,
+      "exit_status": 0.0,
+      "max_rss_kib": 130952.0,
+      "path": "results/whole_change/cell_identity_cross_readout_prepare_time.txt",
+      "sha256": "0f3e39d115b065542ccd927080f13f60584e7447fb3e472066a3c8f1a50318b8",
+      "system_seconds": 0.6,
+      "user_seconds": 7.78
+    }
+  },
+  "scope": "Only this fixed cross-readout diagnostic; prior model fitting and extraction are reused, not zero-cost deployment.",
+  "storage_units": "Producer artifact_bytes are file payload bytes (st_size), not physical disk allocation.",
+  "upstream_costs_recounted": false
+}

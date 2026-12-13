@@ -1,0 +1,155 @@
+{
+  "artifacts": {
+    "cell_identity_fit_audit.py": "d56ec69adf6e2a64b00c1b664a909d30f499d8cb69ba08f4a1e9ce29cf74dd84",
+    "cell_identity_fit_audit_r2.py": "e38c067836386fdf81174c4ad07157a75b943605762d04da4c0bc1a98478fd66",
+    "cell_identity_fit_audit_r3.py": "132b38f0181e251604fc0a10e6a48dad6e9e75a12bcf242e5b6bf3d44456262f",
+    "costs.json": "59e6d8c5363d168f70f41ef902b959695cacb6238670174439f2fc3362ee9ff2",
+    "fits.json": "02e604245211e9c83e5fbdc62628ea37b2fb4c9f4fc1c8951e3e5bbcd2aca601",
+    "group_moments.json": "db7cc8c4c1de2d4d9341ff69c859cb758b1ea873e10114abcc4f13422a547f9b",
+    "input_hashes.json": "f22917ca515351dde26fd59bb1cacde8a73114186604512f2576c5e97a76f6fe",
+    "per_record.json": "728887c2bcb7b744f260f20eca9baabe9d870f5d0e7e1eed48b6e0ff35d6d328",
+    "predictions.json": "38ec160e40099f76836985e729033bc537c5777ff013040bfde13635122fb79f",
+    "summaries.json": "d84584f26165bf70626b18da89a8aded36f76b3692b81fc596427c827ffc1c73",
+    "test_cell_identity_fit_audit_r3.py": "31120fc2609b9fa82b74edae97f51307d3ff827d47a1164816b36cac7429c4cf"
+  },
+  "candidate_contrasts": [
+    {
+      "candidate": "cell_FC",
+      "candidate_minus_control_group_mean_ce": {
+        "cell_C": -0.01173873112080015,
+        "cell_F": -0.016371959149041215,
+        "point_FC": -0.05881010757408345
+      },
+      "cell_better_than_combined_point": true,
+      "combined_better_than_both_cell_sources": true,
+      "complete_output_criterion": false,
+      "dataset": "klangio",
+      "numerical_comparison_tolerance": 1e-09
+    },
+    {
+      "candidate": "cell_FC",
+      "candidate_minus_control_group_mean_ce": {
+        "cell_C": 0.009839394325631856,
+        "cell_F": -0.20742956900756027,
+        "point_FC": -0.27537242662521777
+      },
+      "cell_better_than_combined_point": true,
+      "combined_better_than_both_cell_sources": false,
+      "complete_output_criterion": false,
+      "dataset": "idmt",
+      "numerical_comparison_tolerance": 1e-09
+    }
+  ],
+  "costs": {
+    "evaluation_reconstruction_seconds": 20.335200279951096,
+    "geometry_and_membership_seconds": 221.82732670009136,
+    "independent_final_loss_gradient_seconds": 46.00567197613418,
+    "input_bytes_hashed": 9120336877,
+    "input_hashing_seconds_nested": 2.4903639126569033,
+    "internal_seconds_before_run_write": 295.4781633745879,
+    "peak_rss_kib": 7433448,
+    "training_load_and_independent_moments_seconds": 2.337423710152507,
+    "validation_seconds": 3.9002321511507034
+  },
+  "counts": {
+    "events": 38567,
+    "fits": 870,
+    "groups": 145,
+    "learned_prediction_rows": 2508,
+    "metric_rows": 3344,
+    "records": 418,
+    "zero_full_support_records": 26
+  },
+  "history": {
+    "R1": {
+      "R1_failure_is_not_a_recognition_result": true,
+      "failure_audit": {
+        "failure_sha256": "b2b7e590681724edcccdfa68e0a184df86aa20401da9d543b43eb8f4e973e439",
+        "heldout_metrics": 0,
+        "learned_predictions": 0,
+        "optimization_calls": 0,
+        "path": "results/whole_change/cell_identity_failure_audit/run.json",
+        "sha256": "2f8ad68897b593fb1b38363ece63b72b9da5254954b4c0db4dec9edd7e433e14"
+      },
+      "synthetic_validation": {
+        "grad_inf": 2.6615140326022302e-08,
+        "path": "results/whole_change/cell_identity_r2_synthetic_fit/run.json",
+        "recipe_sha256": "01f170e13440e473f1baf19fc99382099bf6d5f7ad3724847ee72bd6d35d6d9b",
+        "sha256": "ba81a5c1ac07dd843289b457b47c15d8ec737e692d42ae33de216accf8a857e8"
+      }
+    },
+    "R2_failure": {
+      "accepted_fits_preserved_not_reused": 8,
+      "failure_sha256": "ce4d5c17be83a097f7469bac660551b08871732463eb4dfefe0dbffbd0f6d6e4",
+      "no_recognition_result_from_R2_failure": true,
+      "partial_predictions_hashed_not_scored": 32,
+      "path": "results/whole_change/cell_identity_r2_failure_audit/run.json",
+      "sha256": "a86e43bd1decf5bcb526b9cfb712a1a258038fad45963b2010cdbbc4a6074667"
+    },
+    "R3_synthetic": {
+      "generated_inputs_exact_R2": true,
+      "grad_inf": 4.492996693548912e-07,
+      "path": "results/whole_change/cell_identity_r3_synthetic_fit/run.json",
+      "recipe_sha256": "01f170e13440e473f1baf19fc99382099bf6d5f7ad3724847ee72bd6d35d6d9b",
+      "sha256": "272789f30b4af2e841ec9282601403224f39276730002c23c3157e684e27431a"
+    }
+  },
+  "independent_gradient_backend": "torch",
+  "maxima": {
+    "eigen_residual_max_abs": 1.2206902155753596e-13,
+    "gradient_max_abs_difference": 1.532107773982716e-14,
+    "independent_gradient_inf": 9.996231546405276e-07,
+    "independent_whitened_covariance_max_abs_error": 3.2144261412835438e-12,
+    "objective_abs_difference": 1.1510792319313623e-12,
+    "orthogonality_max_abs": 4.6629367034256575e-15,
+    "saved_cpu_gradient_inf": 9.99623154029905e-07
+  },
+  "numerical_options": {
+    "ftol": 0.0,
+    "gtol": 1e-06,
+    "maxiter": 1000
+  },
+  "observation_audit": {
+    "counts": {
+      "events": 38567,
+      "groups": 145,
+      "record_count": 418,
+      "zero_full_support_records": 26
+    },
+    "large_feature_payload_rehashed": false,
+    "run": "results/whole_change/cell_identity_observation_audit/run.json",
+    "run_sha256": "05d826722d0bce309878672348bf9be2e75f14a4ed930a06105f608898ab9c36",
+    "scope": "Relies on the completed observation/target audit for raw feature payloads; current training, fit, prediction, reference and evaluation bytes are verified again here.",
+    "verified_hashes": "results/whole_change/cell_identity_observation_audit/verified_hashes.json",
+    "verified_hashes_sha256": "0174ba410f565fe5a6315e55cc5fb308762379218de20d26a52080dbbda6dbe1"
+  },
+  "original_data_freeze_sha256": "c8fd12804d13b0132a76b3d1e8f13cbcebd2d835f95ceb15fd345e95ce509051",
+  "prior_freeze_sha256": "c0bc7b4fc5cb11a289f9d7d326f83bd63c41b147028f3ef268a0bd8be13d8bef",
+  "schema": "cell_identity_fit_audit_r3_v1",
+  "scope": "Independent verification of completed R3 fits and metrics. No training or neural forward; no old partial result is promoted or pooled. Passing the audit does not imply passing the scientific criteria.",
+  "sources": {
+    "docs/research/whole_change_2026-12-08/cell_identity_fit_audit.py": "d56ec69adf6e2a64b00c1b664a909d30f499d8cb69ba08f4a1e9ce29cf74dd84",
+    "docs/research/whole_change_2026-12-08/cell_identity_fit_audit_r2.py": "e38c067836386fdf81174c4ad07157a75b943605762d04da4c0bc1a98478fd66",
+    "docs/research/whole_change_2026-12-08/cell_identity_fit_audit_r3.py": "132b38f0181e251604fc0a10e6a48dad6e9e75a12bcf242e5b6bf3d44456262f",
+    "tests/test_cell_identity_fit_audit_r3.py": "31120fc2609b9fa82b74edae97f51307d3ff827d47a1164816b36cac7429c4cf"
+  },
+  "status": "passed",
+  "study_absolute": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity_r3",
+  "study_freeze_sha256": "b8d97b2a623eed8a7dbd6cd515bcc7957d80da928984b4dad6299824a9a9b70c",
+  "tolerances": {
+    "general_atol": 1e-10,
+    "general_rtol": 1e-10,
+    "model_gate": 1e-06,
+    "model_gate_not_relaxed": true,
+    "objective_gradient_atol": 1e-09
+  },
+  "versions": {
+    "cuda": "12.8",
+    "device": "NVIDIA GeForce RTX 5090",
+    "mir_eval": "0.8.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0",
+    "torch": "2.11.0+cu128"
+  }
+}

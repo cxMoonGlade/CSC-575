@@ -1,0 +1,317 @@
+{
+  "actual_configuration": {
+    "frames_per_second": {
+      "evidence": "checkpoint hyper_parameters passed to RegressionWithChordsCRNN",
+      "value": 100
+    },
+    "hop_length": {
+      "evidence": "model.py derives sample_rate // actual frames_per_second =16000//100",
+      "recorded_in_hyper_parameters": false,
+      "value": 160
+    },
+    "mel_bins": {
+      "evidence": "model.py hardcodes229 and checkpoint melW is1025x229",
+      "value": 229
+    },
+    "n_fft": {
+      "evidence": "model.py RegressionWithChordsCRNN hardcodes window_size=2048; real/imag checkpoint kernels have length2048",
+      "recorded_in_hyper_parameters": false,
+      "value": 2048
+    },
+    "sample_rate": {
+      "evidence": "checkpoint hyper_parameters; loader uses this value; model also hardcodes 16000",
+      "value": 16000
+    },
+    "segment_seconds": {
+      "evidence": "checkpoint hyper_parameters used by inference framing",
+      "value": 10.0
+    },
+    "stale_or_unused_hparams_warning": {
+      "explanation": "Current Lit constructor does not pass these fields to RegressionWithChordsCRNN; they do not describe the executed mel dimensions or final chord GRU.",
+      "fc_size": 128,
+      "gru_hidden_size": 64,
+      "mel_length": 512,
+      "second_gru": false
+    }
+  },
+  "architecture": {
+    "acoustic_branch_gru": {
+      "bidirectional": true,
+      "branches": [
+        "reg_strums_model",
+        "chords_model"
+      ],
+      "hidden_size_from_code": 256,
+      "layers": 2
+    },
+    "bitwise_rerun_guarantee": false,
+    "conv_blocks_per_acoustic_branch": 4,
+    "eval_state": "Pinned forward calls model.eval() under torch.no_grad(); adapter also uses torch.inference_mode(); dropout is disabled. This is not Monte Carlo dropout or an independent-model ensemble.",
+    "final_chord_gru": {
+      "bidirectional": true,
+      "hidden_size": 256,
+      "input_dimensions": 27,
+      "inputs": "Concatenated24 chord-branch and3 strum-branch outputs",
+      "layers": 1,
+      "output_linear_shape": [
+        24,
+        512
+      ]
+    },
+    "local_frontend": "Centered periodic Hann2048; power spectrogram; fixed mel transform; logmel ref1, amin1e-10, top_dbNone; eval BatchNorm uses checkpoint running statistics.",
+    "time_convolutions_per_branch": 8,
+    "time_kernel": 3,
+    "time_padding_per_conv": 1,
+    "time_pooling_factor": 1,
+    "time_stride": 1,
+    "torchlibrosa_version": "0.1.0",
+    "whole_segment_max_normalization": false
+  },
+  "checkpoint": {
+    "cpu_load_calls": 2,
+    "explicit_dtypes_read": {
+      "model.logmel_extractor.melW": "torch.float32",
+      "model.spectrogram_extractor.stft.conv_imag.weight": "torch.float32",
+      "model.spectrogram_extractor.stft.conv_real.weight": "torch.float32"
+    },
+    "hyper_parameters": {
+      "batch_size": 6,
+      "begin_note": 60,
+      "classes_num": 3,
+      "classes_num_chords": 24,
+      "epochs": 10,
+      "fc_size": 128,
+      "frames_per_second": 100,
+      "gru_hidden_size": 64,
+      "hop_seconds": 1.0,
+      "learning_rate": 0.0001,
+      "learning_rate_decay_rate": 0.9,
+      "learning_rate_decay_steps": 1000,
+      "max_note_shift": 6,
+      "max_steps": 20000,
+      "mel_length": 512,
+      "optimizer": "AdamW",
+      "sample_rate": 16000,
+      "second_gru": false,
+      "segment_seconds": 10.0,
+      "use_augmentor": false,
+      "val_steps": 500,
+      "velocity_scale": 128
+    },
+    "load_call": "torch.load(path, map_location=\"cpu\", weights_only=True)",
+    "path": "/home/cx/Documents/csc475/external/strumming-model/checkpoints/wc/step=19000-f1=0.8225.ckpt",
+    "sha256": "80297850d7d2150093d5ae2bcb090466566ad24fa835a5c1e67f16ca38a3ea44",
+    "sha_verified_during_cpu_read": true,
+    "state_dict_shapes_read": {
+      "model.bn0.running_mean": [
+        229
+      ],
+      "model.chords_fc.weight": [
+        24,
+        512
+      ],
+      "model.chords_gru.weight_hh_l0": [
+        768,
+        256
+      ],
+      "model.chords_gru.weight_ih_l0": [
+        768,
+        27
+      ],
+      "model.chords_model.bn5.running_mean": [
+        768
+      ],
+      "model.chords_model.conv_block1.conv1.weight": [
+        48,
+        1,
+        3,
+        3
+      ],
+      "model.chords_model.conv_block4.conv2.weight": [
+        128,
+        128,
+        3,
+        3
+      ],
+      "model.logmel_extractor.melW": [
+        1025,
+        229
+      ],
+      "model.reg_strums_model.conv_block1.conv1.weight": [
+        48,
+        1,
+        3,
+        3
+      ],
+      "model.reg_strums_model.conv_block4.conv2.weight": [
+        128,
+        128,
+        3,
+        3
+      ],
+      "model.spectrogram_extractor.stft.conv_imag.weight": [
+        1025,
+        1,
+        2048
+      ],
+      "model.spectrogram_extractor.stft.conv_real.weight": [
+        1025,
+        1,
+        2048
+      ]
+    },
+    "uninspected_state_dict_dtypes": "unknown; no claim based on shape alone"
+  },
+  "cost_record": {
+    "cpu_seconds": null,
+    "formal_timing_recorded": false,
+    "peak_memory": null,
+    "scope": "Source text, checkpoint CPU metadata/state shapes and one NPZ header review only; no fabricated runtime or total-cost completeness claim.",
+    "wall_seconds": null
+  },
+  "date": "2026-12-08",
+  "execution_flags": {
+    "learner_or_window_search": false,
+    "model_forward_calls": 0,
+    "new_audio_waveform_samples_read": 0,
+    "new_features": false,
+    "new_predictions": false,
+    "prediction_score_or_label_array_payload_read": false,
+    "protocol_or_experiment_frozen": false,
+    "reference_annotation_payload_read": false
+  },
+  "geometry": {
+    "deframe_multiple_segments": {
+      "discard_each_segment_last_frame": 1000,
+      "first_keep_half_open": [
+        0,
+        750
+      ],
+      "interior_keep_half_open": [
+        250,
+        750
+      ],
+      "last_keep_half_open": [
+        250,
+        1000
+      ],
+      "seams_seconds": "7.5+5*j"
+    },
+    "deframe_single_segment": "Return all1001 frames; no final-frame removal.",
+    "frame_phase": "80000 is exactly divisible by160; corresponding global frame indices share the same STFT grid phase.",
+    "global_frame_center_sample": "80000*i+160*k",
+    "global_frame_center_seconds": "5*i+k/100",
+    "local_frame_to_global_frame": "g=500*i+k, k=0..1000",
+    "n15_context_coverage": "All fixed4.5s n15 mixtures have one10s segment, hence no alternate original context.",
+    "padding_boundaries": "The single-view tail is relative to the padded endpoint, not actual duration. Multiple valid-frame views can have different amounts of future zero padding.",
+    "padding_rule": "M=ceil(L/160000); append zeros to160000*M samples",
+    "resampled_audio_length_symbol": "L>0 native16k samples",
+    "segment_count": "N=2*M-1",
+    "segment_output_frames": 1001,
+    "segment_samples": 160000,
+    "segment_start_sample": "80000*i, i=0..N-1",
+    "segment_step_samples": 80000,
+    "view_asymmetry": "The retained readout is generally more central; its discarded counterpart lies nearer a segment edge. Views are dependent and not equally contextualized.",
+    "view_counts": "Before dropping k1000, some exact internal5s-grid points have3 views; after dropping them the overlap usually has2. Single-view edges are [0,5) and [10M-5,10M), intersected with real audio; when N=1 all positions have one view."
+  },
+  "minimal_future_instrumentation": {
+    "additional_export": "Save existing pre-deframe chords_output(N,1001,24) and reg_strums_output(N,1001,3), segment starts, original resampled length/padded length, and retained-view mapping.",
+    "baseline_check": "Apply unchanged deframe and postprocessor; record whether existing raw scores, native event indices/times/labels and output intervals reproduce. No automatic tolerance rescue or altered baseline.",
+    "cost_boundary": "Existing forward already computes these segment arrays, but they were not saved and cannot be recovered from current caches. Recovery needs a fresh instrumented replay. Future normal inference need not add forward calls; export/compression/hash/read costs are additional and unmeasured.",
+    "example_60s_audio": {
+      "segments": 11,
+      "uncompressed_score_bytes": 1189188
+    },
+    "execution_status": "not performed or frozen in this review",
+    "preserve": "Original model, original10s/5s segmentation, preprocessing, batch_size1, event times and a/b candidates; no shifted windows or alternate onset detection.",
+    "storage_formula": "N*1001*(24+3)*4 bytes for float32, excluding metadata/compression",
+    "storage_uncompressed_bytes_per_segment": 108108
+  },
+  "nominal_frontend_support": {
+    "combined_half_open_samples": "[160*k-2304,160*k+2304)",
+    "complete_integer_k_inclusive": [
+      15,
+      985
+    ],
+    "complete_real_audio_additional_condition": "0<=80000*i+160*k-2304 and80000*i+160*k+2304<=L",
+    "complete_within_segment": "160*k-2304>=0 and160*k+2304<=160000",
+    "conv_input_frame_indices": "k-8 through k+8 inclusive",
+    "domain": "Already resampled16k waveform before recurrent processing; not original-rate resampling-filter support and not final-network receptive field.",
+    "endpoint_convention": "Retain the nominal Hann zero endpoint. Removing that first zero sample would not change the integer k15..985 criterion.",
+    "half_width_samples": 2304,
+    "half_width_seconds": 0.144,
+    "interpretation": "When corresponding views have complete local frontend support and avoid real-audio padding, they use the same aligned local waveform. Their recurrent contexts remain different; local completeness does not establish independence or reliability.",
+    "stft_half_open_samples": "[160*k-1024,160*k+1024)"
+  },
+  "nonduplication_scope": "No segment-context averaging/fallback experiment was found in the read code/research records. Earlier four-frame/run means, projection pooling and reference-assisted pooling use already deframed evidence; they are different operations.",
+  "pinned_source_commit": "929e403f3256b055c1eea27064ae39f36905359e",
+  "saved_archive_header_inspection": {
+    "archive_sha256": "not rehashed in this header-only review; existing experiment provenance is separate",
+    "code_binding": "strum_external.py:161 obtains segment_outputs;165 deframes;183 saves only deframed raw arrays plus event outputs.",
+    "headers": {
+      "chords_output.npy": {
+        "dtype": "<f4",
+        "shape": [
+          7000,
+          24
+        ]
+      },
+      "event_actions.npy": {
+        "dtype": "<U1",
+        "shape": [
+          181
+        ]
+      },
+      "event_labels.npy": {
+        "dtype": "<U5",
+        "shape": [
+          181
+        ]
+      },
+      "event_times.npy": {
+        "dtype": "<f4",
+        "shape": [
+          181
+        ]
+      },
+      "fps.npy": {
+        "dtype": "<f8",
+        "shape": []
+      },
+      "reg_strums_output.npy": {
+        "dtype": "<f4",
+        "shape": [
+          7000,
+          3
+        ]
+      }
+    },
+    "metadata_fields_read": {
+      "cpu_threads": 1,
+      "device": "cuda",
+      "duration": 62.2,
+      "fps": 100.0,
+      "raw_frames": 7000,
+      "retained_frames": 6220,
+      "sample_rate": 16000,
+      "segment_seconds": 10.0
+    },
+    "padding_export": "The raw slicing uses audio-sample length, so raw padded frames can remain. frames.npz separately retains centers before duration; valid events near the endpoint can round to a frame beyond that cropped frame set.",
+    "path": "results/strumming_comparison/external/development/recording_2007_phone/raw_outputs.npz",
+    "read_method": "zipfile open each .npy member and parse only magic/version/header; no score or label payload read",
+    "segment_arrays_saved": false
+  },
+  "schema": "overlap_context_source_audit_v1",
+  "source_sha256": {
+    "/home/cx/Documents/csc475/.venv-strumming/lib/python3.12/site-packages/torchlibrosa/stft.py": "c5dd1b1043ea74725c79b5e89efaaef760558b5f0abbf311efc075eb9ed653c6",
+    "/home/cx/Documents/csc475/Proj/chordrec/strum_external.py": "44863db23868d03189782fffcb836ece13897843d7ebc8b43566da811522f283",
+    "/home/cx/Documents/csc475/Proj/results/strumming_comparison/external/development/recording_2007_phone/metadata.json": "827f1ced98f5e15e6a720fe88a2c2ab99d9ed3ce7ed49d2b6ee44559a7e90a10",
+    "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/config.py": "dac79ed88ec22eb9cec0a7f8b1766585e455378728c298691248f2c6de7d02d6",
+    "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/constants.py": "36321735faa6c5148f6532bbc02430abd6453dc12aa5157e0a9c05fa3062e7fc",
+    "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/data.py": "4d4461fff7963e2f1e08a58803ccba44c7480561fdbc71f9cdfe93c54acb8627",
+    "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/infer_utils.py": "b51f3bfee58deb83bcf6528a962cfb8be197fe3e633f2580b16763508b3db46d",
+    "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/lit.py": "9f3ba413b536d25b6ef0bc71ec8acfd46dba1f74364ee0ac325ae14a89529dad",
+    "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/model.py": "8724a077524662e037548549637fbbf2b09e8991259a128b2b620331924d6396"
+  },
+  "status": "Read-only architecture and saved-format review; no context replay or experiment frozen"
+}

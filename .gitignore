@@ -29,3 +29,14 @@ report/*.toc
 report/*.fls
 report/*.fdb_latexmk
 report/*.synctex.gz
+
+# Keep bulky experiment outputs and machine-local cache links out of Git.
+results/whole_change/**/*.npy
+results/whole_change/**/*.npz
+results/whole_change/**/*.wav
+results/whole_change/**/*.csv
+results/whole_change/**/*.json
+results/whole_change/**/*.html
+results/whole_change/*_r[23]/observations
+results/whole_change/*_r[23]/training
+results/whole_change/*_r[23]/targets

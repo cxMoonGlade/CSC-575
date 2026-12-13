@@ -1,0 +1,83 @@
+{
+  "freeze_sha256": "ca267a55355eb7398082807fa9b352acc9f01ed612595715420052382223cfae",
+  "stages": [
+    {
+      "command": [
+        "/home/cx/Documents/csc475/.venv-strumming/bin/python",
+        "-m",
+        "chordrec.strum_external",
+        "--source",
+        "/home/cx/Documents/csc475/external/strumming-model",
+        "--checkpoint",
+        "/home/cx/Documents/csc475/external/strumming-model/checkpoints/wc/step=19000-f1=0.8225.ckpt",
+        "--audio",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1005_phone.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1005_line.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1013_phone.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1013_line.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1017_phone.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1017_line.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1021_phone.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_1021_line.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2004_phone.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2004_line.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2005_phone.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2005_line.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2008_phone.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2008_line.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2011_phone.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_2011_line.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4007_phone.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4007_line.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4013_phone.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4013_line.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4015_phone.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4015_line.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4028_phone.wav",
+        "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_complementarity/audio/recording_4028_line.wav",
+        "--output",
+        "/home/cx/Documents/csc475/Proj/results/complementary_evidence/external/confirmation",
+        "--device",
+        "cuda",
+        "--threads",
+        "1"
+      ],
+      "started_utc": "2026-12-04T19:21:06.995115+00:00",
+      "finished_utc": "2026-12-04T19:21:21.897365+00:00",
+      "exit_code": 0,
+      "log": "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation_stage_0.log",
+      "log_sha256": "d759e081a257f24f628b80894f48ce1ce5d2f37568a2fde81e15e976ab02ec41"
+    },
+    {
+      "command": [
+        "/home/cx/Documents/csc475/Proj/.venv/bin/python",
+        "-m",
+        "chordrec.complement_study",
+        "confirmation",
+        "--output",
+        "/home/cx/Documents/csc475/Proj/results/complementary_evidence"
+      ],
+      "started_utc": "2026-12-04T19:21:21.932638+00:00",
+      "finished_utc": "2026-12-04T19:21:33.668189+00:00",
+      "exit_code": 0,
+      "log": "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation_stage_1.log",
+      "log_sha256": "4f33429b9fe09b1622ddfdfea623445279d91727acda841fbe54d99ebf5f4824"
+    },
+    {
+      "command": [
+        "/home/cx/Documents/csc475/Proj/.venv/bin/python",
+        "-m",
+        "chordrec.complement_analysis",
+        "--study",
+        "/home/cx/Documents/csc475/Proj/results/complementary_evidence",
+        "--splits",
+        "confirmation"
+      ],
+      "started_utc": "2026-12-04T19:21:33.703219+00:00",
+      "finished_utc": "2026-12-04T19:21:34.270019+00:00",
+      "exit_code": 0,
+      "log": "/home/cx/Documents/csc475/Proj/results/complementary_evidence/confirmation_stage_2.log",
+      "log_sha256": "e04fa9d2cd96a9a2841c1e23e683e35363ac333f0599dc581cf81d67162fb518"
+    }
+  ]
+}

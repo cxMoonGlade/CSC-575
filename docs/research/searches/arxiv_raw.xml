@@ -1,0 +1,844 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Db8x+/+Opu9Jbk9s3AiWF1jOdhY</id>
+  <title>arXiv Query: search_query=all:"chord recognition"&amp;id_list=&amp;start=0&amp;max_results=40</title>
+  <updated>2026-10-22T22:56:34Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22chord+recognition%22&amp;start=0&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>35</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2608.14819v1</id>
+    <title>What Makes a Good Layer? Assessing the Layer-Wise Intrinsic Properties of Music Foundation Models</title>
+    <updated>2026-08-14T18:46:22Z</updated>
+    <link href="https://arxiv.org/abs/2608.14819v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.14819v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Music foundation models are commonly used as frozen audio feature extractors, yet selecting which layer to extract from remains largely heuristic. Current practice defaults to fixed depths or multi-layer fusion, with limited understanding of why certain layers transfer better across downstream tasks or how representation quality varies with depth and pre-training paradigm. We conduct a systematic layer-wise analysis of 12 music foundation models spanning three pre-training paradigms (masked modeling, autoregressive modeling, and contrastive learning), characterizing their hidden representations through intrinsic geometric and transformation-based properties. Correlating label-free representation-quality metrics with layer-wise performance across 15 downstream tasks, we find that several metrics track layer quality for genre classification, emotion recognition, automatic tagging, and beat tracking, albeit with varying strength across tasks and pre-training paradigms. However, all metrics fail on tonal tasks such as key estimation and chord recognition, indicating that no single property serves as a general proxy for representation quality across music information retrieval tasks. To address this gap, we introduce a pitch-transposition equivariance measure that captures properties missed by these standard metrics, providing a consistent indicator of tonal quality across model families. Finally, we show that intrinsic metrics can serve as effective proxies for layer selection, matching or outperforming trainable multi-layer fusion methods, particularly in limited-data settings.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-14T18:46:22Z</published>
+    <arxiv:comment>11 pages, 2 figures, 2 tables. Accepted at ISMIR 2026. Project page: https://angeloskanatas.github.io/music-fms-layer-eval/</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Angelos-Nikolaos Kanatas</name>
+    </author>
+    <author>
+      <name>Yuexuan Kong</name>
+    </author>
+    <author>
+      <name>Pablo Alonso-Jiménez</name>
+    </author>
+    <author>
+      <name>Xavier Serra</name>
+    </author>
+    <author>
+      <name>Dmitry Bogdanov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.24386v1</id>
+    <title>An event-based sequence modeling approach to recognizing non-triad chords with oversegmentation minimization</title>
+    <updated>2026-04-27T12:17:13Z</updated>
+    <link href="https://arxiv.org/abs/2604.24386v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.24386v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Automatic chord recognition (ACR) extracts time-aligned chord labels from music audio recordings. Despite recent advances, ACR still struggles with oversegmentation, data scarcity, and imbalance, especially in recognizing complex chords such as non-triads, which are unpopular in existing datasets. To address these challenges, we reformulate ACR as a segment-level sequence-to-sequence prediction task, where chord sequences are predicted auto-regressively rather than frame by frame. This design mitigates excessive segmentation by detecting chord changes only at segment boundaries. We further introduce two types of token representations and an encoder pre-training method, both specifically designed for time-aligned chord modeling. Experimental results show that our model improves performance in both chord recognition and segmentation, with notable gains for complex and infrequent chord types. These findings demonstrate the effectiveness of segment-level sequence modeling, structured tokenization, and representation learning for advancing chord recognition systems.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-27T12:17:13Z</published>
+    <arxiv:comment>accepted to ICASSP 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Leekyung Kim</name>
+    </author>
+    <author>
+      <name>Jonghun Park</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.19778v5</id>
+    <title>Enhancing Automatic Chord Recognition via Pseudo-Labeling and Knowledge Distillation</title>
+    <updated>2026-07-03T05:19:13Z</updated>
+    <link href="https://arxiv.org/abs/2602.19778v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.19778v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Automatic Chord Recognition (ACR) is constrained by the scarcity of aligned chord annotations, which are costly to acquire. At the same time, open-weight pre-trained models are more accessible than their proprietary training data. In this work, we present a two-stage training pipeline that leverages pre-trained models together with unlabeled audio. The proposed method decouples training into two stages. In the first stage, we use the pre-trained BTC model as a teacher to generate pseudo-labels for over 1,000 hours of diverse unlabeled audio and train a student model solely on these pseudo-labels. In the second stage, the student is continually trained on ground-truth labels as they become available. To prevent catastrophic forgetting of the representations learned in the first stage, we apply selective knowledge distillation (KD) from the teacher as a regularizer. In our experiments, two models (BTC, 2E1D) were used as students. In Stage 1, using only pseudo-labels, the BTC student achieves about 99% of the teacher's performance, while the 2E1D model achieves about 97% of the teacher's performance across seven standard mir_eval metrics. After continual training with labeled data in Stage 2, the resulting BTC student model consistently surpasses both the traditional supervised learning baseline and the original pre-trained teacher model across all metrics. The resulting 2E1D student model also outperforms the supervised baseline and approaches teacher-level performance, with both models demonstrating substantial gains on rare chord qualities.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-23T12:32:53Z</published>
+    <arxiv:comment>8 pages, 6 figures, 4 tables. Accepted to DAFx26</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Nghia Phan</name>
+    </author>
+    <author>
+      <name>Rong Jin</name>
+    </author>
+    <author>
+      <name>Gang Liu</name>
+    </author>
+    <author>
+      <name>Xiao Dong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.02101v1</id>
+    <title>A Mamba-Based Model for Automatic Chord Recognition</title>
+    <updated>2026-01-05T13:27:42Z</updated>
+    <link href="https://arxiv.org/abs/2601.02101v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.02101v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we propose a new efficient solution, which is a Mamba-based model named BMACE (Bidirectional Mamba-based network, for Automatic Chord Estimation), which utilizes selective structured state-space models in a bidirectional Mamba layer to effectively model temporal dependencies. Our model achieves high prediction performance comparable to state-of-the-art models, with the advantage of requiring fewer parameters and lower computational resources</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-05T13:27:42Z</published>
+    <arxiv:comment>International Society of Music Information Retrieval, Late-Breaking Demo 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Chunyu Yuan</name>
+    </author>
+    <author>
+      <name>Johanna Devaney</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.22621v1</id>
+    <title>Chord Recognition with Deep Learning</title>
+    <updated>2025-12-27T15:20:16Z</updated>
+    <link href="https://arxiv.org/abs/2512.22621v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.22621v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Progress in automatic chord recognition has been slow since the advent of deep learning in the field. To understand why, I conduct experiments on existing methods and test hypotheses enabled by recent developments in generative models. Findings show that chord classifiers perform poorly on rare chords and that pitch augmentation boosts accuracy. Features extracted from generative models do not help and synthetic data presents an exciting avenue for future work. I conclude by improving the interpretability of model outputs with beat detection, reporting some of the best results in the field and providing qualitative analysis. Much work remains to solve automatic chord recognition, but I hope this thesis will chart a path for others to try.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-27T15:20:16Z</published>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Pierre Mackenzie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.16273v1</id>
+    <title>MuseTok: Symbolic Music Tokenization for Generation and Semantic Understanding</title>
+    <updated>2025-10-18T00:04:48Z</updated>
+    <link href="https://arxiv.org/abs/2510.16273v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.16273v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Discrete representation learning has shown promising results across various domains, including generation and understanding in image, speech and language. Inspired by these advances, we propose MuseTok, a tokenization method for symbolic music, and investigate its effectiveness in both music generation and understanding tasks. MuseTok employs the residual vector quantized-variational autoencoder (RQ-VAE) on bar-wise music segments within a Transformer-based encoder-decoder framework, producing music codes that achieve high-fidelity music reconstruction and accurate understanding of music theory. For comprehensive evaluation, we apply MuseTok to music generation and semantic understanding tasks, including melody extraction, chord recognition, and emotion recognition. Models incorporating MuseTok outperform previous representation learning baselines in semantic understanding while maintaining comparable performance in content generation. Furthermore, qualitative analyses on MuseTok codes, using ground-truth categories and synthetic datasets, reveal that MuseTok effectively captures underlying musical concepts from large music collections.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-18T00:04:48Z</published>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Jingyue Huang</name>
+    </author>
+    <author>
+      <name>Zachary Novack</name>
+    </author>
+    <author>
+      <name>Phillip Long</name>
+    </author>
+    <author>
+      <name>Yupeng Hou</name>
+    </author>
+    <author>
+      <name>Ke Chen</name>
+    </author>
+    <author>
+      <name>Taylor Berg-Kirkpatrick</name>
+    </author>
+    <author>
+      <name>Julian McAuley</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.06528v2</id>
+    <title>BACHI: Boundary-Aware Symbolic Chord Recognition Through Masked Iterative Decoding on Pop and Classical Music</title>
+    <updated>2026-02-05T00:06:23Z</updated>
+    <link href="https://arxiv.org/abs/2510.06528v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.06528v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Automatic chord recognition (ACR) via deep learning models has gradually achieved promising recognition accuracy, yet two key challenges remain. First, prior work has primarily focused on audio-domain ACR, while symbolic music (e.g., score) ACR has received limited attention due to data scarcity. Second, existing methods still overlook strategies that are aligned with human music analytical practices. To address these challenges, we make two contributions: (1) we introduce POP909-CL, an enhanced version of POP909 dataset with tempo-aligned content and human-corrected labels of chords, beats, keys, and time signatures; and (2) We propose BACHI, a symbolic chord recognition model that decomposes the task into different decision steps, namely boundary detection and iterative ranking of chord root, quality, and bass (inversion). This mechanism mirrors the human ear-training practices. Experiments demonstrate that BACHI achieves state-of-the-art chord recognition performance on both classical and pop music benchmarks, with ablation studies validating the effectiveness of each module.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-08T00:02:56Z</published>
+    <arxiv:comment>Accepted by IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Mingyang Yao</name>
+    </author>
+    <author>
+      <name>Ke Chen</name>
+    </author>
+    <author>
+      <name>Shlomo Dubnov</name>
+    </author>
+    <author>
+      <name>Taylor Berg-Kirkpatrick</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.18700v1</id>
+    <title>Enhancing Automatic Chord Recognition through LLM Chain-of-Thought Reasoning</title>
+    <updated>2025-09-23T06:34:13Z</updated>
+    <link href="https://arxiv.org/abs/2509.18700v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.18700v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Music Information Retrieval (MIR) encompasses a broad range of computational techniques for analyzing and understanding musical content, with recent deep learning advances driving substantial improvements. Building upon these advances, this paper explores how large language models (LLMs) can serve as an integrative bridge to connect and integrate information from multiple MIR tools, with a focus on enhancing automatic chord recognition performance. We present a novel approach that positions text-based LLMs as intelligent coordinators that process and integrate outputs from diverse state-of-the-art MIR tools-including music source separation, key detection, chord recognition, and beat tracking. Our method converts audio-derived musical information into textual representations, enabling LLMs to perform reasoning and correction specifically for chord recognition tasks. We design a 5-stage chain-of-thought framework that allows GPT-4o to systematically analyze, compare, and refine chord recognition results by leveraging music-theoretical knowledge to integrate information across different MIR components. Experimental evaluation on three datasets demonstrates consistent improvements across multiple evaluation metrics, with overall accuracy gains of 1-2.77% on the MIREX metric. Our findings demonstrate that LLMs can effectively function as integrative bridges in MIR pipelines, opening new directions for multi-tool coordination in music information retrieval tasks.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-23T06:34:13Z</published>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Chih-Cheng Chang</name>
+    </author>
+    <author>
+      <name>Bo-Yu Chen</name>
+    </author>
+    <author>
+      <name>Lu-Rong Chen</name>
+    </author>
+    <author>
+      <name>Li Su</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.05878v1</id>
+    <title>Training chord recognition models on artificially generated audio</title>
+    <updated>2025-08-07T22:01:58Z</updated>
+    <link href="https://arxiv.org/abs/2508.05878v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.05878v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>One of the challenging problems in Music Information Retrieval is the acquisition of enough non-copyrighted audio recordings for model training and evaluation. This study compares two Transformer-based neural network models for chord sequence recognition in audio recordings and examines the effectiveness of using an artificially generated dataset for this purpose. The models are trained on various combinations of Artificial Audio Multitracks (AAM), Schubert's Winterreise Dataset, and the McGill Billboard Dataset and evaluated with three metrics: Root, MajMin and Chord Content Metric (CCM). The experiments prove that even though there are certainly differences in complexity and structure between artificially generated and human-composed music, the former can be useful in certain scenarios. Specifically, AAM can enrich a smaller training dataset of music composed by a human or can even be used as a standalone training set for a model that predicts chord sequences in pop music, if no other data is available.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-07T22:01:58Z</published>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Martyna Majchrzak</name>
+    </author>
+    <author>
+      <name>Jacek Mańdziuk</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.03482v1</id>
+    <title>OMAR-RQ: Open Music Audio Representation Model Trained with Multi-Feature Masked Token Prediction</title>
+    <updated>2025-07-04T11:19:47Z</updated>
+    <link href="https://arxiv.org/abs/2507.03482v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.03482v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Developing open-source foundation models is essential for advancing research in music audio understanding and ensuring access to powerful, multipurpose representations for music information retrieval. We present OMAR-RQ, a model trained with self-supervision via masked token classification methodologies using a large-scale dataset with over 330,000 hours of music audio. We experiment with different input features and quantization options, and achieve state-of-the-art performance in music tagging, pitch estimation, chord recognition, beat tracking, segmentation, and difficulty estimation among open self-supervised models. We open-source our training and evaluation pipelines and model weights, available at https://github.com/mtg/omar-rq.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-04T11:19:47Z</published>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Pablo Alonso-Jiménez</name>
+    </author>
+    <author>
+      <name>Pedro Ramoneda</name>
+    </author>
+    <author>
+      <name>R. Oguz Araz</name>
+    </author>
+    <author>
+      <name>Andrea Poltronieri</name>
+    </author>
+    <author>
+      <name>Dmitry Bogdanov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.15548v2</id>
+    <title>Versatile Symbolic Music-for-Music Modeling via Function Alignment</title>
+    <updated>2025-09-28T23:01:46Z</updated>
+    <link href="https://arxiv.org/abs/2506.15548v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.15548v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many music AI models learn a map between music content and human-defined labels. However, many annotations, such as chords, can be naturally expressed within the music modality itself, e.g., as sequences of symbolic notes. This observation enables both understanding tasks (e.g., chord recognition) and conditional generation tasks (e.g., chord-conditioned melody generation) to be unified under a music-for-music sequence modeling paradigm. In this work, we propose parameter-efficient solutions for a variety of symbolic music-for-music tasks. The high-level idea is that (1) we utilize a pretrained Language Model (LM) for both the reference and the target sequence and (2) we link these two LMs via a lightweight adapter. Experiments show that our method achieves superior performance among different tasks such as chord recognition, melody generation, and drum track generation. All demos, code and model weights are publicly available.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-18T15:19:15Z</published>
+    <arxiv:primary_category term="cs.SD"/>
+    <arxiv:journal_ref>The 26th conference of the International Society for Music Information Retrieval (ISMIR 2025)</arxiv:journal_ref>
+    <author>
+      <name>Junyan Jiang</name>
+    </author>
+    <author>
+      <name>Daniel Chin</name>
+    </author>
+    <author>
+      <name>Liwei Lin</name>
+    </author>
+    <author>
+      <name>Xuanjie Liu</name>
+    </author>
+    <author>
+      <name>Gus Xia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.11840v1</id>
+    <title>ChordFormer: A Conformer-Based Architecture for Large-Vocabulary Audio Chord Recognition</title>
+    <updated>2025-02-17T14:35:16Z</updated>
+    <link href="https://arxiv.org/abs/2502.11840v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.11840v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Chord recognition serves as a critical task in music information retrieval due to the abstract and descriptive nature of chords in music analysis. While audio chord recognition systems have achieved significant accuracy for small vocabularies (e.g., major/minor chords), large-vocabulary chord recognition remains a challenging problem. This complexity also arises from the inherent long-tail distribution of chords, where rare chord types are underrepresented in most datasets, leading to insufficient training samples. Effective chord recognition requires leveraging contextual information from audio sequences, yet existing models, such as combinations of convolutional neural networks, bidirectional long short-term memory networks, and bidirectional transformers, face limitations in capturing long-term dependencies and exhibit suboptimal performance on large-vocabulary chord recognition tasks. This work proposes ChordFormer, a novel conformer-based architecture designed to tackle structural chord recognition (e.g., triads, bass, sevenths) for large vocabularies. ChordFormer leverages conformer blocks that integrate convolutional neural networks with transformers, thus enabling the model to capture both local patterns and global dependencies effectively. By addressing challenges such as class imbalance through a reweighted loss function and structured chord representations, ChordFormer outperforms state-of-the-art models, achieving a 2% improvement in frame-wise accuracy and a 6% increase in class-wise accuracy on large-vocabulary chord datasets. Furthermore, ChordFormer excels in handling class imbalance, providing robust and balanced recognition across chord types. This approach bridges the gap between theoretical music knowledge and practical applications, advancing the field of large-vocabulary chord recognition.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-17T14:35:16Z</published>
+    <arxiv:comment>13 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Muhammad Waseem Akram</name>
+    </author>
+    <author>
+      <name>Stefano Dettori</name>
+    </author>
+    <author>
+      <name>Valentina Colla</name>
+    </author>
+    <author>
+      <name>Giorgio Carlo Buttazzo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.13514v1</id>
+    <title>Tuning Music Education: AI-Powered Personalization in Learning Music</title>
+    <updated>2024-12-18T05:25:42Z</updated>
+    <link href="https://arxiv.org/abs/2412.13514v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.13514v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent AI-driven step-function advances in several longstanding problems in music technology are opening up new avenues to create the next generation of music education tools. Creating personalized, engaging, and effective learning experiences are continuously evolving challenges in music education. Here we present two case studies using such advances in music technology to address these challenges. In our first case study we showcase an application that uses Automatic Chord Recognition to generate personalized exercises from audio tracks, connecting traditional ear training with real-world musical contexts. In the second case study we prototype adaptive piano method books that use Automatic Music Transcription to generate exercises at different skill levels while retaining a close connection to musical interests. These applications demonstrate how recent AI developments can democratize access to high-quality music education and promote rich interaction with music in the age of generative AI. We hope this work inspires other efforts in the community, aimed at removing barriers to access to high-quality music education and fostering human participation in musical expression.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-18T05:25:42Z</published>
+    <arxiv:comment>38th Conference on Neural Information Processing Systems (NeurIPS 2024) Creative AI Track</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Mayank Sanganeria</name>
+    </author>
+    <author>
+      <name>Rohan Gala</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.03375v1</id>
+    <title>SoundSignature: What Type of Music Do You Like?</title>
+    <updated>2024-10-04T12:40:45Z</updated>
+    <link href="https://arxiv.org/abs/2410.03375v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.03375v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>SoundSignature is a music application that integrates a custom OpenAI Assistant to analyze users' favorite songs. The system incorporates state-of-the-art Music Information Retrieval (MIR) Python packages to combine extracted acoustic/musical features with the assistant's extensive knowledge of the artists and bands. Capitalizing on this combined knowledge, SoundSignature leverages semantic audio and principles from the emerging Internet of Sounds (IoS) ecosystem, integrating MIR with AI to provide users with personalized insights into the acoustic properties of their music, akin to a musical preference personality report. Users can then interact with the chatbot to explore deeper inquiries about the acoustic analyses performed and how they relate to their musical taste. This interactivity transforms the application, acting not only as an informative resource about familiar and/or favorite songs, but also as an educational platform that enables users to deepen their understanding of musical features, music theory, acoustic properties commonly used in signal processing, and the artists behind the music. Beyond general usability, the application also incorporates several well-established open-source musician-specific tools, such as a chord recognition algorithm (CREMA), a source separation algorithm (DEMUCS), and an audio-to-MIDI converter (basic-pitch). These features allow users without coding skills to access advanced, open-source music processing algorithms simply by interacting with the chatbot (e.g., can you give me the stems of this song?). In this paper, we highlight the application's innovative features and educational potential, and present findings from a pilot user study that evaluates its efficacy and usability.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-04T12:40:45Z</published>
+    <arxiv:comment>10 pages, 1 figure, to be published in the 2024 International Symposium on the IEEE Internet of Sounds Proceedings</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Brandon James Carone</name>
+    </author>
+    <author>
+      <name>Pablo Ripollés</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.00286v2</id>
+    <title>Jointist: Simultaneous Improvement of Multi-instrument Transcription and Music Source Separation via Joint Training</title>
+    <updated>2023-02-02T01:58:12Z</updated>
+    <link href="https://arxiv.org/abs/2302.00286v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.00286v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we introduce Jointist, an instrument-aware multi-instrument framework that is capable of transcribing, recognizing, and separating multiple musical instruments from an audio clip. Jointist consists of an instrument recognition module that conditions the other two modules: a transcription module that outputs instrument-specific piano rolls, and a source separation module that utilizes instrument information and transcription results. The joint training of the transcription and source separation modules serves to improve the performance of both tasks. The instrument module is optional and can be directly controlled by human users. This makes Jointist a flexible user-controllable framework. Our challenging problem formulation makes the model highly useful in the real world given that modern popular music typically consists of multiple instruments. Its novelty, however, necessitates a new perspective on how to evaluate such a model. In our experiments, we assess the proposed model from various aspects, providing a new evaluation perspective for multi-instrument transcription. Our subjective listening study shows that Jointist achieves state-of-the-art performance on popular music, outperforming existing multi-instrument transcription models such as MT3. We conducted experiments on several downstream tasks and found that the proposed method improved transcription by more than 1 percentage points (ppt.), source separation by 5 SDR, downbeat detection by 1.8 ppt., chord recognition by 1.4 ppt., and key estimation by 1.4 ppt., when utilizing transcription results obtained from Jointist.
+  Demo available at \url{https://jointist.github.io/Demo}.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-01T07:35:02Z</published>
+    <arxiv:comment>arXiv admin note: text overlap with arXiv:2206.10805</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Kin Wai Cheuk</name>
+    </author>
+    <author>
+      <name>Keunwoo Choi</name>
+    </author>
+    <author>
+      <name>Qiuqiang Kong</name>
+    </author>
+    <author>
+      <name>Bochen Li</name>
+    </author>
+    <author>
+      <name>Minz Won</name>
+    </author>
+    <author>
+      <name>Ju-Chiang Wang</name>
+    </author>
+    <author>
+      <name>Yun-Ning Hung</name>
+    </author>
+    <author>
+      <name>Dorien Herremans</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.01884v1</id>
+    <title>Melody transcription via generative pre-training</title>
+    <updated>2022-12-04T18:09:23Z</updated>
+    <link href="https://arxiv.org/abs/2212.01884v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.01884v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite the central role that melody plays in music perception, it remains an open challenge in music information retrieval to reliably detect the notes of the melody present in an arbitrary music recording. A key challenge in melody transcription is building methods which can handle broad audio containing any number of instrument ensembles and musical styles - existing strategies work well for some melody instruments or styles but not all. To confront this challenge, we leverage representations from Jukebox (Dhariwal et al. 2020), a generative model of broad music audio, thereby improving performance on melody transcription by $20$% relative to conventional spectrogram features. Another obstacle in melody transcription is a lack of training data - we derive a new dataset containing $50$ hours of melody transcriptions from crowdsourced annotations of broad music. The combination of generative pre-training and a new dataset for this task results in $77$% stronger performance on melody transcription relative to the strongest available baseline. By pairing our new melody transcription approach with solutions for beat detection, key estimation, and chord recognition, we build Sheet Sage, a system capable of transcribing human-readable lead sheets directly from music audio.
+  Audio examples can be found at https://chrisdonahue.com/sheetsage and code at https://github.com/chrisdonahue/sheetsage .</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-04T18:09:23Z</published>
+    <arxiv:comment>Published as a conference paper at ISMIR 2022</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Chris Donahue</name>
+    </author>
+    <author>
+      <name>John Thickstun</name>
+    </author>
+    <author>
+      <name>Percy Liang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.15219v1</id>
+    <title>libACA, pyACA, and ACA-Code: Audio Content Analysis in 3 Languages</title>
+    <updated>2022-06-30T12:09:41Z</updated>
+    <link href="https://arxiv.org/abs/2206.15219v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.15219v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The three packages libACA, pyACA, and ACA-Code provide reference implementations for basic approaches and algorithms for the analysis of musical audio signals in three different languages: C++, Python, and Matlab. All three packages cover the same algorithms, such as extraction of low level audio features, fundamental frequency estimation, as well as simple approaches to chord recognition, musical key detection, and onset detection. In addition, it implementations of more generic algorithms useful in audio content analysis such as dynamic time warping and the Viterbi algorithm are provided. The three packages thus provide a practical cross-language and cross-platform reference to students and engineers implementing audio analysis algorithms and enable implementation-focused learning of algorithms for audio content analysis and music information retrieval.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-30T12:09:41Z</published>
+    <arxiv:comment>Preprint submitted to "Software Impacts"</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Alexander Lerch</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.10805v2</id>
+    <title>Jointist: Joint Learning for Multi-instrument Transcription and Its Applications</title>
+    <updated>2022-06-28T22:36:55Z</updated>
+    <link href="https://arxiv.org/abs/2206.10805v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.10805v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we introduce Jointist, an instrument-aware multi-instrument framework that is capable of transcribing, recognizing, and separating multiple musical instruments from an audio clip. Jointist consists of the instrument recognition module that conditions the other modules: the transcription module that outputs instrument-specific piano rolls, and the source separation module that utilizes instrument information and transcription results.
+  The instrument conditioning is designed for an explicit multi-instrument functionality while the connection between the transcription and source separation modules is for better transcription performance. Our challenging problem formulation makes the model highly useful in the real world given that modern popular music typically consists of multiple instruments. However, its novelty necessitates a new perspective on how to evaluate such a model. During the experiment, we assess the model from various aspects, providing a new evaluation perspective for multi-instrument transcription. We also argue that transcription models can be utilized as a preprocessing module for other music analysis tasks. In the experiment on several downstream tasks, the symbolic representation provided by our transcription model turned out to be helpful to spectrograms in solving downbeat detection, chord recognition, and key estimation.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-22T02:03:01Z</published>
+    <arxiv:comment>Submitted to ISMIR</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Kin Wai Cheuk</name>
+    </author>
+    <author>
+      <name>Keunwoo Choi</name>
+    </author>
+    <author>
+      <name>Qiuqiang Kong</name>
+    </author>
+    <author>
+      <name>Bochen Li</name>
+    </author>
+    <author>
+      <name>Minz Won</name>
+    </author>
+    <author>
+      <name>Amy Hung</name>
+    </author>
+    <author>
+      <name>Ju-Chiang Wang</name>
+    </author>
+    <author>
+      <name>Dorien Herremans</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2110.09127v1</id>
+    <title>SpecTNT: a Time-Frequency Transformer for Music Audio</title>
+    <updated>2021-10-18T09:30:58Z</updated>
+    <link href="https://arxiv.org/abs/2110.09127v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2110.09127v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformers have drawn attention in the MIR field for their remarkable performance shown in natural language processing and computer vision. However, prior works in the audio processing domain mostly use Transformer as a temporal feature aggregator that acts similar to RNNs. In this paper, we propose SpecTNT, a Transformer-based architecture to model both spectral and temporal sequences of an input time-frequency representation. Specifically, we introduce a novel variant of the Transformer-in-Transformer (TNT) architecture. In each SpecTNT block, a spectral Transformer extracts frequency-related features into the frequency class token (FCT) for each frame. Later, the FCTs are linearly projected and added to the temporal embeddings (TEs), which aggregate useful information from the FCTs. Then, a temporal Transformer processes the TEs to exchange information across the time axis. By stacking the SpecTNT blocks, we build the SpecTNT model to learn the representation for music signals. In experiments, SpecTNT demonstrates state-of-the-art performance in music tagging and vocal melody extraction, and shows competitive performance for chord recognition. The effectiveness of SpecTNT and other design choices are further examined through ablation studies.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-10-18T09:30:58Z</published>
+    <arxiv:comment>6 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <arxiv:journal_ref>International Society for Music Information Retrieval (ISMIR) 2021</arxiv:journal_ref>
+    <author>
+      <name>Wei-Tsung Lu</name>
+    </author>
+    <author>
+      <name>Ju-Chiang Wang</name>
+    </author>
+    <author>
+      <name>Minz Won</name>
+    </author>
+    <author>
+      <name>Keunwoo Choi</name>
+    </author>
+    <author>
+      <name>Xuchen Song</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.00497v1</id>
+    <title>Omnizart: A General Toolbox for Automatic Music Transcription</title>
+    <updated>2021-06-01T14:00:14Z</updated>
+    <link href="https://arxiv.org/abs/2106.00497v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.00497v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present and release Omnizart, a new Python library that provides a streamlined solution to automatic music transcription (AMT). Omnizart encompasses modules that construct the life-cycle of deep learning-based AMT, and is designed for ease of use with a compact command-line interface. To the best of our knowledge, Omnizart is the first transcription toolkit which offers models covering a wide class of instruments ranging from solo, instrument ensembles, percussion instruments to vocal, as well as models for chord recognition and beat/downbeat tracking, two music information retrieval (MIR) tasks highly related to AMT.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-01T14:00:14Z</published>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Yu-Te Wu</name>
+    </author>
+    <author>
+      <name>Yin-Jyun Luo</name>
+    </author>
+    <author>
+      <name>Tsung-Ping Chen</name>
+    </author>
+    <author>
+      <name>I-Chieh Wei</name>
+    </author>
+    <author>
+      <name>Jui-Yang Hsu</name>
+    </author>
+    <author>
+      <name>Yi-Chin Chuang</name>
+    </author>
+    <author>
+      <name>Li Su</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2105.07019v2</id>
+    <title>Chord Recognition- Music and Audio Information Retrieval</title>
+    <updated>2021-09-08T05:44:13Z</updated>
+    <link href="https://arxiv.org/abs/2105.07019v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2105.07019v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Music Information Retrieval (MIR) is a collaborative scientific study that help to build innovative information research themes, novel frameworks, and developing connected delivery mechanisms in addition to making the world's massive collection of music open for everyone. Modern rock music proved to be difficult to estimate tempo and chord recognition did not work. All of the findings indicate that modern rock and metal music can be analysed, despite its complexity, but that further research is needed in this area to make it useful. Using a neural network has been one of the simplest ways of dealing with it. The pitch class profile vector is used in the neural network method. Because the vector only contains 12 elements of semi-tone values, it is enough for chord recognition. Of course, there are other ways of achieving this work, most of them depend on pitch class profiling to transform the chord into a type that can be recognised, but the recognition process is time-consuming centred on extremely complicated and memory-intensive methods.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-05-14T18:14:53Z</published>
+    <arxiv:comment>work in progress</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Shah Riya Chiragkumar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.14761v1</id>
+    <title>Data-driven audio recognition: a supervised dictionary approach</title>
+    <updated>2020-12-29T14:21:06Z</updated>
+    <link href="https://arxiv.org/abs/2012.14761v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.14761v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Machine hearing is an emerging area. Motivated by the need of a principled framework across domain applications for machine listening, we propose a generic and data-driven representation learning approach. For this sake, a novel and efficient supervised dictionary learning method is presented. Experiments are performed on both computational auditory scene (East Anglia and Rouen) and synthetic music chord recognition datasets. Obtained results show that our method is capable to reach state-of-the-art hand-crafted features for both applications</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-29T14:21:06Z</published>
+    <arxiv:comment>arXiv admin note: substantial text overlap with arXiv:1812.04748</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Imad Rida</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.07055v2</id>
+    <title>Improving the Classification of Rare Chords with Unlabeled Data</title>
+    <updated>2021-02-10T11:57:24Z</updated>
+    <link href="https://arxiv.org/abs/2012.07055v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.07055v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we explore techniques to improve performance for rare classes in the task of Automatic Chord Recognition (ACR). We first explored the use of the focal loss in the context of ACR, which was originally proposed to improve the classification of hard samples. In parallel, we adapted a self-learning technique originally designed for image recognition to the musical domain. Our experiments show that both approaches individually (and their combination) improve the recognition of rare chords, but using only self-learning with noise addition yields the best results.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-13T13:02:55Z</published>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Marcelo Bortolozzo</name>
+    </author>
+    <author>
+      <name>Rodrigo Schramm</name>
+    </author>
+    <author>
+      <name>Claudio R. Jung</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1907.02698v1</id>
+    <title>A Bi-directional Transformer for Musical Chord Recognition</title>
+    <updated>2019-07-05T07:00:38Z</updated>
+    <link href="https://arxiv.org/abs/1907.02698v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1907.02698v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Chord recognition is an important task since chords are highly abstract and descriptive features of music. For effective chord recognition, it is essential to utilize relevant context in audio sequence. While various machine learning models such as convolutional neural networks (CNNs) and recurrent neural networks (RNNs) have been employed for the task, most of them have limitations in capturing long-term dependency or require training of an additional model. In this work, we utilize a self-attention mechanism for chord recognition to focus on certain regions of chords. Training of the proposed bi-directional Transformer for chord recognition (BTC) consists of a single phase while showing competitive performance. Through an attention map analysis, we have visualized how attention was performed. It turns out that the model was able to divide segments of chords by utilizing adaptive receptive field of the attention mechanism. Furthermore, it was observed that the model was able to effectively capture long-term dependencies, making use of essential information regardless of distance.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-07-05T07:00:38Z</published>
+    <arxiv:comment>20th International Society for Music Information Retrieval Conference (ISMIR), Delft, The Netherlands, 2019</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Jonggwon Park</name>
+    </author>
+    <author>
+      <name>Kyoyun Choi</name>
+    </author>
+    <author>
+      <name>Sungwook Jeon</name>
+    </author>
+    <author>
+      <name>Dokyun Kim</name>
+    </author>
+    <author>
+      <name>Jonghun Park</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1812.04748v1</id>
+    <title>An efficient supervised dictionary learning method for audio signal recognition</title>
+    <updated>2018-12-12T00:04:35Z</updated>
+    <link href="https://arxiv.org/abs/1812.04748v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1812.04748v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Machine hearing or listening represents an emerging area. Conventional approaches rely on the design of handcrafted features specialized to a specific audio task and that can hardly generalized to other audio fields. For example, Mel-Frequency Cepstral Coefficients (MFCCs) and its variants were successfully applied to computational auditory scene recognition while Chroma vectors are good at music chord recognition. Unfortunately, these predefined features may be of variable discrimination power while extended to other tasks or even within the same task due to different nature of clips. Motivated by this need of a principled framework across domain applications for machine listening, we propose a generic and data-driven representation learning approach. For this sake, a novel and efficient supervised dictionary learning method is presented. The method learns dissimilar dictionaries, one per each class, in order to extract heterogeneous information for classification. In other words, we are seeking to minimize the intra-class homogeneity and maximize class separability. This is made possible by promoting pairwise orthogonality between class specific dictionaries and controlling the sparsity structure of the audio clip's decomposition over these dictionaries. The resulting optimization problem is non-convex and solved using a proximal gradient descent method. Experiments are performed on both computational auditory scene (East Anglia and Rouen) and synthetic music chord recognition datasets. Obtained results show that our method is capable to reach state-of-the-art hand-crafted features for both applications.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-12-12T00:04:35Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Imad Rida</name>
+    </author>
+    <author>
+      <name>Romain Hérault</name>
+    </author>
+    <author>
+      <name>Gilles Gasso</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.10002v2</id>
+    <title>Chord Recognition in Symbolic Music: A Segmental CRF Model, Segment-Level Features, and Comparative Evaluations on Classical and Popular Music</title>
+    <updated>2018-10-26T02:05:13Z</updated>
+    <link href="https://arxiv.org/abs/1810.10002v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.10002v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a new approach to harmonic analysis that is trained to segment music into a sequence of chord spans tagged with chord labels. Formulated as a semi-Markov Conditional Random Field (semi-CRF), this joint segmentation and labeling approach enables the use of a rich set of segment-level features, such as segment purity and chord coverage, that capture the extent to which the events in an entire segment of music are compatible with a candidate chord label. The new chord recognition model is evaluated extensively on three corpora of classical music and a newly created corpus of rock music. Experimental results show that the semi-CRF model performs substantially better than previous approaches when trained on a sufficient number of labeled examples and remains competitive when the amount of training data is limited.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-22T22:55:17Z</published>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Kristen Masada</name>
+    </author>
+    <author>
+      <name>Razvan Bunescu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1808.05341v1</id>
+    <title>Automatic Chord Recognition with Higher-Order Harmonic Language Modelling</title>
+    <updated>2018-08-16T04:10:02Z</updated>
+    <link href="https://arxiv.org/abs/1808.05341v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1808.05341v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Common temporal models for automatic chord recognition model chord changes on a frame-wise basis. Due to this fact, they are unable to capture musical knowledge about chord progressions. In this paper, we propose a temporal model that enables explicit modelling of chord changes and durations. We then apply N-gram models and a neural-network-based acoustic model within this framework, and evaluate the effect of model overconfidence. Our results show that model overconfidence plays only a minor role (but target smoothing still improves the acoustic model), and that stronger chord language models do improve recognition results, however their effects are small compared to other domains.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-08-16T04:10:02Z</published>
+    <arxiv:comment>First published in the Proceedings of the 26th European Signal Processing Conference (EUSIPCO-2018) in 2018, published by EURASIP</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Filip Korzeniowski</name>
+    </author>
+    <author>
+      <name>Gerhard Widmer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1808.05335v1</id>
+    <title>Improved Chord Recognition by Combining Duration and Harmonic Language Models</title>
+    <updated>2018-08-16T03:34:27Z</updated>
+    <link href="https://arxiv.org/abs/1808.05335v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1808.05335v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Chord recognition systems typically comprise an acoustic model that predicts chords for each audio frame, and a temporal model that casts these predictions into labelled chord segments. However, temporal models have been shown to only smooth predictions, without being able to incorporate musical information about chord progressions. Recent research discovered that it might be the low hierarchical level such models have been applied to (directly on audio frames) which prevents learning musical relationships, even for expressive models such as recurrent neural networks (RNNs). However, if applied on the level of chord sequences, RNNs indeed can become powerful chord predictors. In this paper, we disentangle temporal models into a harmonic language model---to be applied on chord sequences---and a chord duration model that connects the chord-level predictions of the language model to the frame-level predictions of the acoustic model. In our experiments, we explore the impact of each model on the chord recognition score, and show that using harmonic language and duration models improves the results.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-08-16T03:34:27Z</published>
+    <arxiv:comment>Published at 19th International Society for Music Information Retrieval Conference</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Filip Korzeniowski</name>
+    </author>
+    <author>
+      <name>Gerhard Widmer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1804.01849v1</id>
+    <title>A Large-Scale Study of Language Models for Chord Prediction</title>
+    <updated>2018-04-05T13:51:10Z</updated>
+    <link href="https://arxiv.org/abs/1804.01849v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1804.01849v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We conduct a large-scale study of language models for chord prediction. Specifically, we compare N-gram models to various flavours of recurrent neural networks on a comprehensive dataset comprising all publicly available datasets of annotated chords known to us. This large amount of data allows us to systematically explore hyper-parameter settings for the recurrent neural networks---a crucial step in achieving good results with this model class. Our results show not only a quantitative difference between the models, but also a qualitative one: in contrast to static N-gram models, certain RNN configurations adapt to the songs at test time. This finding constitutes a further step towards the development of chord recognition systems that are more aware of local musical context than what was previously possible.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.AS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-04-05T13:51:10Z</published>
+    <arxiv:comment>Accepted at ICASSP 2018</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Filip Korzeniowski</name>
+    </author>
+    <author>
+      <name>David R. W. Sears</name>
+    </author>
+    <author>
+      <name>Gerhard Widmer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1702.00178v2</id>
+    <title>On the Futility of Learning Complex Frame-Level Language Models for Chord Recognition</title>
+    <updated>2017-03-31T11:24:42Z</updated>
+    <link href="https://arxiv.org/abs/1702.00178v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1702.00178v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Chord recognition systems use temporal models to post-process frame-wise chord preditions from acoustic models. Traditionally, first-order models such as Hidden Markov Models were used for this task, with recent works suggesting to apply Recurrent Neural Networks instead. Due to their ability to learn longer-term dependencies, these models are supposed to learn and to apply musical knowledge, instead of just smoothing the output of the acoustic model. In this paper, we argue that learning complex temporal models at the level of audio frames is futile on principle, and that non-Markovian models do not perform better than their first-order counterparts. We support our argument through three experiments on the McGill Billboard dataset. The first two show 1) that when learning complex temporal models at the frame level, improvements in chord sequence modelling are marginal; and 2) that these improvements do not translate when applied within a full chord recognition system. The third, still rather preliminary experiment gives first indications that the use of complex sequential models for chord prediction at higher temporal levels might be more promising.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-02-01T09:44:44Z</published>
+    <arxiv:comment>Published at AES Conference on Semantic Audio 2017</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Filip Korzeniowski</name>
+    </author>
+    <author>
+      <name>Gerhard Widmer</name>
+    </author>
+    <arxiv:doi>10.17743/aesconf.2017.978-1-942220-15-2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.17743/aesconf.2017.978-1-942220-15-2" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1612.05082v1</id>
+    <title>A Fully Convolutional Deep Auditory Model for Musical Chord Recognition</title>
+    <updated>2016-12-15T14:32:20Z</updated>
+    <link href="https://arxiv.org/abs/1612.05082v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1612.05082v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Chord recognition systems depend on robust feature extraction pipelines. While these pipelines are traditionally hand-crafted, recent advances in end-to-end machine learning have begun to inspire researchers to explore data-driven methods for such tasks. In this paper, we present a chord recognition system that uses a fully convolutional deep auditory model for feature extraction. The extracted features are processed by a Conditional Random Field that decodes the final chord sequence. Both processing stages are trained automatically and do not require expert knowledge for optimising parameters. We show that the learned auditory system extracts musically interpretable features, and that the proposed chord recognition system achieves results on par or better than state-of-the-art algorithms.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-12-15T14:32:20Z</published>
+    <arxiv:comment>In Proceedings of the 2016 IEEE 26th International Workshop on Machine Learning for Signal Processing (MLSP), Vietro sul Mare, Italy</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Filip Korzeniowski</name>
+    </author>
+    <author>
+      <name>Gerhard Widmer</name>
+    </author>
+    <arxiv:doi>10.1109/MLSP.2016.7738895</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MLSP.2016.7738895" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1612.05065v1</id>
+    <title>Feature Learning for Chord Recognition: The Deep Chroma Extractor</title>
+    <updated>2016-12-15T14:01:50Z</updated>
+    <link href="https://arxiv.org/abs/1612.05065v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1612.05065v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We explore frame-level audio feature learning for chord recognition using artificial neural networks. We present the argument that chroma vectors potentially hold enough information to model harmonic content of audio for chord recognition, but that standard chroma extractors compute too noisy features. This leads us to propose a learned chroma feature extractor based on artificial neural networks. It is trained to compute chroma features that encode harmonic information important for chord recognition, while being robust to irrelevant interferences. We achieve this by feeding the network an audio spectrum with context instead of a single frame as input. This way, the network can learn to selectively compensate noise and resolve harmonic ambiguities.
+  We compare the resulting features to hand-crafted ones by using a simple linear frame-wise classifier for chord recognition on various data sets. The results show that the learned feature extractor produces superior chroma vectors for chord recognition.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-12-15T14:01:50Z</published>
+    <arxiv:comment>In Proceedings of the 17th International Society for Music Information Retrieval Conference (ISMIR), New York, USA, 2016</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Filip Korzeniowski</name>
+    </author>
+    <author>
+      <name>Gerhard Widmer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1607.02444v1</id>
+    <title>Explaining Deep Convolutional Neural Networks on Music Classification</title>
+    <updated>2016-07-08T16:40:30Z</updated>
+    <link href="https://arxiv.org/abs/1607.02444v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1607.02444v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep convolutional neural networks (CNNs) have been actively adopted in the field of music information retrieval, e.g. genre classification, mood detection, and chord recognition. However, the process of learning and prediction is little understood, particularly when it is applied to spectrograms. We introduce auralisation of a CNN to understand its underlying mechanism, which is based on a deconvolution procedure introduced in [2]. Auralisation of a CNN is converting the learned convolutional features that are obtained from deconvolution into audio signals. In the experiments and discussions, we explain trained features of a 5-layer CNN based on the deconvolved spectrograms and auralised signals. The pairwise correlations per layers with varying different musical attributes are also investigated to understand the evolution of the learnt features. It is shown that in the deep layers, the features are learnt to capture textures, the patterns of continuous distributions, rather than shapes of lines.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-07-08T16:40:30Z</published>
+    <arxiv:comment>7 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Keunwoo Choi</name>
+    </author>
+    <author>
+      <name>George Fazekas</name>
+    </author>
+    <author>
+      <name>Mark Sandler</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1607.02383v1</id>
+    <title>Acoustic scene classification using convolutional neural network and multiple-width frequency-delta data augmentation</title>
+    <updated>2016-07-08T14:33:58Z</updated>
+    <link href="https://arxiv.org/abs/1607.02383v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1607.02383v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, neural network approaches have shown superior performance to conventional hand-made features in numerous application areas. In particular, convolutional neural networks (ConvNets) exploit spatially local correlations across input data to improve the performance of audio processing tasks, such as speech recognition, musical chord recognition, and onset detection. Here we apply ConvNet to acoustic scene classification, and show that the error rate can be further decreased by using delta features in the frequency domain. We propose a multiple-width frequency-delta (MWFD) data augmentation method that uses static mel-spectrogram and frequency-delta features as individual input examples. In addition, we describe a ConvNet output aggregation method designed for MWFD augmentation, folded mean aggregation, which combines output probabilities of static and MWFD features from the same analysis window using multiplication first, rather than taking an average of all output probabilities. We describe calculation results using the DCASE 2016 challenge dataset, which shows that ConvNet outperforms both of the baseline system with hand-crafted features and a deep neural network approach by around 7%. The performance was further improved (by 5.7%) using the MWFD augmentation together with folded mean aggregation. The system exhibited a classification accuracy of 0.831 when classifying 15 acoustic scenes.</summary>
+    <category term="cs.SD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-07-08T14:33:58Z</published>
+    <arxiv:comment>11 pages, 5 figures, submitted to IEEE/ACM Transactions on Audio, Speech, and Language Processing on 08-July-2016</arxiv:comment>
+    <arxiv:primary_category term="cs.SD"/>
+    <author>
+      <name>Yoonchang Han</name>
+    </author>
+    <author>
+      <name>Kyogu Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1109.0420v1</id>
+    <title>Meta-song evaluation for chord recognition</title>
+    <updated>2011-09-02T12:04:07Z</updated>
+    <link href="https://arxiv.org/abs/1109.0420v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1109.0420v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a new approach to evaluate chord recognition systems on songs which do not have full annotations. The principle is to use online chord databases to generate high accurate "pseudo annotations" for these songs and compute "pseudo accuracies" of test systems. Statistical models that model the relationship between "pseudo accuracy" and real performance are then applied to estimate test systems' performance. The approach goes beyond the existing evaluation metrics, allowing us to carry out extensive analysis on chord recognition systems, such as their generalizations to different genres. In the experiments we applied this method to evaluate three state-of-the-art chord recognition systems, of which the results verified its reliability.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-09-02T12:04:07Z</published>
+    <arxiv:comment>technique report and preparation for conference</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yizhao Ni</name>
+    </author>
+    <author>
+      <name>Matt Mcvicar</name>
+    </author>
+    <author>
+      <name>Raul Santos-Rodriguez</name>
+    </author>
+    <author>
+      <name>Tijl De Bie</name>
+    </author>
+  </entry>
+</feed>

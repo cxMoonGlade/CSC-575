@@ -1,0 +1,58 @@
+{
+  "audit_bytes_hashed": 124869824,
+  "audit_compile_seconds_nested": 1.320880502462387,
+  "audit_input_hash_seconds_nested": 0.29605107568204403,
+  "measured_process_wall_sum_seconds": 17.25,
+  "producer_fit_seconds_nested": 7.067848529666662,
+  "producer_formal_tests_process_seconds_separate": 3.611872721463442,
+  "producer_jit_seconds_nested": 2.0708382334560156,
+  "scope": "Cached conditional study processes only; nested times are not added. Audit own completed log/time are bound externally after exit. No inherited extraction or deployment cost claim.",
+  "stage_artifact_payload_bytes": {
+    "evaluation": 265888,
+    "observation": 4955117,
+    "prediction": 1014431,
+    "target": 815545
+  },
+  "stages": {
+    "attach": {
+      "elapsed_seconds": 0.95,
+      "exit_status": 0.0,
+      "max_rss_kib": 162832.0,
+      "path": "results/whole_change/structured_sequence_attach_time.txt",
+      "system_seconds": 0.1,
+      "user_seconds": 3.09
+    },
+    "evaluate": {
+      "elapsed_seconds": 3.19,
+      "exit_status": 0.0,
+      "max_rss_kib": 276376.0,
+      "path": "results/whole_change/structured_sequence_evaluate_time.txt",
+      "system_seconds": 0.19,
+      "user_seconds": 5.17
+    },
+    "fit": {
+      "elapsed_seconds": 11.32,
+      "exit_status": 0.0,
+      "max_rss_kib": 299048.0,
+      "path": "results/whole_change/structured_sequence_fit_time.txt",
+      "system_seconds": 0.18,
+      "user_seconds": 33.96
+    },
+    "observe": {
+      "elapsed_seconds": 1.18,
+      "exit_status": 0.0,
+      "max_rss_kib": 163348.0,
+      "path": "results/whole_change/structured_sequence_observe_time.txt",
+      "system_seconds": 0.08,
+      "user_seconds": 3.3
+    },
+    "prepare": {
+      "elapsed_seconds": 0.61,
+      "exit_status": 0.0,
+      "max_rss_kib": 171548.0,
+      "path": "results/whole_change/structured_sequence_prepare_time.txt",
+      "system_seconds": 0.07,
+      "user_seconds": 2.68
+    }
+  }
+}

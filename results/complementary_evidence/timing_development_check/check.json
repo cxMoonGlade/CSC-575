@@ -1,0 +1,44 @@
+{
+  "audio": "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_gst/audio/recording_2007_phone.wav",
+  "scope": "Implementation check on an already exposed development recording; not a confirmation benchmark.",
+  "neural_event_times_and_scores_exact": true,
+  "checks": [
+    {
+      "method": "joint_model",
+      "exact_prediction_match": true,
+      "maximum_endpoint_difference_seconds": 0.0,
+      "timing": {
+        "neural_audio_read_resample_seconds": 0.009252849966287613,
+        "neural_padding_enframe_seconds": 0.001109616830945015,
+        "neural_network_spectrogram_seconds": 0.4942890349775553,
+        "neural_event_decode_seconds": 0.0028451457619667053,
+        "neural_compute_seconds": 0.5074966475367546,
+        "neural_worker_wall_seconds": 0.508853392675519,
+        "projection_audio_features_seconds": 0.0,
+        "projection_cells_seconds": 0.0,
+        "constrained_path_seconds": 0.0,
+        "path_intervals_seconds": 0.0,
+        "wall_seconds": 0.5088596902787685
+      }
+    },
+    {
+      "method": "relative",
+      "exact_prediction_match": true,
+      "maximum_endpoint_difference_seconds": 0.0,
+      "timing": {
+        "neural_audio_read_resample_seconds": 0.009152889251708984,
+        "neural_padding_enframe_seconds": 0.0011511147022247314,
+        "neural_network_spectrogram_seconds": 0.5148320570588112,
+        "neural_event_decode_seconds": 0.0030558891594409943,
+        "neural_compute_seconds": 0.5281919501721859,
+        "neural_worker_wall_seconds": 0.5315799582749605,
+        "projection_audio_features_seconds": 0.7696501519531012,
+        "projection_cells_seconds": 0.000369267538189888,
+        "constrained_path_seconds": 0.0012164339423179626,
+        "path_intervals_seconds": 7.161125540733337e-05,
+        "wall_seconds": 1.302889997139573
+      }
+    }
+  ],
+  "worker_startup_seconds": 2.798120776191354
+}

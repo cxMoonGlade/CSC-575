@@ -1,0 +1,10 @@
+{
+  "status": "Fixed failure decomposition after the both-flank contradiction failed; not a new selector.",
+  "populations": ["All 397 observed A-B-A episodes", "The previously fixed 58 both-flank contradiction episodes"],
+  "observable_group": "Projection top1 on both entire flanking A runs equals the neural path label A. Top1 uses the existing fixed chord order; numerical co-maxima and ranks are also saved.",
+  "other_observables": "For left A, middle B and right A runs, retain full-run P(A), P(B), A/B ranks, top1, A-minus-B projection margin, event count, neural A/B mean and sum, top-two margin distribution, and event label counts.",
+  "truth_audit": "Primary anchor audit uses the reference labels at the two predicted anchor-run midpoints: both A, only left A, only right A, neither, or unscoreable. Full duration-supported A fractions are saved separately; midpoint correctness is not full-run correctness. Truth information never defines an observable group.",
+  "effect_audit": "For each isolated replacement of the middle B run by A, report the change in reference-correct seconds and count originally matched endpoints removed. No episode combinations or new prediction paths.",
+  "stratification": "Retain both projection-agreement and disagreement, including empty groups, every exposed stratum, each performance, and improve/harm/neutral distributions. No threshold or conjunction is selected.",
+  "interpretation": "Explains where the previous certificate fails. Conditional summaries do not validate a new edit rule."
+}

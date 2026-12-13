@@ -1,0 +1,22 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_overlap_context_replay.py",
+    "tests/test_overlap_context_diagnostic.py"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 0.23444876447319984,
+  "stdout": "...................................................                      [100%]\n51 passed in 0.13s\n",
+  "stderr": "",
+  "sources": {
+    "tests/test_overlap_context_replay.py": "cebf2515892dd0f4e8a2b2cb73033c799d7fdb6447aba8ba52159e2a0eb3e788",
+    "tests/test_overlap_context_diagnostic.py": "8ed7b5786694eaf1decf9100a5616975e5addd7d89a80d8e96d978adb31fa954",
+    "docs/research/whole_change_2026-12-08/overlap_context_replay.py": "d75255cdea5225c12f24f4e2681919c8af0dd644134f2272e1c60585920f87a5",
+    "docs/research/whole_change_2026-12-08/overlap_context_diagnostic.py": "2f32340f444071f99bd973d16b920b7bc305750a39b79804417c2169bca747c9",
+    "docs/research/whole_change_2026-12-08/overlap_context_protocol.md": "7590c578debfd8483bd90d3061c12dc5f4bbfb54585c5f33e962029b2d51ee68"
+  },
+  "sources_unchanged": true
+}

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/cell_identity_study.py", line 706, in <module>
+    main()
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/cell_identity_study.py", line 701, in main
+    result = globals()[args.stage](args.study.resolve())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/cell_identity_study.py", line 427, in fit_predict
+    fitted = head.fit_softmax(h_train, data["targets"][train_mask], data["group_ids"][train_mask],
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/cell_identity_head.py", line 229, in fit_softmax
+    raise NumericalFitError(_safe(report))
+cell_identity_head.NumericalFitError: gradient_gate

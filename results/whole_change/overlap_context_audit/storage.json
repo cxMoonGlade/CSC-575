@@ -1,0 +1,57 @@
+{
+  "bytes": 871153733,
+  "files": 4601,
+  "inputs": {
+    "results/whole_change/overlap_context/annotation_complete.json": "1100bb178d523e9a802066b089733f69dfd582b7a4bbe3cf21228fcf88e2e612",
+    "results/whole_change/overlap_context/observations_complete.json": "4f364011566dac34f6d707587c5a9785fc418453b0ba41289be889d888b7c722",
+    "results/whole_change/overlap_context/replay_artifacts.json": "3c578d6d2b9ef47c141b37dc08314c6e13272167eaaf5a1f7e53347798494874"
+  },
+  "scope": "Apparent saved artifact bytes from the three already hash-verified stage ledgers; no old inputs, source snapshots, stage completion files, logs or audit files included. Sizes do not measure filesystem allocation or total historical research storage.",
+  "source_sha256": "c6332a81bafcd69fed03c46922a1ec70272e65fbf0f2c573c9637e305070996c",
+  "stages": {
+    "annotations": {
+      "bytes": 57161359,
+      "classes": {
+        "annotated_rows_and_summaries": {
+          "bytes": 57161359,
+          "files": 419
+        }
+      },
+      "files": 419
+    },
+    "observations": {
+      "bytes": 60109091,
+      "classes": {
+        "observed_arrays": {
+          "bytes": 19536295,
+          "files": 418
+        },
+        "observed_rows_and_cutpoints": {
+          "bytes": 40572796,
+          "files": 419
+        }
+      },
+      "files": 837
+    },
+    "replay": {
+      "bytes": 753883283,
+      "classes": {
+        "captured_segments": {
+          "bytes": 359757464,
+          "files": 418
+        },
+        "replay_provenance": {
+          "bytes": 786545,
+          "files": 419
+        },
+        "replayed_adapter_outputs": {
+          "bytes": 393339274,
+          "files": 2508
+        }
+      },
+      "files": 3345
+    }
+  },
+  "status": "passed",
+  "wall_seconds": 0.02895021066069603
+}

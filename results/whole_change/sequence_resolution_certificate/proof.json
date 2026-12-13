@@ -1,0 +1,15 @@
+{
+  "assumptions": [
+    "All inspected raw E scores are finite in [0,1]; alpha>=0; gamma>=0; mu in [0,1]; all 24-by-24 transitions permitted.",
+    "Change upper bound M=beta+gamma*(1-mu) also covers missing-x=0 in exact arithmetic; current rank inputs are required finite in [0,1].",
+    "Replacing a length-L run by an adjacent label loses at most L*alpha emission energy. It removes one change, or two for a returning excursion.",
+    "When a stated slack is strictly positive, M<0. A singleton can be merged into a neighbor with gain at least -alpha-M; equal flanks only increase that bound.",
+    "A two-cell returning excursion gains at least -2*alpha-2*M by merging into both equal flanks. Distinct flanks/endpoints require -2*alpha-M>0.",
+    "One-run whole-file paths have no adjacent run and are exempt. Length is native event count, not elapsed seconds."
+  ],
+  "limitations": [
+    "Exact fractions interpret the stored binary floats as real coefficients; they do not prove a floating-point decoder implements exact arithmetic.",
+    "Actual computed transition maxima and every saved path shape are separately checked. This is a restriction of these fitted coefficients, not the model family.",
+    "Suppressed run shape does not establish reference identity loss: a label can move or expand. No correctness, preservation, reference or outcome claim is made."
+  ]
+}

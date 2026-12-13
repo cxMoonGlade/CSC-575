@@ -1,0 +1,79 @@
+{
+  "status": "complete_pending_independent_audit",
+  "freeze_sha256": "685c05f58740f6768210aa62086bb3fd5e31fc5b9e98be1a07f7321fd4d08f3c",
+  "processes": {
+    "prepare": {
+      "elapsed_seconds": 0.61,
+      "user_seconds": 2.68,
+      "system_seconds": 0.07,
+      "max_rss_kib": 171548.0,
+      "exit_status": 0.0
+    },
+    "observe": {
+      "elapsed_seconds": 1.18,
+      "user_seconds": 3.3,
+      "system_seconds": 0.08,
+      "max_rss_kib": 163348.0,
+      "exit_status": 0.0
+    },
+    "attach": {
+      "elapsed_seconds": 0.95,
+      "user_seconds": 3.09,
+      "system_seconds": 0.1,
+      "max_rss_kib": 162832.0,
+      "exit_status": 0.0
+    },
+    "fit": {
+      "elapsed_seconds": 11.32,
+      "user_seconds": 33.96,
+      "system_seconds": 0.18,
+      "max_rss_kib": 299048.0,
+      "exit_status": 0.0
+    },
+    "evaluate": {
+      "elapsed_seconds": 3.19,
+      "user_seconds": 5.17,
+      "system_seconds": 0.19,
+      "max_rss_kib": 276376.0,
+      "exit_status": 0.0
+    }
+  },
+  "producer_GNU_seconds": 17.25,
+  "formal_test_wrapper_seconds": 3.611872721463442,
+  "fit_JIT_warmup_seconds_nested": 2.0708382334560156,
+  "maximum_fit_projected_gradient_inf": 6.154237635058735e-07,
+  "all_10_fits_accepted": true,
+  "joint_gamma_by_fold": {
+    "1": 1.1235875981502932,
+    "2": 1.1542457738866698,
+    "4": 1.1754087280600185,
+    "3": 1.006691298479972,
+    "0": 1.1261206222867441
+  },
+  "minimum_omission_advantage_by_dataset": {
+    "klangio": 0.009865822684800693,
+    "idmt": 0.02049339802953821
+  },
+  "stage_payload_bytes": 8341554,
+  "artifacts": {
+    "results/whole_change/structured_sequence_prepare_time.txt": "160682c78519be110155d4ab36e875c363fba2e3d287646e4f4f5654d13bacea",
+    "results/whole_change/structured_sequence_prepare.log": "3cfb9de883e0ad32239f27d74061f23f7ca5e025b6a28e0a9598a0ed641479c6",
+    "results/whole_change/structured_sequence_observe_time.txt": "ce980b4e3db68386fbf589a837b9716961eda3bf71258b6aad25e8790b4d569e",
+    "results/whole_change/structured_sequence_observe.log": "02fb6864da897fae04b478820cb72c56b4a2bdf959f6f4afc233016610eca977",
+    "results/whole_change/structured_sequence_attach_time.txt": "6771eb8b72bdef351b6f6a9c800e9835f63c4728a1e042042727e525470e1426",
+    "results/whole_change/structured_sequence_attach.log": "0b8862aaabae438184071370f4a524486933ba408623a6b26c2060b83ad1933b",
+    "results/whole_change/structured_sequence_fit_time.txt": "5aaf1c832a7a1f7bf92a59f346a8cc58e8bc4b37473f1447f590f71712743932",
+    "results/whole_change/structured_sequence_fit.log": "26a724bc3a6a4db2501fac5de75ecf70b16b54755a20abe980f3cc5d7c5b0759",
+    "results/whole_change/structured_sequence_evaluate_time.txt": "649e511cd4b93ad6da8b0018e3b7132efc79f1fb9f1fa6bded66160899bf6f8d",
+    "results/whole_change/structured_sequence_evaluate.log": "da49b76e925454715218f6f5d5272c4cabdc380e6c0132709e5b247c6450e249",
+    "results/whole_change/structured_sequence/freeze.json": "685c05f58740f6768210aa62086bb3fd5e31fc5b9e98be1a07f7321fd4d08f3c",
+    "results/whole_change/structured_sequence/manifest.json": "dfb7360ba60f4fceaabeb96f70c188b56db3cb62f1912ade9fcfa3dab460f0e5",
+    "results/whole_change/structured_sequence_environment_binding.json": "7e85c50730794cc1a19bdfac7c0cb2a3b50eb8697cd18b0e9db254f33725f611",
+    "docs/research/whole_change_2026-12-08/structured_sequence_pre_execution_tests.json": "e26fdc6545d0f587968fb3ec66f6ed32f10acfb4633cfe6dca7e2fa9e9bd60d0",
+    "results/whole_change/structured_sequence/observation_complete.json": "052376d4b8f64ef71cca5bbed6f2c380bed26b0d05f6cd9e709422770c9bc0c2",
+    "results/whole_change/structured_sequence/target_complete.json": "52baba88660a7afce9795f74e6f4aa72e5b2dc799c9404806bc51c80ff9c2f50",
+    "results/whole_change/structured_sequence/prediction_complete.json": "a7d69498a8980d05c265103d0893b526cf00c2180b961300ebf79b1df543a9c6",
+    "results/whole_change/structured_sequence/evaluation_complete.json": "ea823902c4f27059bae38f5c1639ab5446fdf550a9bce9d947153130ebae90e5"
+  },
+  "scope": "Five completed cached producer stages, before complete-output effect scoring. Process totals include their validation, Python imports and JIT; fit JIT is nested, evaluation JIT not separately timed. Formal tests separate; inherited extraction and exploratory work excluded. No numerical retry."
+}

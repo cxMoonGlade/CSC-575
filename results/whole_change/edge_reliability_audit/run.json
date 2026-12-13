@@ -1,0 +1,107 @@
+{
+  "artifact_payload_bytes": {
+    "annotations": 337971762,
+    "observations": 122297122,
+    "prepare": 449126
+  },
+  "artifacts": {
+    "results/whole_change/edge_reliability_audit/input_hashes.json": "2e053b4b83a6113b6cbd5f19cfe600bec9a3534f3abbd218e4c43deb473e848e",
+    "results/whole_change/edge_reliability_audit/recomputed_summary.json": "00d6c94b686957412f0fc4af610a8ce08d73f2c7f3e66b36b63491fde1335952",
+    "results/whole_change/edge_reliability_audit/record_checks.json": "dc73e384e3074ce388bbacc015b49cd42c094e5f0f23518d4bb842eb20023414"
+  },
+  "edges": 38149,
+  "events": 38567,
+  "formal_audit_tests": {
+    "artifacts": {
+      "results/whole_change/edge_reliability_audit_pre_execution_tests/junit.xml": "f7d81309a94df6e82736c25600c8405f3b8ae7704a168cd17fc3553c609b6a69",
+      "results/whole_change/edge_reliability_audit_pre_execution_tests/pytest.log": "ca9a5ac8f1210c48923918c30321befdc229e5b3f7d00340a16e5cfd4014d7ee"
+    },
+    "errors": 0,
+    "exit_status": 0,
+    "failures": 0,
+    "passed": 16,
+    "skipped": 0,
+    "sources": {
+      "docs/research/whole_change_2026-12-08/edge_reliability.py": "1c2efffb4f05da8db329b342e36964d87909f613eb364d5041c82960e696b036",
+      "docs/research/whole_change_2026-12-08/edge_reliability_audit.py": "3c0ac31d512ca050b9385c2863d9bc2c80750c1d0c790c57d8383a42cf84dc98",
+      "docs/research/whole_change_2026-12-08/whole_action_targets_audit.py": "f0aa5bfc04c42073bcd28857d4e933c79e7647974a1a3414f39895c3db7791d3",
+      "tests/test_edge_reliability.py": "338713260f8a73d3d3bef954864d48ad434c14b90e787f378079d057aa468f36",
+      "tests/test_edge_reliability_audit.py": "895eaa56709fe8b33da0449a24b08b74893f019923e4efe06fb943c9baf2e846"
+    },
+    "sources_unchanged": true,
+    "status": "passed",
+    "wall_seconds": 0.5719416309148073
+  },
+  "formal_producer_tests": {
+    "artifacts": {
+      "results/whole_change/edge_reliability_pre_execution_tests/console.log": "587e0ea33da474ed9bde61b6bf83671448fb3c5b01d980e745c69a15222f1fe8",
+      "results/whole_change/edge_reliability_pre_execution_tests/junit.xml": "e3d5079e569556806fb9133948d803a76d12a7472156747541d4dcdef37d771e"
+    },
+    "command": [
+      "../.venv-strumming/bin/python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_edge_reliability.py",
+      "--junitxml=results/whole_change/edge_reliability_pre_execution_tests/junit.xml"
+    ],
+    "elapsed_seconds": 0.49240369722247124,
+    "errors": 0,
+    "failures": 0,
+    "passed": 16,
+    "process_exit": 0,
+    "skipped": 0,
+    "sources": {
+      "docs/research/whole_change_2026-12-08/edge_reliability.py": "1c2efffb4f05da8db329b342e36964d87909f613eb364d5041c82960e696b036",
+      "docs/research/whole_change_2026-12-08/edge_reliability_protocol.md": "8d6d7ae85734f95de09014b3a8f8e6cd7874d604aa1997ae74725effef934117",
+      "tests/test_edge_reliability.py": "338713260f8a73d3d3bef954864d48ad434c14b90e787f378079d057aa468f36"
+    },
+    "sources_unchanged": true,
+    "status": "passed",
+    "versions": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1"
+    }
+  },
+  "groups": 145,
+  "new_acoustics_models_paths_or_matching": false,
+  "new_stage_GNU_seconds": 12.530000000000001,
+  "numeric_comparison": "Exact recomputed observation/annotation/summary equality; inherited top-set epsilon 1e-12; exact AUC ties; primary epsilon 1e-9.",
+  "phase_seconds_nested": {
+    "annotate": 7.270923037081957,
+    "observe": 3.1731181107461452,
+    "prepare": 0.9154552724212408
+  },
+  "primary_passes": false,
+  "prior_partial_scores_decoded": false,
+  "records": 418,
+  "scope": "Independent old N/S top scores, full-file finite P ranks, saved reference ownership, all new joins and hierarchical AUC; no old neural/optimization audit repeated.",
+  "source_sha256": "3c0ac31d512ca050b9385c2863d9bc2c80750c1d0c790c57d8383a42cf84dc98",
+  "stage_processes": {
+    "annotate": {
+      "elapsed_seconds": 7.73,
+      "exit_status": 0,
+      "max_rss_kib": 580116,
+      "system_seconds": 0.55,
+      "user_seconds": 9.97
+    },
+    "observe": {
+      "elapsed_seconds": 3.53,
+      "exit_status": 0,
+      "max_rss_kib": 110180,
+      "system_seconds": 0.25,
+      "user_seconds": 6.62
+    },
+    "prepare": {
+      "elapsed_seconds": 1.27,
+      "exit_status": 0,
+      "max_rss_kib": 132144,
+      "system_seconds": 0.19,
+      "user_seconds": 4.43
+    }
+  },
+  "status": "passed",
+  "study_freeze_sha256": "bfd0b67004222db3a9007d88e94bf894a9b88dc7ac72d96f3eadf06bce8ea487",
+  "verified_files": 3037,
+  "wall_seconds_before_final_write": 10.129596680402756
+}

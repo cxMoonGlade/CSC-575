@@ -1,0 +1,31 @@
+{
+  "artifacts": {
+    "results/whole_change/reference_path_feasibility/execution_inputs.json": "1f649ddd572b5d9206dfaab2797908b7ef9c62f412084cebf949a83c8f4adc39",
+    "results/whole_change/reference_path_feasibility/input_hashes.json": "2c85f94ceb18527ca910c966f1ea125fc45b570d60a4dab690d8f9ed70519625",
+    "results/whole_change/reference_path_feasibility/report.json": "c0af24ace3c0bcfd6b713717b040d070ca06ac136e0707958b886d8055bd11ee"
+  },
+  "conflicting_nodes": 333,
+  "costs": {
+    "input_bytes_hashed": 333973889,
+    "input_hash_seconds_nested": 0.15311567299067974,
+    "internal_seconds_before_final_write": 1.0936975833028555,
+    "scope": "This combinatorial inspection only; GNU process time recorded externally. Nested hash time is not added to process wall. Earlier analysis and feature extraction excluded."
+  },
+  "counts": {
+    "edges": 38149,
+    "events": 38567,
+    "groups": 145,
+    "records": 418,
+    "zero_reference_records": 26
+  },
+  "feasible": false,
+  "new_predictions": false,
+  "optimizer_called": false,
+  "sources": {
+    "docs/research/whole_change_2026-12-08/reference_path_feasibility.py": "116d610070650a627ccd32162587d37d470c1982fdedc35b67e63ba4bb5f6315",
+    "tests/test_reference_path_feasibility.py": "359f005c05c15f5102180184893652033bb8a74ef559adc60bf854af5c03beb8"
+  },
+  "status": "passed",
+  "targets_repaired": false,
+  "upstream_freeze_sha256": "bfd0b67004222db3a9007d88e94bf894a9b88dc7ac72d96f3eadf06bce8ea487"
+}

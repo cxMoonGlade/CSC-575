@@ -1,0 +1,3473 @@
+{
+  "audit_peak_rss_kib": 650960,
+  "audit_source_sha256": "86ce711536e451d15ade751107b468381931568175f8c35745d74cd423be5088",
+  "audit_wall_seconds": 19.40975114144385,
+  "checks": {
+    "36_natural_actions": 1,
+    "419_unique_records": 1,
+    "580_source_group_rows": 1,
+    "64_unique_role_rows": 1,
+    "all_ABA_role_occurrences": 1,
+    "all_record_costs": 2,
+    "annotation_is_descriptive": 1,
+    "array_dtype": 8328,
+    "array_finite": 8328,
+    "array_shape": 8328,
+    "array_values": 8328,
+    "complete_stage_artifacts": 2,
+    "dict_keys": 933450,
+    "eligible_equals_all37_actions": 1,
+    "events_and_actions_inventory": 1,
+    "fixed_legacy_record": 1,
+    "full_reference_partition": 38574,
+    "group_unique_strata": 580,
+    "hash": 6750,
+    "inherited_event_count": 419,
+    "legacy_action_is_eligible": 74,
+    "list_length": 1040236,
+    "natural_records_groups": 1,
+    "nested_costs_not_double_counted": 2,
+    "no_observation_failure": 1,
+    "number": 3992840,
+    "observation_barrier": 1,
+    "old_action_file_is_per_record_list": 419,
+    "old_action_geometry": 37,
+    "old_action_record_binding": 419,
+    "old_run_count": 419,
+    "one_stage_timer_value": 9,
+    "prepare_semantic_barrier": 1,
+    "primary_unique_strata": 64,
+    "stable_hash": 6750,
+    "stable_reference_partition": 38574,
+    "successful_stage_process": 3,
+    "unique_ABA_role_occurrence": 11730,
+    "value": 9808368,
+    "zero_reference_records": 1
+  },
+  "costs": {
+    "annotate": {
+      "external": {
+        "exit_status": 0.0,
+        "path": "results/whole_change/overlap_anchor_annotate_time.txt",
+        "peak_rss_kib": 627600.0,
+        "system_seconds": null,
+        "user_seconds": null,
+        "wall_seconds": 15.26
+      },
+      "internal_seconds": 14.775263199582696,
+      "nested_record_seconds": 13.295389460399747,
+      "nested_validation_seconds": 0.4358332082629204
+    },
+    "observe": {
+      "external": {
+        "exit_status": 0.0,
+        "path": "results/whole_change/overlap_anchor_observe_time.txt",
+        "peak_rss_kib": 43608.0,
+        "system_seconds": null,
+        "user_seconds": null,
+        "wall_seconds": 2.9
+      },
+      "internal_seconds": 2.8378135412931442,
+      "nested_record_seconds": 2.6819305792450905,
+      "nested_validation_seconds": 0.11503707244992256
+    },
+    "prepare": {
+      "external": {
+        "exit_status": 0.0,
+        "path": "results/whole_change/overlap_anchor_prepare_time.txt",
+        "peak_rss_kib": 56604.0,
+        "system_seconds": null,
+        "user_seconds": null,
+        "wall_seconds": 0.26
+      },
+      "internal_seconds_before_freeze_write": 0.19780927523970604
+    }
+  },
+  "counts": {
+    "ABA_role_rows": 11730,
+    "abas": 1956,
+    "eligible_abas": 37,
+    "events": 38574,
+    "groups": 145,
+    "natural_records": 418,
+    "old_action_cases": 37,
+    "primary_rows": 64,
+    "records": 419,
+    "runs": 7909,
+    "source_group_rows": 580,
+    "zero_reference_records": 26
+  },
+  "failed_stage_attempts": 0,
+  "hashed_paths": 3397,
+  "record_checks": [
+    {
+      "abas": 7,
+      "events": 104,
+      "id": "idmt_fast_classical_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 45
+    },
+    {
+      "abas": 3,
+      "events": 96,
+      "id": "idmt_fast_classical_2",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 29
+    },
+    {
+      "abas": 1,
+      "events": 112,
+      "id": "idmt_fast_classical_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 3,
+      "events": 69,
+      "id": "idmt_fast_classical_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 15,
+      "events": 202,
+      "id": "idmt_fast_classical_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 52
+    },
+    {
+      "abas": 5,
+      "events": 41,
+      "id": "idmt_fast_classical_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 1,
+      "events": 42,
+      "id": "idmt_fast_classical_7",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 22
+    },
+    {
+      "abas": 3,
+      "events": 52,
+      "id": "idmt_fast_classical_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 4,
+      "events": 55,
+      "id": "idmt_fast_country_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 7
+    },
+    {
+      "abas": 2,
+      "events": 56,
+      "id": "idmt_fast_country_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 6
+    },
+    {
+      "abas": 0,
+      "events": 109,
+      "id": "idmt_fast_country_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 14
+    },
+    {
+      "abas": 0,
+      "events": 42,
+      "id": "idmt_fast_country_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 3
+    },
+    {
+      "abas": 6,
+      "events": 74,
+      "id": "idmt_fast_country_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 0,
+      "events": 77,
+      "id": "idmt_fast_folk_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 3
+    },
+    {
+      "abas": 4,
+      "events": 200,
+      "id": "idmt_fast_folk_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 26
+    },
+    {
+      "abas": 4,
+      "events": 97,
+      "id": "idmt_fast_folk_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 23
+    },
+    {
+      "abas": 1,
+      "events": 28,
+      "id": "idmt_fast_jazz_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 8,
+      "events": 62,
+      "id": "idmt_fast_jazz_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 28
+    },
+    {
+      "abas": 5,
+      "events": 16,
+      "id": "idmt_fast_jazz_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 6,
+      "events": 34,
+      "id": "idmt_fast_jazz_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 6,
+      "events": 36,
+      "id": "idmt_fast_jazz_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 0,
+      "events": 14,
+      "id": "idmt_fast_jazz_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 4,
+      "events": 40,
+      "id": "idmt_fast_jazz_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 14
+    },
+    {
+      "abas": 1,
+      "events": 45,
+      "id": "idmt_fast_jazz_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 23
+    },
+    {
+      "abas": 2,
+      "events": 41,
+      "id": "idmt_fast_latin_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 0,
+      "events": 20,
+      "id": "idmt_fast_latin_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 1
+    },
+    {
+      "abas": 2,
+      "events": 30,
+      "id": "idmt_fast_latin_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 2,
+      "events": 38,
+      "id": "idmt_fast_latin_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 5,
+      "events": 31,
+      "id": "idmt_fast_latin_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 2,
+      "events": 48,
+      "id": "idmt_fast_latin_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 2,
+      "events": 54,
+      "id": "idmt_fast_latin_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 17
+    },
+    {
+      "abas": 0,
+      "events": 23,
+      "id": "idmt_fast_latin_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 3,
+      "events": 35,
+      "id": "idmt_fast_metal_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 0,
+      "events": 22,
+      "id": "idmt_fast_metal_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 2
+    },
+    {
+      "abas": 1,
+      "events": 33,
+      "id": "idmt_fast_metal_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 12
+    },
+    {
+      "abas": 0,
+      "events": 28,
+      "id": "idmt_fast_metal_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 7
+    },
+    {
+      "abas": 7,
+      "events": 58,
+      "id": "idmt_fast_metal_5",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 17
+    },
+    {
+      "abas": 4,
+      "events": 74,
+      "id": "idmt_fast_metal_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 7
+    },
+    {
+      "abas": 6,
+      "events": 134,
+      "id": "idmt_fast_metal_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 0,
+      "events": 21,
+      "id": "idmt_fast_metal_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 4
+    },
+    {
+      "abas": 3,
+      "events": 82,
+      "id": "idmt_fast_pop_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 1,
+      "events": 53,
+      "id": "idmt_fast_pop_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 0,
+      "events": 47,
+      "id": "idmt_fast_pop_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 2,
+      "events": 17,
+      "id": "idmt_fast_pop_4",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 11
+    },
+    {
+      "abas": 2,
+      "events": 47,
+      "id": "idmt_fast_pop_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 8,
+      "events": 83,
+      "id": "idmt_fast_pop_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 7,
+      "events": 48,
+      "id": "idmt_fast_pop_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 37
+    },
+    {
+      "abas": 2,
+      "events": 36,
+      "id": "idmt_fast_pop_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 6,
+      "events": 16,
+      "id": "idmt_fast_reggae_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 4,
+      "events": 26,
+      "id": "idmt_fast_reggae_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 5,
+      "events": 34,
+      "id": "idmt_fast_reggae_3",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 14
+    },
+    {
+      "abas": 0,
+      "events": 24,
+      "id": "idmt_fast_reggae_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 0,
+      "events": 14,
+      "id": "idmt_fast_rock_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 7
+    },
+    {
+      "abas": 7,
+      "events": 47,
+      "id": "idmt_fast_rock_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 7,
+      "events": 18,
+      "id": "idmt_fast_rock_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 10
+    },
+    {
+      "abas": 3,
+      "events": 39,
+      "id": "idmt_fast_rock_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 0,
+      "events": 30,
+      "id": "idmt_fast_rock_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 9,
+      "events": 128,
+      "id": "idmt_fast_rock_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 57
+    },
+    {
+      "abas": 30,
+      "events": 148,
+      "id": "idmt_fast_rock_7",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 64
+    },
+    {
+      "abas": 5,
+      "events": 148,
+      "id": "idmt_fast_rock_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 3,
+      "events": 38,
+      "id": "idmt_fast_ska_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 10
+    },
+    {
+      "abas": 4,
+      "events": 46,
+      "id": "idmt_fast_ska_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 12
+    },
+    {
+      "abas": 4,
+      "events": 42,
+      "id": "idmt_fast_ska_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 2,
+      "events": 43,
+      "id": "idmt_fast_ska_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 8,
+      "events": 115,
+      "id": "idmt_ibanez_fast_classical_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 43
+    },
+    {
+      "abas": 2,
+      "events": 94,
+      "id": "idmt_ibanez_fast_classical_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 2,
+      "events": 124,
+      "id": "idmt_ibanez_fast_classical_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 7,
+      "events": 79,
+      "id": "idmt_ibanez_fast_classical_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 30
+    },
+    {
+      "abas": 17,
+      "events": 229,
+      "id": "idmt_ibanez_fast_classical_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 59
+    },
+    {
+      "abas": 10,
+      "events": 38,
+      "id": "idmt_ibanez_fast_classical_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 1,
+      "events": 27,
+      "id": "idmt_ibanez_fast_classical_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 8,
+      "events": 46,
+      "id": "idmt_ibanez_fast_classical_8",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 12
+    },
+    {
+      "abas": 2,
+      "events": 51,
+      "id": "idmt_ibanez_fast_country_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 4
+    },
+    {
+      "abas": 2,
+      "events": 62,
+      "id": "idmt_ibanez_fast_country_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 0,
+      "events": 108,
+      "id": "idmt_ibanez_fast_country_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 6,
+      "events": 20,
+      "id": "idmt_ibanez_fast_country_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 2,
+      "events": 35,
+      "id": "idmt_ibanez_fast_country_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 4
+    },
+    {
+      "abas": 1,
+      "events": 69,
+      "id": "idmt_ibanez_fast_folk_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 11,
+      "events": 256,
+      "id": "idmt_ibanez_fast_folk_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 33
+    },
+    {
+      "abas": 3,
+      "events": 86,
+      "id": "idmt_ibanez_fast_folk_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 28
+    },
+    {
+      "abas": 0,
+      "events": 24,
+      "id": "idmt_ibanez_fast_jazz_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 12
+    },
+    {
+      "abas": 4,
+      "events": 42,
+      "id": "idmt_ibanez_fast_jazz_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 6,
+      "events": 12,
+      "id": "idmt_ibanez_fast_jazz_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 4,
+      "events": 63,
+      "id": "idmt_ibanez_fast_jazz_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 23
+    },
+    {
+      "abas": 2,
+      "events": 36,
+      "id": "idmt_ibanez_fast_jazz_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 0,
+      "events": 36,
+      "id": "idmt_ibanez_fast_jazz_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 3,
+      "events": 52,
+      "id": "idmt_ibanez_fast_jazz_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 12
+    },
+    {
+      "abas": 3,
+      "events": 39,
+      "id": "idmt_ibanez_fast_jazz_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 31
+    },
+    {
+      "abas": 4,
+      "events": 32,
+      "id": "idmt_ibanez_fast_latin_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 0,
+      "events": 19,
+      "id": "idmt_ibanez_fast_latin_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 1
+    },
+    {
+      "abas": 0,
+      "events": 16,
+      "id": "idmt_ibanez_fast_latin_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 6
+    },
+    {
+      "abas": 1,
+      "events": 33,
+      "id": "idmt_ibanez_fast_latin_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 1,
+      "events": 23,
+      "id": "idmt_ibanez_fast_latin_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 14
+    },
+    {
+      "abas": 0,
+      "events": 34,
+      "id": "idmt_ibanez_fast_latin_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 5,
+      "events": 46,
+      "id": "idmt_ibanez_fast_latin_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 1,
+      "events": 36,
+      "id": "idmt_ibanez_fast_latin_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 6,
+      "events": 16,
+      "id": "idmt_ibanez_fast_metal_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 14
+    },
+    {
+      "abas": 4,
+      "events": 18,
+      "id": "idmt_ibanez_fast_metal_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 14
+    },
+    {
+      "abas": 2,
+      "events": 29,
+      "id": "idmt_ibanez_fast_metal_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 15
+    },
+    {
+      "abas": 2,
+      "events": 23,
+      "id": "idmt_ibanez_fast_metal_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 4,
+      "events": 54,
+      "id": "idmt_ibanez_fast_metal_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 4,
+      "events": 70,
+      "id": "idmt_ibanez_fast_metal_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 3,
+      "events": 112,
+      "id": "idmt_ibanez_fast_metal_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 28
+    },
+    {
+      "abas": 8,
+      "events": 27,
+      "id": "idmt_ibanez_fast_metal_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 0,
+      "events": 84,
+      "id": "idmt_ibanez_fast_pop_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 0,
+      "events": 49,
+      "id": "idmt_ibanez_fast_pop_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 0,
+      "events": 42,
+      "id": "idmt_ibanez_fast_pop_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 0,
+      "events": 15,
+      "id": "idmt_ibanez_fast_pop_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 5,
+      "events": 46,
+      "id": "idmt_ibanez_fast_pop_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 3,
+      "events": 43,
+      "id": "idmt_ibanez_fast_pop_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 6,
+      "events": 57,
+      "id": "idmt_ibanez_fast_pop_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 36
+    },
+    {
+      "abas": 0,
+      "events": 28,
+      "id": "idmt_ibanez_fast_pop_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 15
+    },
+    {
+      "abas": 6,
+      "events": 16,
+      "id": "idmt_ibanez_fast_reggae_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 0,
+      "events": 30,
+      "id": "idmt_ibanez_fast_reggae_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 7
+    },
+    {
+      "abas": 2,
+      "events": 28,
+      "id": "idmt_ibanez_fast_reggae_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 2,
+      "events": 25,
+      "id": "idmt_ibanez_fast_reggae_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 0,
+      "events": 19,
+      "id": "idmt_ibanez_fast_rock_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 7,
+      "events": 40,
+      "id": "idmt_ibanez_fast_rock_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 17
+    },
+    {
+      "abas": 7,
+      "events": 18,
+      "id": "idmt_ibanez_fast_rock_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 6,
+      "events": 42,
+      "id": "idmt_ibanez_fast_rock_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 14
+    },
+    {
+      "abas": 0,
+      "events": 32,
+      "id": "idmt_ibanez_fast_rock_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 11,
+      "events": 171,
+      "id": "idmt_ibanez_fast_rock_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 69
+    },
+    {
+      "abas": 46,
+      "events": 164,
+      "id": "idmt_ibanez_fast_rock_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 90
+    },
+    {
+      "abas": 14,
+      "events": 199,
+      "id": "idmt_ibanez_fast_rock_8",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 63
+    },
+    {
+      "abas": 3,
+      "events": 27,
+      "id": "idmt_ibanez_fast_ska_1",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 12
+    },
+    {
+      "abas": 2,
+      "events": 40,
+      "id": "idmt_ibanez_fast_ska_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 1,
+      "events": 40,
+      "id": "idmt_ibanez_fast_ska_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 12
+    },
+    {
+      "abas": 5,
+      "events": 36,
+      "id": "idmt_ibanez_fast_ska_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 6,
+      "events": 114,
+      "id": "idmt_ibanez_slow_classical_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 45
+    },
+    {
+      "abas": 0,
+      "events": 95,
+      "id": "idmt_ibanez_slow_classical_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 3,
+      "events": 126,
+      "id": "idmt_ibanez_slow_classical_3",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 15
+    },
+    {
+      "abas": 7,
+      "events": 86,
+      "id": "idmt_ibanez_slow_classical_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 34
+    },
+    {
+      "abas": 23,
+      "events": 279,
+      "id": "idmt_ibanez_slow_classical_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 81
+    },
+    {
+      "abas": 9,
+      "events": 31,
+      "id": "idmt_ibanez_slow_classical_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 17
+    },
+    {
+      "abas": 1,
+      "events": 32,
+      "id": "idmt_ibanez_slow_classical_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 17,
+      "events": 58,
+      "id": "idmt_ibanez_slow_classical_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 2,
+      "events": 51,
+      "id": "idmt_ibanez_slow_country_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 5
+    },
+    {
+      "abas": 2,
+      "events": 50,
+      "id": "idmt_ibanez_slow_country_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 5
+    },
+    {
+      "abas": 0,
+      "events": 104,
+      "id": "idmt_ibanez_slow_country_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 15
+    },
+    {
+      "abas": 4,
+      "events": 27,
+      "id": "idmt_ibanez_slow_country_4",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 7
+    },
+    {
+      "abas": 11,
+      "events": 44,
+      "id": "idmt_ibanez_slow_country_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 0,
+      "events": 38,
+      "id": "idmt_ibanez_slow_folk_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 7,
+      "events": 283,
+      "id": "idmt_ibanez_slow_folk_2",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 24
+    },
+    {
+      "abas": 6,
+      "events": 111,
+      "id": "idmt_ibanez_slow_folk_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 43
+    },
+    {
+      "abas": 0,
+      "events": 28,
+      "id": "idmt_ibanez_slow_jazz_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 12
+    },
+    {
+      "abas": 8,
+      "events": 58,
+      "id": "idmt_ibanez_slow_jazz_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 28
+    },
+    {
+      "abas": 7,
+      "events": 16,
+      "id": "idmt_ibanez_slow_jazz_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 5,
+      "events": 64,
+      "id": "idmt_ibanez_slow_jazz_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 3,
+      "events": 34,
+      "id": "idmt_ibanez_slow_jazz_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 1,
+      "events": 30,
+      "id": "idmt_ibanez_slow_jazz_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 7,
+      "events": 44,
+      "id": "idmt_ibanez_slow_jazz_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 5,
+      "events": 52,
+      "id": "idmt_ibanez_slow_jazz_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 38
+    },
+    {
+      "abas": 0,
+      "events": 31,
+      "id": "idmt_ibanez_slow_latin_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 0,
+      "events": 24,
+      "id": "idmt_ibanez_slow_latin_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 1
+    },
+    {
+      "abas": 1,
+      "events": 28,
+      "id": "idmt_ibanez_slow_latin_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 14
+    },
+    {
+      "abas": 3,
+      "events": 36,
+      "id": "idmt_ibanez_slow_latin_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 2,
+      "events": 30,
+      "id": "idmt_ibanez_slow_latin_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 1,
+      "events": 38,
+      "id": "idmt_ibanez_slow_latin_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 4,
+      "events": 46,
+      "id": "idmt_ibanez_slow_latin_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 0,
+      "events": 18,
+      "id": "idmt_ibanez_slow_latin_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 0,
+      "events": 23,
+      "id": "idmt_ibanez_slow_metal_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 2,
+      "events": 5,
+      "id": "idmt_ibanez_slow_metal_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 5
+    },
+    {
+      "abas": 2,
+      "events": 33,
+      "id": "idmt_ibanez_slow_metal_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 10
+    },
+    {
+      "abas": 0,
+      "events": 66,
+      "id": "idmt_ibanez_slow_metal_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 6
+    },
+    {
+      "abas": 11,
+      "events": 117,
+      "id": "idmt_ibanez_slow_metal_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 28
+    },
+    {
+      "abas": 3,
+      "events": 69,
+      "id": "idmt_ibanez_slow_metal_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 18,
+      "events": 112,
+      "id": "idmt_ibanez_slow_metal_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 49
+    },
+    {
+      "abas": 4,
+      "events": 28,
+      "id": "idmt_ibanez_slow_metal_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 1,
+      "events": 81,
+      "id": "idmt_ibanez_slow_pop_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 0,
+      "events": 48,
+      "id": "idmt_ibanez_slow_pop_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 0,
+      "events": 42,
+      "id": "idmt_ibanez_slow_pop_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 0,
+      "events": 32,
+      "id": "idmt_ibanez_slow_pop_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 2,
+      "events": 46,
+      "id": "idmt_ibanez_slow_pop_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 3,
+      "events": 40,
+      "id": "idmt_ibanez_slow_pop_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 5,
+      "events": 53,
+      "id": "idmt_ibanez_slow_pop_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 41
+    },
+    {
+      "abas": 4,
+      "events": 33,
+      "id": "idmt_ibanez_slow_pop_8",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 20
+    },
+    {
+      "abas": 6,
+      "events": 16,
+      "id": "idmt_ibanez_slow_reggae_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 0,
+      "events": 29,
+      "id": "idmt_ibanez_slow_reggae_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 7
+    },
+    {
+      "abas": 0,
+      "events": 14,
+      "id": "idmt_ibanez_slow_reggae_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 6
+    },
+    {
+      "abas": 0,
+      "events": 19,
+      "id": "idmt_ibanez_slow_reggae_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 0,
+      "events": 20,
+      "id": "idmt_ibanez_slow_rock_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 7,
+      "events": 46,
+      "id": "idmt_ibanez_slow_rock_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 17
+    },
+    {
+      "abas": 7,
+      "events": 17,
+      "id": "idmt_ibanez_slow_rock_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 3,
+      "events": 45,
+      "id": "idmt_ibanez_slow_rock_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 15
+    },
+    {
+      "abas": 0,
+      "events": 27,
+      "id": "idmt_ibanez_slow_rock_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 21,
+      "events": 174,
+      "id": "idmt_ibanez_slow_rock_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 65
+    },
+    {
+      "abas": 31,
+      "events": 174,
+      "id": "idmt_ibanez_slow_rock_7",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 71
+    },
+    {
+      "abas": 11,
+      "events": 101,
+      "id": "idmt_ibanez_slow_rock_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 46
+    },
+    {
+      "abas": 2,
+      "events": 28,
+      "id": "idmt_ibanez_slow_ska_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 10
+    },
+    {
+      "abas": 3,
+      "events": 38,
+      "id": "idmt_ibanez_slow_ska_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 1,
+      "events": 38,
+      "id": "idmt_ibanez_slow_ska_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 3,
+      "events": 34,
+      "id": "idmt_ibanez_slow_ska_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 7,
+      "events": 122,
+      "id": "idmt_slow_classical_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 49
+    },
+    {
+      "abas": 1,
+      "events": 117,
+      "id": "idmt_slow_classical_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 6,
+      "events": 135,
+      "id": "idmt_slow_classical_3",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 14
+    },
+    {
+      "abas": 3,
+      "events": 77,
+      "id": "idmt_slow_classical_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 17
+    },
+    {
+      "abas": 15,
+      "events": 258,
+      "id": "idmt_slow_classical_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 61
+    },
+    {
+      "abas": 10,
+      "events": 36,
+      "id": "idmt_slow_classical_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 1,
+      "events": 45,
+      "id": "idmt_slow_classical_7",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 23
+    },
+    {
+      "abas": 4,
+      "events": 62,
+      "id": "idmt_slow_classical_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 23
+    },
+    {
+      "abas": 3,
+      "events": 48,
+      "id": "idmt_slow_country_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 5
+    },
+    {
+      "abas": 3,
+      "events": 55,
+      "id": "idmt_slow_country_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 5
+    },
+    {
+      "abas": 1,
+      "events": 107,
+      "id": "idmt_slow_country_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 4,
+      "events": 59,
+      "id": "idmt_slow_country_4",
+      "old_branch_rows": 6,
+      "primary_cases": 3,
+      "runs": 8
+    },
+    {
+      "abas": 8,
+      "events": 78,
+      "id": "idmt_slow_country_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 0,
+      "events": 86,
+      "id": "idmt_slow_folk_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 3
+    },
+    {
+      "abas": 3,
+      "events": 237,
+      "id": "idmt_slow_folk_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 4,
+      "events": 117,
+      "id": "idmt_slow_folk_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 32
+    },
+    {
+      "abas": 0,
+      "events": 31,
+      "id": "idmt_slow_jazz_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 14
+    },
+    {
+      "abas": 2,
+      "events": 63,
+      "id": "idmt_slow_jazz_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 5,
+      "events": 15,
+      "id": "idmt_slow_jazz_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 5,
+      "events": 61,
+      "id": "idmt_slow_jazz_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 10,
+      "events": 45,
+      "id": "idmt_slow_jazz_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 15
+    },
+    {
+      "abas": 1,
+      "events": 19,
+      "id": "idmt_slow_jazz_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 6,
+      "events": 47,
+      "id": "idmt_slow_jazz_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 4,
+      "events": 47,
+      "id": "idmt_slow_jazz_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 4,
+      "events": 40,
+      "id": "idmt_slow_latin_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 2,
+      "events": 21,
+      "id": "idmt_slow_latin_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 6
+    },
+    {
+      "abas": 2,
+      "events": 32,
+      "id": "idmt_slow_latin_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 1,
+      "events": 38,
+      "id": "idmt_slow_latin_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 4,
+      "events": 43,
+      "id": "idmt_slow_latin_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 24
+    },
+    {
+      "abas": 0,
+      "events": 37,
+      "id": "idmt_slow_latin_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 14
+    },
+    {
+      "abas": 1,
+      "events": 46,
+      "id": "idmt_slow_latin_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 12
+    },
+    {
+      "abas": 2,
+      "events": 24,
+      "id": "idmt_slow_latin_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 3,
+      "events": 42,
+      "id": "idmt_slow_metal_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 0,
+      "events": 19,
+      "id": "idmt_slow_metal_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 6
+    },
+    {
+      "abas": 1,
+      "events": 38,
+      "id": "idmt_slow_metal_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 12
+    },
+    {
+      "abas": 0,
+      "events": 61,
+      "id": "idmt_slow_metal_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 4,
+      "events": 64,
+      "id": "idmt_slow_metal_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 14
+    },
+    {
+      "abas": 3,
+      "events": 76,
+      "id": "idmt_slow_metal_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 6
+    },
+    {
+      "abas": 1,
+      "events": 130,
+      "id": "idmt_slow_metal_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 4,
+      "events": 61,
+      "id": "idmt_slow_metal_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 28
+    },
+    {
+      "abas": 0,
+      "events": 82,
+      "id": "idmt_slow_pop_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 10
+    },
+    {
+      "abas": 1,
+      "events": 50,
+      "id": "idmt_slow_pop_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 10
+    },
+    {
+      "abas": 0,
+      "events": 45,
+      "id": "idmt_slow_pop_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 0,
+      "events": 18,
+      "id": "idmt_slow_pop_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 2,
+      "events": 50,
+      "id": "idmt_slow_pop_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 7,
+      "events": 81,
+      "id": "idmt_slow_pop_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 17
+    },
+    {
+      "abas": 8,
+      "events": 53,
+      "id": "idmt_slow_pop_7",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 33
+    },
+    {
+      "abas": 4,
+      "events": 45,
+      "id": "idmt_slow_pop_8",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 23
+    },
+    {
+      "abas": 6,
+      "events": 16,
+      "id": "idmt_slow_reggae_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 0,
+      "events": 34,
+      "id": "idmt_slow_reggae_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 7
+    },
+    {
+      "abas": 6,
+      "events": 34,
+      "id": "idmt_slow_reggae_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 0,
+      "events": 24,
+      "id": "idmt_slow_reggae_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 8
+    },
+    {
+      "abas": 1,
+      "events": 18,
+      "id": "idmt_slow_rock_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 10
+    },
+    {
+      "abas": 7,
+      "events": 47,
+      "id": "idmt_slow_rock_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 17
+    },
+    {
+      "abas": 7,
+      "events": 17,
+      "id": "idmt_slow_rock_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 3,
+      "events": 44,
+      "id": "idmt_slow_rock_4",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 1,
+      "events": 29,
+      "id": "idmt_slow_rock_5",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 17
+    },
+    {
+      "abas": 19,
+      "events": 188,
+      "id": "idmt_slow_rock_6",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 58
+    },
+    {
+      "abas": 46,
+      "events": 164,
+      "id": "idmt_slow_rock_7",
+      "old_branch_rows": 4,
+      "primary_cases": 2,
+      "runs": 91
+    },
+    {
+      "abas": 16,
+      "events": 138,
+      "id": "idmt_slow_rock_8",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 38
+    },
+    {
+      "abas": 3,
+      "events": 36,
+      "id": "idmt_slow_ska_1",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 4,
+      "events": 38,
+      "id": "idmt_slow_ska_2",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 9
+    },
+    {
+      "abas": 5,
+      "events": 40,
+      "id": "idmt_slow_ska_3",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 2,
+      "events": 37,
+      "id": "idmt_slow_ska_4",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 13
+    },
+    {
+      "abas": 6,
+      "events": 52,
+      "id": "recording_1001_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 6,
+      "events": 50,
+      "id": "recording_1001_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 13,
+      "events": 144,
+      "id": "recording_1002_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 29
+    },
+    {
+      "abas": 13,
+      "events": 128,
+      "id": "recording_1002_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 29
+    },
+    {
+      "abas": 0,
+      "events": 64,
+      "id": "recording_1003_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 0,
+      "events": 60,
+      "id": "recording_1003_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 11
+    },
+    {
+      "abas": 0,
+      "events": 69,
+      "id": "recording_1004_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 0,
+      "events": 89,
+      "id": "recording_1004_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 6,
+      "events": 120,
+      "id": "recording_1005_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 6,
+      "events": 124,
+      "id": "recording_1005_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 0,
+      "events": 212,
+      "id": "recording_1006_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 0,
+      "events": 203,
+      "id": "recording_1006_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 0,
+      "events": 187,
+      "id": "recording_1007_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 0,
+      "events": 178,
+      "id": "recording_1007_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 2,
+      "events": 291,
+      "id": "recording_1008_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 31
+    },
+    {
+      "abas": 2,
+      "events": 301,
+      "id": "recording_1008_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 27
+    },
+    {
+      "abas": 10,
+      "events": 201,
+      "id": "recording_1010_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 10,
+      "events": 198,
+      "id": "recording_1010_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 0,
+      "events": 204,
+      "id": "recording_1011_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 0,
+      "events": 199,
+      "id": "recording_1011_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 13,
+      "events": 209,
+      "id": "recording_1012_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 27
+    },
+    {
+      "abas": 13,
+      "events": 209,
+      "id": "recording_1012_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 27
+    },
+    {
+      "abas": 5,
+      "events": 73,
+      "id": "recording_1013_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 5,
+      "events": 73,
+      "id": "recording_1013_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 10,
+      "events": 121,
+      "id": "recording_1014_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 10,
+      "events": 122,
+      "id": "recording_1014_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 14,
+      "events": 183,
+      "id": "recording_1015_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 29
+    },
+    {
+      "abas": 14,
+      "events": 170,
+      "id": "recording_1015_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 29
+    },
+    {
+      "abas": 0,
+      "events": 64,
+      "id": "recording_1016_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 0,
+      "events": 65,
+      "id": "recording_1016_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 12,
+      "events": 170,
+      "id": "recording_1017_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 32
+    },
+    {
+      "abas": 13,
+      "events": 169,
+      "id": "recording_1017_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 29
+    },
+    {
+      "abas": 10,
+      "events": 142,
+      "id": "recording_1018_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 10,
+      "events": 141,
+      "id": "recording_1018_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 11,
+      "events": 125,
+      "id": "recording_1019_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 11,
+      "events": 130,
+      "id": "recording_1019_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 108,
+      "id": "recording_1020_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 0,
+      "events": 105,
+      "id": "recording_1020_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 0,
+      "events": 198,
+      "id": "recording_1021_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 163,
+      "id": "recording_1021_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 110,
+      "id": "recording_1023_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 0,
+      "events": 107,
+      "id": "recording_1023_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 9,
+      "events": 201,
+      "id": "recording_1024_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 9,
+      "events": 201,
+      "id": "recording_1024_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 4,
+      "events": 194,
+      "id": "recording_1025_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 32
+    },
+    {
+      "abas": 0,
+      "events": 184,
+      "id": "recording_1025_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 26
+    },
+    {
+      "abas": 5,
+      "events": 54,
+      "id": "recording_1026_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 5,
+      "events": 55,
+      "id": "recording_1026_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 2,
+      "events": 269,
+      "id": "recording_1027_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 28
+    },
+    {
+      "abas": 0,
+      "events": 268,
+      "id": "recording_1027_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 254,
+      "id": "recording_1028_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 248,
+      "id": "recording_1028_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 106,
+      "id": "recording_2001_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 27
+    },
+    {
+      "abas": 0,
+      "events": 105,
+      "id": "recording_2001_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 27
+    },
+    {
+      "abas": 11,
+      "events": 97,
+      "id": "recording_2002_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 11,
+      "events": 97,
+      "id": "recording_2002_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 26
+    },
+    {
+      "abas": 11,
+      "events": 97,
+      "id": "recording_2003_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 11,
+      "events": 98,
+      "id": "recording_2003_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 7,
+      "events": 57,
+      "id": "recording_2004_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 15
+    },
+    {
+      "abas": 7,
+      "events": 57,
+      "id": "recording_2004_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 15
+    },
+    {
+      "abas": 5,
+      "events": 126,
+      "id": "recording_2005_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 5,
+      "events": 125,
+      "id": "recording_2005_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 10,
+      "events": 159,
+      "id": "recording_2006_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 10,
+      "events": 162,
+      "id": "recording_2006_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 0,
+      "events": 181,
+      "id": "recording_2007_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 0,
+      "events": 181,
+      "id": "recording_2007_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 0,
+      "events": 289,
+      "id": "recording_2008_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 298,
+      "id": "recording_2008_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 170,
+      "id": "recording_2009_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 0,
+      "events": 170,
+      "id": "recording_2009_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 9,
+      "events": 210,
+      "id": "recording_2010_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 9,
+      "events": 210,
+      "id": "recording_2010_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 0,
+      "events": 141,
+      "id": "recording_2011_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 15
+    },
+    {
+      "abas": 0,
+      "events": 144,
+      "id": "recording_2011_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 11,
+      "events": 193,
+      "id": "recording_2012_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 11,
+      "events": 194,
+      "id": "recording_2012_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 10,
+      "events": 121,
+      "id": "recording_2013_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 10,
+      "events": 121,
+      "id": "recording_2013_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 0,
+      "events": 73,
+      "id": "recording_2014_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 0,
+      "events": 72,
+      "id": "recording_2014_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 10,
+      "events": 121,
+      "id": "recording_2015_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 10,
+      "events": 120,
+      "id": "recording_2015_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 12,
+      "events": 122,
+      "id": "recording_2016_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 12,
+      "events": 122,
+      "id": "recording_2016_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 6,
+      "events": 73,
+      "id": "recording_2017_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 6,
+      "events": 74,
+      "id": "recording_2017_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 12,
+      "events": 169,
+      "id": "recording_2018_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 12,
+      "events": 169,
+      "id": "recording_2018_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 61,
+      "id": "recording_2019_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 0,
+      "events": 61,
+      "id": "recording_2019_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 0,
+      "events": 98,
+      "id": "recording_2020_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 0,
+      "events": 100,
+      "id": "recording_2020_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 9,
+      "events": 161,
+      "id": "recording_2021_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 9,
+      "events": 161,
+      "id": "recording_2021_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 0,
+      "events": 148,
+      "id": "recording_2022_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 0,
+      "events": 145,
+      "id": "recording_2022_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 9,
+      "events": 161,
+      "id": "recording_2023_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 9,
+      "events": 161,
+      "id": "recording_2023_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 22
+    },
+    {
+      "abas": 6,
+      "events": 122,
+      "id": "recording_2024_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 6,
+      "events": 122,
+      "id": "recording_2024_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 9,
+      "events": 141,
+      "id": "recording_2025_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 9,
+      "events": 143,
+      "id": "recording_2025_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 0,
+      "events": 91,
+      "id": "recording_2026_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 10
+    },
+    {
+      "abas": 0,
+      "events": 103,
+      "id": "recording_2026_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 10
+    },
+    {
+      "abas": 0,
+      "events": 265,
+      "id": "recording_2027_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 265,
+      "id": "recording_2027_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 11,
+      "events": 243,
+      "id": "recording_2028_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 11,
+      "events": 243,
+      "id": "recording_2028_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 82,
+      "id": "recording_4001_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 0,
+      "events": 80,
+      "id": "recording_4001_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 0,
+      "events": 84,
+      "id": "recording_4002_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 0,
+      "events": 84,
+      "id": "recording_4002_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 9,
+      "events": 80,
+      "id": "recording_4003_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 9,
+      "events": 80,
+      "id": "recording_4003_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 7,
+      "events": 64,
+      "id": "recording_4004_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 7,
+      "events": 64,
+      "id": "recording_4004_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 14,
+      "events": 171,
+      "id": "recording_4005_line",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 26
+    },
+    {
+      "abas": 17,
+      "events": 171,
+      "id": "recording_4005_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 28
+    },
+    {
+      "abas": 0,
+      "events": 145,
+      "id": "recording_4006_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 0,
+      "events": 145,
+      "id": "recording_4006_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 18
+    },
+    {
+      "abas": 0,
+      "events": 163,
+      "id": "recording_4007_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 0,
+      "events": 163,
+      "id": "recording_4007_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 5,
+      "events": 144,
+      "id": "recording_4008_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 5,
+      "events": 144,
+      "id": "recording_4008_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 10,
+      "events": 261,
+      "id": "recording_4009_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 10,
+      "events": 261,
+      "id": "recording_4009_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 9,
+      "events": 201,
+      "id": "recording_4010_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 9,
+      "events": 201,
+      "id": "recording_4010_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 21
+    },
+    {
+      "abas": 0,
+      "events": 241,
+      "id": "recording_4011_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 1
+    },
+    {
+      "abas": 0,
+      "events": 243,
+      "id": "recording_4011_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 1
+    },
+    {
+      "abas": 0,
+      "events": 145,
+      "id": "recording_4012_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 0,
+      "events": 145,
+      "id": "recording_4012_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 13,
+      "events": 146,
+      "id": "recording_4013_line",
+      "old_branch_rows": 8,
+      "primary_cases": 4,
+      "runs": 29
+    },
+    {
+      "abas": 20,
+      "events": 145,
+      "id": "recording_4013_phone",
+      "old_branch_rows": 8,
+      "primary_cases": 4,
+      "runs": 36
+    },
+    {
+      "abas": 0,
+      "events": 109,
+      "id": "recording_4014_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 0,
+      "events": 111,
+      "id": "recording_4014_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 0,
+      "events": 97,
+      "id": "recording_4015_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 17
+    },
+    {
+      "abas": 0,
+      "events": 97,
+      "id": "recording_4015_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 17
+    },
+    {
+      "abas": 0,
+      "events": 127,
+      "id": "recording_4016_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 127,
+      "id": "recording_4016_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 9,
+      "events": 116,
+      "id": "recording_4017_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 9,
+      "events": 115,
+      "id": "recording_4017_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 20
+    },
+    {
+      "abas": 6,
+      "events": 107,
+      "id": "recording_4018_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 11,
+      "events": 106,
+      "id": "recording_4018_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 0,
+      "events": 62,
+      "id": "recording_4019_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 0,
+      "events": 62,
+      "id": "recording_4019_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 0,
+      "events": 92,
+      "id": "recording_4020_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 0,
+      "events": 96,
+      "id": "recording_4020_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 19
+    },
+    {
+      "abas": 5,
+      "events": 97,
+      "id": "recording_4021_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 5,
+      "events": 97,
+      "id": "recording_4021_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 12,
+      "events": 289,
+      "id": "recording_4022_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 12,
+      "events": 289,
+      "id": "recording_4022_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 193,
+      "id": "recording_4023_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 0,
+      "events": 194,
+      "id": "recording_4023_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 25
+    },
+    {
+      "abas": 5,
+      "events": 126,
+      "id": "recording_4024_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 5,
+      "events": 132,
+      "id": "recording_4024_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 13
+    },
+    {
+      "abas": 6,
+      "events": 147,
+      "id": "recording_4025_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 24
+    },
+    {
+      "abas": 12,
+      "events": 149,
+      "id": "recording_4025_phone",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 28
+    },
+    {
+      "abas": 11,
+      "events": 133,
+      "id": "recording_4027_line",
+      "old_branch_rows": 6,
+      "primary_cases": 3,
+      "runs": 13
+    },
+    {
+      "abas": 9,
+      "events": 133,
+      "id": "recording_4027_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 14
+    },
+    {
+      "abas": 14,
+      "events": 121,
+      "id": "recording_4028_line",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 16
+    },
+    {
+      "abas": 10,
+      "events": 122,
+      "id": "recording_4028_phone",
+      "old_branch_rows": 0,
+      "primary_cases": 0,
+      "runs": 15
+    },
+    {
+      "abas": 1,
+      "events": 7,
+      "id": "fender_A2_major_10__ABA__m50__every_0.5",
+      "old_branch_rows": 2,
+      "primary_cases": 1,
+      "runs": 3
+    }
+  ],
+  "scope": "Reconstructed unique runs, roles, full-score rankings/ties, context categories and every reference partition and table. Verified all old isolated branches, metrics and individual match traces using the inherited central matcher and normalization. Original geometry is inherited from the already audited n16 observations. No new recognizer, veto, acoustic extraction or neural inference.",
+  "stage_wall_seconds_sum": 18.419999999999998,
+  "status": "passed",
+  "storage": {
+    "bytes": 559687444,
+    "scope": "Apparent observation/annotation artifact bytes; excludes prior inputs, source snapshots, logs, completion markers and audit outputs.",
+    "stages": {
+      "annotations": {
+        "bytes": 467191415,
+        "files": 420
+      },
+      "observations": {
+        "bytes": 92496029,
+        "files": 419
+      }
+    }
+  }
+}

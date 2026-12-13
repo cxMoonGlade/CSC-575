@@ -1,0 +1,45 @@
+{
+  "actual_data_read": false,
+  "optimizer_options": {
+    "ftol": 0.0,
+    "gtol": 1e-06,
+    "maxiter": 1000
+  },
+  "recipe": {
+    "N": 38567,
+    "backend": "torch float64 CUDA, final independent NumPy gradient gate 1e-6",
+    "cell_seconds": "1 + (j%5)/5",
+    "classes": 24,
+    "draw_order": [
+      "X = rng.standard_normal((N,d))",
+      "teacher = rng.standard_normal((d,C))/sqrt(d)"
+    ],
+    "dtype": "float64",
+    "failure_policy": "Save the first failure and stop; no changed recipe, restart or alternate solver",
+    "feature_dimension": 780,
+    "generator": "numpy.random.default_rng (PCG64)",
+    "group_assignment": "synthetic:{j%145:03d}, retaining all generated rows",
+    "groups": 145,
+    "input_distribution": "Original equal-group duration weighting, including all generated input rows",
+    "optimizer": "One R2 L-BFGS-B fit from zeros; ftol=0, gtol=1e-8, maxiter=1000",
+    "schema": "cell_identity_r2_fixed_synthetic_fit_v1",
+    "scope_limit": "Synthetic numerical validation only; not real-data fit, model-performance evidence or a guarantee for 870 LOGO fits",
+    "seed": 20261208,
+    "target_seconds": "cell_seconds[:,None] * softmax(teacher_logits, axis=1)",
+    "teacher_logits": "X @ teacher, with no bias",
+    "training_scope": "One full-size fit on all 145 synthetic groups; no held-out evaluation",
+    "whitening": "Unchanged R1 group covariance, retained-eigenvalue rule and training transform"
+  },
+  "recipe_role": "Exact R2 data construction reused; optimizer metadata is superseded only by R3 OPTIONS.",
+  "sources": {
+    "docs/research/whole_change_2026-12-08/cell_identity_head.py": "bc2719e829d31e3fdb38e9a97703a7aa1e2c8149cdfa283622b26ffdedd03c4c",
+    "docs/research/whole_change_2026-12-08/cell_identity_head_r2.py": "ce9111cdd20fafd6584ec67b5f3a7c605ad9145c2f25bfbc13b9082cdc0d80ab",
+    "docs/research/whole_change_2026-12-08/cell_identity_head_r2_synthetic_fit.py": "bcb12f948d16756b4df5d5b89a400d0d2b5b01fef3f0fca1b0154acb8c906801",
+    "docs/research/whole_change_2026-12-08/cell_identity_head_r2_synthetic_recipe.json": "01f170e13440e473f1baf19fc99382099bf6d5f7ad3724847ee72bd6d35d6d9b",
+    "docs/research/whole_change_2026-12-08/cell_identity_head_r3.py": "8c13efdbc1def5073e53045005660eb4c0938b32d424577409f6ac1bcd917f8a",
+    "docs/research/whole_change_2026-12-08/cell_identity_head_r3_synthetic_fit.py": "b3359b8809321ffab878b3ea274bc4a04800e45d12a0a10b9991d7d72eaaebd8",
+    "results/whole_change/cell_identity_r2_synthetic_fit/generated_inputs.json": "23e913848042d19d5ed3a8e9f0a104ce3a84d487b9d69c8c2c381a200d810d05",
+    "tests/test_cell_identity_head_r3.py": "f712c7f7741ecad3bb42e217c30460fa05c5fa67e259d495e46265f82eef3f97"
+  },
+  "status": "started"
+}

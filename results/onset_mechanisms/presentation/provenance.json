@@ -1,0 +1,590 @@
+{
+  "generator_sha256": "0e5afaca42fd0998e631e4b035df34b6694f32b1d4badc89685218d4bf410f22",
+  "sources": {
+    "/home/cx/Documents/csc475/Proj/chordrec/onset_presentation.py": "0e5afaca42fd0998e631e4b035df34b6694f32b1d4badc89685218d4bf410f22",
+    "/home/cx/Documents/csc475/Proj/chordrec/strum_presentation.py": "6f73c332d35b8c9a3b58ad1020137859252749c5ade743e2f6b124adca34b3e7",
+    "/home/cx/Documents/csc475/Proj/chordrec/diagnostic_player.py": "8362ce2a4bfe109de7afd570c04b900268a93ec5f9f695782d8b2cd38e167496",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_gst/manifest.json": "e0d1d5bd6c8391751061785296740c88924fa6053b36f6715be210eac731057a",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/summary.csv": "ae87291486b4adf3ca1f84bf6a1d52478d588be84794aa18847d9fbf4d018197",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/per_recording.json": "1817c637c4c7ccf842e143ca4ab066e1cab42e4b2d49b2a46407b32348c69a8e",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/boundary_moves.json": "45dfe0e027e04de066ec6ef968f5ebd674e49db91c9853a78bda6681181fa185",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4014_phone/reference.csv": "11b4f59f22588f7f1f82fc62b2cd471e40d040eb66a88701a3887d9f6270c221",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4014_phone/frame_viterbi.csv": "3ed8fba8c6fc0f6a55864d81d3ad843aa513b4df5018eaeb5becce892e73d058",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4014_phone/constant_shift.csv": "43cf54f2865ebebe9a7b264b4d69ccc6ca82b3d90fb4e95952c82c381b6feb0a",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4014_phone/snap_simple.csv": "5bb7659578389c45e968fc07ac10add893ad3b6ee51f4cf1310daf3d3ba847c1",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4014_phone/snap_learned.csv": "7bb1062b1902c3bb7e83b80e823cba9c511043851e727bd2eba243f614690a83",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4014_phone/simple_midpoint_shared.csv": "6f10f795844735d6d05267f07792dbd8a0e65449ac9c19b5e1bd326104a96883",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4014_phone/simple_mean_shared.csv": "eb9e9235bc6c576fb756c0fe4d6783cbb1c9ee645dd8f060db153124fc541710",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4014_phone/simple_normalized_shared.csv": "eb9e9235bc6c576fb756c0fe4d6783cbb1c9ee645dd8f060db153124fc541710",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4014_phone/learned_normalized_shared.csv": "b9f7ae00dda9886e4104307ecceb3c225c51c1b4ab691c3af8147f3431500d9b",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2009_phone/reference.csv": "a59746dde88890e74d91fb94975e91d614d1603355aa422d0e548fc6afb84971",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2009_phone/frame_viterbi.csv": "db59f49d3b247e701b5a809a704b35bc0c0042a0a8ffb506d3b45814f98a5655",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2009_phone/constant_shift.csv": "4f8eed29dfadf9243e46515e6007fb41ff4e3fc933bf8388313014cebbe1e781",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2009_phone/snap_simple.csv": "fe5475657c1f25fd8b9a7de16b3883308d977d113f6a50d1ec53543196c85338",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2009_phone/snap_learned.csv": "d858d0b3c2c079c2325a875625eab021dc4e4b5d6e46488cfa88edf2814d8f2d",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2009_phone/simple_midpoint_shared.csv": "5daf462f87da1432b2a687410d8ebc321bfc47f72e2bd9e2bbcc7f4503079df2",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2009_phone/simple_mean_shared.csv": "5daf462f87da1432b2a687410d8ebc321bfc47f72e2bd9e2bbcc7f4503079df2",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2009_phone/simple_normalized_shared.csv": "5daf462f87da1432b2a687410d8ebc321bfc47f72e2bd9e2bbcc7f4503079df2",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2009_phone/learned_normalized_shared.csv": "066b444eaf316e3e1d27de94cfe61afd4ea6962ffdf19d7b88375c885ad71ce1",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4023_phone/reference.csv": "53eea444b35c04e729997d8cbf2da2ef1dc5b8228f14db3df7f0109d7b7ad4f3",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4023_phone/frame_viterbi.csv": "2f543e5ee9ec5894e5f6d6b9e0ffb8d888e6bf80fa309bb2f0d766815fbdafcc",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4023_phone/constant_shift.csv": "0080fdf748e732fd18414d63aaee8eea5f57ae9fa3e0a950752ca787decabef9",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4023_phone/snap_simple.csv": "c20dfe1b67351b27c52d371333454e782c9fbf888141b3c731fbaa3eae066cda",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4023_phone/snap_learned.csv": "4a5f0bc3d96302a1163be97a69aba9e61eb27e8bc15eeec46cb6ac9a52422a14",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4023_phone/simple_midpoint_shared.csv": "5fda29bcda934b2bad016fab0a76d4eb0577a41f7b6eff922d88b93e811dfd98",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4023_phone/simple_mean_shared.csv": "836dbd45abef8f375949c5ad8440d5bf927b6644424b83b269fe135d4cd6d456",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4023_phone/simple_normalized_shared.csv": "836dbd45abef8f375949c5ad8440d5bf927b6644424b83b269fe135d4cd6d456",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4023_phone/learned_normalized_shared.csv": "bf45fcb0e7c75d426debce9639ce6424c8aeea06c269effc00afe10ab18a0c86",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4001_phone/reference.csv": "997fffe7a4d7d966b0b57af7a1296374d7a72c443fe1e32ab6ebcaf390a522ed",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4001_phone/frame_viterbi.csv": "6a3a821dde115a27629df428c1e7c291a39b06c817761567106f23f13853a70d",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4001_phone/constant_shift.csv": "a4fe2232d50b26b75329a77dc449565112552035592e710ee11458fc66604851",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4001_phone/snap_simple.csv": "8434b5fe2da783639eb2fba3ca57994c04b5f94f8cce9b4089c6d1ec188d2130",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4001_phone/snap_learned.csv": "abd004ee1fc0384830a071a743434dcb0dc8f71395a5d8ed7f37c1dea4bcc361",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4001_phone/simple_midpoint_shared.csv": "01bf76af19ee6a8ff5a21a82cf2fd6f21070d118fae61bf3fb7454a81502b2f2",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4001_phone/simple_mean_shared.csv": "20e8fd8889a6e59d6a253672c599cf13143c21ec9545c40e38c66d758f5036f5",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4001_phone/simple_normalized_shared.csv": "20e8fd8889a6e59d6a253672c599cf13143c21ec9545c40e38c66d758f5036f5",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_4001_phone/learned_normalized_shared.csv": "efd3be219ffcb3a81795b42d7cdbd3b1b1c17f3f01cab5e942fa58ba5ce1e108",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2007_phone/reference.csv": "7b44466937a7144d8e94b5b672e3cf96575825a65558d2192fae991d5387d0af",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2007_phone/frame_viterbi.csv": "2f5ebf8758085a6c9800b70011da9c3e29715e3b8d015befca4607007bfd91fd",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2007_phone/constant_shift.csv": "81bb09e22f48fc054f1b70a12f8bb58db53635d76a6e276c71c4bb9a1d2d0c9a",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2007_phone/snap_simple.csv": "3c4a8dbeb75e5aaa4346b6f1f3dc40996d7da0cd829e2759e046aa123c0e7d0a",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2007_phone/snap_learned.csv": "467ecf53c03a00b8ce3959e7c97c79ff5de69cf82677e181aeb245c5723d4a94",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2007_phone/simple_midpoint_shared.csv": "363730854539cf655c7034e96fd36da4a8bcd472f87549502a1e2af97ecf26cb",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2007_phone/simple_mean_shared.csv": "c6da91ab194cfa447e691a06716e79a58ee1111853e318f422d121218b334bc5",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2007_phone/simple_normalized_shared.csv": "c6da91ab194cfa447e691a06716e79a58ee1111853e318f422d121218b334bc5",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/development/predictions/recording_2007_phone/learned_normalized_shared.csv": "36891315b2000dfd7a43be592a07d09b2fa241517f1a6eac6a753016d8823b19",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_gst/audio/recording_4014_phone.wav": "f29660c0fad75f64f5aa577c72c05841fc83a73d104c5e93d077301306213a9a",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_gst/audio/recording_2009_phone.wav": "c6c1998fe253af5ab791f9e725853c9ca4e53f58dafb6a5b0ff2b4966d1c31b6",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_gst/audio/recording_4023_phone.wav": "f8e5818453b332f13bc877a279d2d7b3e04ff3b1b88ce34ee773cd9b467745f0",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_gst/audio/recording_4001_phone.wav": "29a15426340b3f9f7ec13cda037e2335016d15997ecf3da825d987ed2b1405f0",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_gst/audio/recording_2007_phone.wav": "d1bfe7fcaac2e21c746cc394a82ad14882aff17fcb2eef7400e8887abead9cb5",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_onset_mechanisms/manifest.json": "6ac6d6c80f842fae88ff673166c82724128c5db4a2fd388d0b04b1ef75c32ed2",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/summary.csv": "dd8bf0a33fe3419876b382f9179e0238ae7060f73f5a13bed33fa37bd5c5cfcf",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/per_recording.json": "d227ea815058168d29f15e601ea88ccee3fe2401e13612ad31c51ada6e4347ba",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/boundary_moves.json": "5ae3b84b5f55ebf5fc201d24e462cb5b262c1095b8c1101cbbf56eb7ddfb9be6",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_phone/reference.csv": "83837d148fec665ee53983793365c33594d6025e97533e0e28424247b16fc0d6",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_phone/frame_viterbi.csv": "8f713968f2b73381686a3b3585fd356896f2a21972e9192b30ea913b4f3cb565",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_phone/constant_shift.csv": "ab648314b98da3dca0fd3c6e4285e24fed87ec443e0f2966bb80dd78815fb47f",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_phone/snap_simple.csv": "38453fb0f411a2523b87d6d80b71eb161c6e122c100b188c7e688b580e2ae0c1",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_phone/snap_learned.csv": "37f422e2809a3ed75c8d00dac902a75f22a7c90bd5aa802e851ab299990239bf",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_phone/simple_midpoint_shared.csv": "103cd22495fd1a59eb74f591fcc3df43e3eec314c49d1f8de3bc3203c55c0b64",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_phone/simple_mean_shared.csv": "8f3f747481d71228e1b2d37c15c3d6e9eb039205a745a215f205d3a9fec00ea3",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_phone/simple_normalized_shared.csv": "8f3f747481d71228e1b2d37c15c3d6e9eb039205a745a215f205d3a9fec00ea3",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_phone/learned_normalized_shared.csv": "3b49c7a60ac5b23a011493c7d66825957098c09585d5102cc4daf0101bf63b3f",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1001_line/reference.csv": "5635e0dac87dd2ae9c3d692fa2d4d62dbe99512bf1cefe752ed58f883e1edeae",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1001_line/frame_viterbi.csv": "388266578602c06941fc593af2594614d1db8bbb4bfef7e23233ef5887d7a45b",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1001_line/constant_shift.csv": "f4b63bfbd59616d9c4a021479a188d7f802e5ec1bc532c5ca3cf9b67a7a99ade",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1001_line/snap_simple.csv": "444ccb8fb64edc499cd9e608fae3e76c6064aa7beacd3d243a29672638a94162",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1001_line/snap_learned.csv": "b17ad1c46b48416bf9d280f442a3a4a165dfd6c821384fb814f3ae43b8b97fa5",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1001_line/simple_midpoint_shared.csv": "495941561a7ce4593424d3a83e431e6324ad2a7ee015fdd0ccb00d299e51a916",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1001_line/simple_mean_shared.csv": "495941561a7ce4593424d3a83e431e6324ad2a7ee015fdd0ccb00d299e51a916",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1001_line/simple_normalized_shared.csv": "495941561a7ce4593424d3a83e431e6324ad2a7ee015fdd0ccb00d299e51a916",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1001_line/learned_normalized_shared.csv": "a20e53670761acbca902ebad2e00a81000f6ae5de25f38c53a63c0bc8fc36e9b",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_line/reference.csv": "83837d148fec665ee53983793365c33594d6025e97533e0e28424247b16fc0d6",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_line/frame_viterbi.csv": "351de29027ef804f3583381bda7791bab151b705365eb237a43ff1ba5451bf49",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_line/constant_shift.csv": "3ab72b5e7c499565b6b1d93ffe230540cc9304151b4bea4b2d9bb8ddde37636b",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_line/snap_simple.csv": "0c0436fba4b2aea58de181d9300228a3fca8bb692e1ed49d10a2a1371ce8af9a",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_line/snap_learned.csv": "9d982b523de976d538f05b596509240995fad233f6fd77b1b701b7b599320bb1",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_line/simple_midpoint_shared.csv": "30303cf34b340a94a93c771d6d40795a2529cac97db7837b79419f7f18bd6602",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_line/simple_mean_shared.csv": "30303cf34b340a94a93c771d6d40795a2529cac97db7837b79419f7f18bd6602",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_line/simple_normalized_shared.csv": "30303cf34b340a94a93c771d6d40795a2529cac97db7837b79419f7f18bd6602",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_1004_line/learned_normalized_shared.csv": "b9f41d17d9fffd79bf6206504a656fe4b1ed115add355aaf9aa1c259af292167",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_2018_phone/reference.csv": "d872d0311496e8d57fa582f3854413e35fe391a716301a5bc28eab070781b5ca",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_2018_phone/frame_viterbi.csv": "1f8f2a045eee624b032bf7d53092057b62089cef16c90d4538038d91eb10532e",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_2018_phone/constant_shift.csv": "3d3053a1841abc45bf556d5348f64ccac32992f33662822abcd8a5405d297f67",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_2018_phone/snap_simple.csv": "0cdee01936ec7acdeeca902a3439310639f22f20a368722e640dd0ddba83995a",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_2018_phone/snap_learned.csv": "a51833df4d4d60d751da157f8918afbd0b0c86a8b39814a8d5b52894d71fc236",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_2018_phone/simple_midpoint_shared.csv": "2e854fa9896db24187ab6607609a6e122f669febaf1b2e54db5785bc77864dc4",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_2018_phone/simple_mean_shared.csv": "87349b927887c352cbd372e3447182017c7b933c39c36cc9350269eec1b56235",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_2018_phone/simple_normalized_shared.csv": "87349b927887c352cbd372e3447182017c7b933c39c36cc9350269eec1b56235",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_2018_phone/learned_normalized_shared.csv": "f8a5e0aac499b172ec374b0b5e754a8fa58d117b8066bc22a5d287d3b7f1e292",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_4025_line/reference.csv": "33def9233c85f958c3eaa14e004233447872c440155af98b9646772f372369c4",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_4025_line/frame_viterbi.csv": "1b4bde0c4ef344b5b3232d093024a5c3256fc7260000550b5c43d693a245edad",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_4025_line/constant_shift.csv": "db1cf75e33202bed58c10c299715801a02b9043aa741ea4615bdd6f38eca6601",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_4025_line/snap_simple.csv": "a8edfa3b1204fb9dd821aa09576218f143af21540c02bfc66393eaed387af888",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_4025_line/snap_learned.csv": "3387f42d8ef42dc39d384337c9d243a70b7dda6d5615c275efbbaafb19af7c2e",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_4025_line/simple_midpoint_shared.csv": "23466f0a1ef241728e037d7000e27e317c1957c2b1351dc6e8f0c74a51c082b9",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_4025_line/simple_mean_shared.csv": "2c38079bd27893a23d485b293b7a8cb7d9d30b38e35557a36e8843208d5ba972",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_4025_line/simple_normalized_shared.csv": "2c38079bd27893a23d485b293b7a8cb7d9d30b38e35557a36e8843208d5ba972",
+    "/home/cx/Documents/csc475/Proj/results/onset_mechanisms/confirmation/predictions/recording_4025_line/learned_normalized_shared.csv": "be92ab25efb08c8c93f77adfd4dfd73e1024e57d44f4beca1a2226a447c96241",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_onset_mechanisms/audio/recording_1004_phone.wav": "f4a816ccd925df90c85e77f96c1144c860d07273359c6afcfaed57521c329090",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_onset_mechanisms/audio/recording_1001_line.wav": "05beb53584986302e6907f946ce296d44389749928ef3ac03f14e7c7e808dd29",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_onset_mechanisms/audio/recording_1004_line.wav": "da886d12203bf140e776d7721c6dfbcc1ba7c4b6e4ad6e7110a0b1f6712a971c",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_onset_mechanisms/audio/recording_2018_phone.wav": "1480857a37a11aedd8d00f77d7d5564121d08c3b698ffbbf44803c81768bf71e",
+    "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_onset_mechanisms/audio/recording_4025_line.wav": "6130a0daf3c40c563feaf61e7e26a8229e394ed69471b12d1301eeb4c16b3939"
+  },
+  "selection": {
+    "development": [
+      {
+        "recording": "recording_4014",
+        "channel": "phone",
+        "id": "recording_4014_phone",
+        "baseline": "frame_viterbi",
+        "candidate": "snap_simple",
+        "delta_accuracy": 0.013996554694229668,
+        "selection": "Largest gain",
+        "family": "boundary",
+        "focus": [
+          34.596326530612245,
+          42.596326530612245
+        ],
+        "disagreement_seconds": 0.290249433106581
+      },
+      {
+        "recording": "recording_2009",
+        "channel": "phone",
+        "id": "recording_2009_phone",
+        "baseline": "frame_viterbi",
+        "candidate": "snap_simple",
+        "delta_accuracy": 0.0052315589000372364,
+        "selection": "Near median",
+        "family": "boundary",
+        "focus": [
+          36.02401360544218,
+          44.02401360544218
+        ],
+        "disagreement_seconds": 0.2089795918367372
+      },
+      {
+        "recording": "recording_4023",
+        "channel": "phone",
+        "id": "recording_4023_phone",
+        "baseline": "frame_viterbi",
+        "candidate": "snap_simple",
+        "delta_accuracy": -0.012091597865485193,
+        "selection": "Smallest gain",
+        "family": "boundary",
+        "focus": [
+          7.002063492063494,
+          15.002063492063494
+        ],
+        "disagreement_seconds": 0.27863945578231153
+      },
+      {
+        "recording": "recording_4001",
+        "channel": "phone",
+        "id": "recording_4001_phone",
+        "baseline": "simple_midpoint_shared",
+        "candidate": "simple_mean_shared",
+        "delta_accuracy": 0.03980786219081278,
+        "selection": "Largest gain",
+        "family": "aggregation",
+        "focus": [
+          37.57868480725624,
+          45.57868480725624
+        ],
+        "disagreement_seconds": 2.73995464852608
+      },
+      {
+        "recording": "recording_2009",
+        "channel": "phone",
+        "id": "recording_2009_phone",
+        "baseline": "simple_midpoint_shared",
+        "candidate": "simple_mean_shared",
+        "delta_accuracy": 0.0,
+        "selection": "Near median",
+        "family": "aggregation",
+        "focus": [
+          0.5240136054421769,
+          8.524013605442176
+        ],
+        "disagreement_seconds": 0.0
+      },
+      {
+        "recording": "recording_2007",
+        "channel": "phone",
+        "id": "recording_2007_phone",
+        "baseline": "simple_midpoint_shared",
+        "candidate": "simple_mean_shared",
+        "delta_accuracy": -0.01135806837979092,
+        "selection": "Smallest gain",
+        "family": "aggregation",
+        "focus": [
+          52.51741496598639,
+          60.51741496598639
+        ],
+        "disagreement_seconds": 0.4009523809523756
+      }
+    ],
+    "confirmation": [
+      {
+        "recording": "recording_1004",
+        "channel": "phone",
+        "id": "recording_1004_phone",
+        "baseline": "frame_viterbi",
+        "candidate": "snap_simple",
+        "delta_accuracy": 0.020786115490737278,
+        "selection": "Largest gain",
+        "family": "boundary",
+        "focus": [
+          31.978367346938775,
+          39.978367346938775
+        ],
+        "disagreement_seconds": 0.35990929705215535
+      },
+      {
+        "recording": "recording_1001",
+        "channel": "line",
+        "id": "recording_1001_line",
+        "baseline": "frame_viterbi",
+        "candidate": "snap_simple",
+        "delta_accuracy": 0.003560703156413214,
+        "selection": "Near median",
+        "family": "boundary",
+        "focus": [
+          2.4511111111111115,
+          10.45111111111111
+        ],
+        "disagreement_seconds": 0.16253968253968232
+      },
+      {
+        "recording": "recording_1004",
+        "channel": "line",
+        "id": "recording_1004_line",
+        "baseline": "frame_viterbi",
+        "candidate": "snap_simple",
+        "delta_accuracy": -0.008388352384706144,
+        "selection": "Smallest gain",
+        "family": "boundary",
+        "focus": [
+          19.478367346938775,
+          27.478367346938775
+        ],
+        "disagreement_seconds": 0.33668934240363413
+      },
+      {
+        "recording": "recording_2018",
+        "channel": "phone",
+        "id": "recording_2018_phone",
+        "baseline": "simple_midpoint_shared",
+        "candidate": "simple_mean_shared",
+        "delta_accuracy": 0.004606041163445984,
+        "selection": "Largest gain",
+        "family": "aggregation",
+        "focus": [
+          33.527573696145126,
+          41.527573696145126
+        ],
+        "disagreement_seconds": 0.3250793650793682
+      },
+      {
+        "recording": "recording_4025",
+        "channel": "line",
+        "id": "recording_4025_line",
+        "baseline": "simple_midpoint_shared",
+        "candidate": "simple_mean_shared",
+        "delta_accuracy": -0.0002704268735476689,
+        "selection": "Near median",
+        "family": "aggregation",
+        "focus": [
+          47.04106575963719,
+          55.04106575963719
+        ],
+        "disagreement_seconds": 0.13931972789115576
+      },
+      {
+        "recording": "recording_1004",
+        "channel": "phone",
+        "id": "recording_1004_phone",
+        "baseline": "simple_midpoint_shared",
+        "candidate": "simple_mean_shared",
+        "delta_accuracy": -0.01813165155695695,
+        "selection": "Smallest gain",
+        "family": "aggregation",
+        "focus": [
+          25.478367346938775,
+          33.478367346938775
+        ],
+        "disagreement_seconds": 0.27863945578231153
+      }
+    ]
+  },
+  "boundary_plot": {
+    "plotted": [
+      {
+        "metric": "duration_accuracy",
+        "values": {
+          "development": {
+            "frame_viterbi": 0.9398973778416304,
+            "constant_shift": 0.9556918686102998,
+            "snap_simple": 0.9431484355156209,
+            "snap_learned": 0.9508743145171213
+          },
+          "confirmation": {
+            "frame_viterbi": 0.7682721295370324,
+            "constant_shift": 0.7794890655420715,
+            "snap_simple": 0.7714796137745001,
+            "snap_learned": 0.7754104656702698
+          }
+        }
+      },
+      {
+        "metric": "stable_switches_per_minute",
+        "values": {
+          "development": {
+            "frame_viterbi": 8.33168396998759,
+            "constant_shift": 5.391089627639029,
+            "snap_simple": 8.33168396998759,
+            "snap_learned": 5.531117929655627
+          },
+          "confirmation": {
+            "frame_viterbi": 8.632769615000013,
+            "constant_shift": 4.40630949098959,
+            "snap_simple": 8.183146197552096,
+            "snap_learned": 6.4745772112500095
+          }
+        }
+      },
+      {
+        "metric": "change_recall",
+        "values": {
+          "development": {
+            "frame_viterbi": 0.5333333333333333,
+            "constant_shift": 0.6888888888888889,
+            "snap_simple": 0.5333333333333333,
+            "snap_learned": 0.6814814814814815
+          },
+          "confirmation": {
+            "frame_viterbi": 0.45,
+            "constant_shift": 0.5825,
+            "snap_simple": 0.44,
+            "snap_learned": 0.5225
+          }
+        }
+      },
+      {
+        "metric": "common_mae",
+        "values": {
+          "development": {
+            "frame_viterbi": 0.06134841070931352,
+            "constant_shift": 0.03865158929068739,
+            "snap_simple": 0.024639575128296547,
+            "snap_learned": 0.013736564286659588
+          },
+          "confirmation": {
+            "frame_viterbi": 0.05912807131985226,
+            "constant_shift": 0.0408719286801487,
+            "snap_simple": 0.023532134314913782,
+            "snap_learned": 0.011973845953895819
+          }
+        }
+      }
+    ],
+    "common_timing": {
+      "development": {
+        "common_changes": 114,
+        "mae_seconds": {
+          "frame_viterbi": 0.06134841070931352,
+          "constant_shift": 0.03865158929068739,
+          "snap_simple": 0.024639575128296547,
+          "snap_learned": 0.013736564286659588
+        }
+      },
+      "confirmation": {
+        "common_changes": 146,
+        "mae_seconds": {
+          "frame_viterbi": 0.05912807131985226,
+          "constant_shift": 0.0408719286801487,
+          "snap_simple": 0.023532134314913782,
+          "snap_learned": 0.011973845953895819
+        }
+      }
+    }
+  },
+  "aggregation_plot": [
+    {
+      "setting": "raw",
+      "metric": "duration_accuracy",
+      "values": {
+        "development": {
+          "simple_midpoint_raw": 0.926112294021463,
+          "simple_mean_raw": 0.9252685360839472,
+          "simple_normalized_raw": 0.9252685360839472
+        },
+        "confirmation": {
+          "simple_midpoint_raw": 0.7615569322420731,
+          "simple_mean_raw": 0.7628804730446891,
+          "simple_normalized_raw": 0.7628804730446891
+        }
+      }
+    },
+    {
+      "setting": "raw",
+      "metric": "change_f1",
+      "values": {
+        "development": {
+          "simple_midpoint_raw": 0.20103092783505155,
+          "simple_mean_raw": 0.22795115332428764,
+          "simple_normalized_raw": 0.22795115332428764
+        },
+        "confirmation": {
+          "simple_midpoint_raw": 0.28125,
+          "simple_mean_raw": 0.28512396694214875,
+          "simple_normalized_raw": 0.28512396694214875
+        }
+      }
+    },
+    {
+      "setting": "shared",
+      "metric": "duration_accuracy",
+      "values": {
+        "development": {
+          "simple_midpoint_shared": 0.9410119042894334,
+          "simple_mean_shared": 0.9428097516351283,
+          "simple_normalized_shared": 0.9428097516351283
+        },
+        "confirmation": {
+          "simple_midpoint_shared": 0.7733280716998379,
+          "simple_mean_shared": 0.7699650168157536,
+          "simple_normalized_shared": 0.7699650168157536
+        }
+      }
+    },
+    {
+      "setting": "shared",
+      "metric": "change_f1",
+      "values": {
+        "development": {
+          "simple_midpoint_shared": 0.5434380776340111,
+          "simple_mean_shared": 0.5212569316081331,
+          "simple_normalized_shared": 0.5212569316081331
+        },
+        "confirmation": {
+          "simple_midpoint_shared": 0.4666666666666667,
+          "simple_mean_shared": 0.4093711467324291,
+          "simple_normalized_shared": 0.4093711467324291
+        }
+      }
+    }
+  ],
+  "players": [
+    {
+      "split": "development",
+      "id": "recording_4014_phone",
+      "player": "development_recording_4014_phone.html",
+      "audio": "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_gst/audio/recording_4014_phone.wav",
+      "focus": [
+        [
+          34.596326530612245,
+          42.596326530612245
+        ]
+      ]
+    },
+    {
+      "split": "development",
+      "id": "recording_2009_phone",
+      "player": "development_recording_2009_phone.html",
+      "audio": "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_gst/audio/recording_2009_phone.wav",
+      "focus": [
+        [
+          36.02401360544218,
+          44.02401360544218
+        ],
+        [
+          0.5240136054421769,
+          8.524013605442176
+        ]
+      ]
+    },
+    {
+      "split": "development",
+      "id": "recording_4023_phone",
+      "player": "development_recording_4023_phone.html",
+      "audio": "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_gst/audio/recording_4023_phone.wav",
+      "focus": [
+        [
+          7.002063492063494,
+          15.002063492063494
+        ]
+      ]
+    },
+    {
+      "split": "development",
+      "id": "recording_4001_phone",
+      "player": "development_recording_4001_phone.html",
+      "audio": "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_gst/audio/recording_4001_phone.wav",
+      "focus": [
+        [
+          37.57868480725624,
+          45.57868480725624
+        ]
+      ]
+    },
+    {
+      "split": "development",
+      "id": "recording_2007_phone",
+      "player": "development_recording_2007_phone.html",
+      "audio": "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_gst/audio/recording_2007_phone.wav",
+      "focus": [
+        [
+          52.51741496598639,
+          60.51741496598639
+        ]
+      ]
+    },
+    {
+      "split": "confirmation",
+      "id": "recording_1004_phone",
+      "player": "confirmation_recording_1004_phone.html",
+      "audio": "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_onset_mechanisms/audio/recording_1004_phone.wav",
+      "focus": [
+        [
+          31.978367346938775,
+          39.978367346938775
+        ],
+        [
+          25.478367346938775,
+          33.478367346938775
+        ]
+      ]
+    },
+    {
+      "split": "confirmation",
+      "id": "recording_1001_line",
+      "player": "confirmation_recording_1001_line.html",
+      "audio": "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_onset_mechanisms/audio/recording_1001_line.wav",
+      "focus": [
+        [
+          2.4511111111111115,
+          10.45111111111111
+        ]
+      ]
+    },
+    {
+      "split": "confirmation",
+      "id": "recording_1004_line",
+      "player": "confirmation_recording_1004_line.html",
+      "audio": "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_onset_mechanisms/audio/recording_1004_line.wav",
+      "focus": [
+        [
+          19.478367346938775,
+          27.478367346938775
+        ]
+      ]
+    },
+    {
+      "split": "confirmation",
+      "id": "recording_2018_phone",
+      "player": "confirmation_recording_2018_phone.html",
+      "audio": "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_onset_mechanisms/audio/recording_2018_phone.wav",
+      "focus": [
+        [
+          33.527573696145126,
+          41.527573696145126
+        ]
+      ]
+    },
+    {
+      "split": "confirmation",
+      "id": "recording_4025_line",
+      "player": "confirmation_recording_4025_line.html",
+      "audio": "/home/cx/Documents/csc475/Proj/docs/datasets/klangio_onset_mechanisms/audio/recording_4025_line.wav",
+      "focus": [
+        [
+          47.04106575963719,
+          55.04106575963719
+        ]
+      ]
+    }
+  ]
+}

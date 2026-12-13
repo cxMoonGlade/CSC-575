@@ -1,0 +1,65 @@
+{
+  "frozen_at_utc": "2026-12-04T10:07:22.709340+00:00",
+  "sources": {
+    "chordrec/strum_study.py": "36cc76061cab2fc15c1cc8e93a324f4a621894a1b60fe60028f84876971545d8",
+    "chordrec/strum_hybrid.py": "f69c6e1df08ed7fb7e6991ea8a95a290e585cb246662decd5c52ab638cf3fb11",
+    "chordrec/strum_metrics.py": "48cbe808d0274e9b4a3e53a435fae4ac98d2563d06d20dc7feeec3f0bb0643b8",
+    "chordrec/strum_data.py": "f140d5fbb329eda261593e49974213c53a6c5082fb08720a546041b9393fd9c7",
+    "chordrec/strum_external.py": "44863db23868d03189782fffcb836ece13897843d7ebc8b43566da811522f283",
+    "chordrec/projection.py": "456ba0e947aad670c0d5cbccb29bdb4547bc2c97ad8648f8cea7d7468733c1ea",
+    "chordrec/harmonic.py": "ed00fa91a67328b6f1cb1b94623dd0c276cf9835149ec927ff32c5d1a3ced9ad",
+    "chordrec/audio.py": "9036fce85a17ab723b7e10b9b148a9d93c04315da341bc92f211013e07f9bf35",
+    "chordrec/model.py": "b8cbface3a4e2156b5f82e0874df7f11a6dcb47e015b3713917e854f2f54d844",
+    "chordrec/evaluate.py": "c601b0a9f75560f71ddda3c3ae373161fcad4af2ac138b092c633fc22495cdd8",
+    "chordrec/data.py": "b80759287094851bd618b322a79ea6ca1396411a8f96b621381012ad2866d880",
+    "chordrec/regions.py": "c05e4b3e0b086d5a58fe67c2c61f95ac081a0684c47e7704088145511cd1570c",
+    "chordrec/run.py": "7abe73e233a51a13f1204e13f655879f6cb07ea6089caaad98afbf82eb7acaed",
+    "results/strumming_comparison/baseline_selection.json": "c3b786ae6fc8ea45fa6601c0c4b0c8ee9d03dd2ed3f1b13b40b4fab008f01b01",
+    "results/strumming_comparison/hybrid_selection.json": "16f8d059876eddd9cc7000ccdfdbcfca3882f7990681707e1de63017f92e4720",
+    "results/strumming_comparison/hybrid_protocol.json": "661c1b0c91e08a58cd3bff8a60735cb7d941f6517a1a63225c835c81712aef51",
+    "docs/datasets/klangio_gst/manifest.json": "e0d1d5bd6c8391751061785296740c88924fa6053b36f6715be210eac731057a",
+    "chordrec/onset_mechanisms.py": "353c29bd8e2acdac84ebcacf49c84d52ca94ee8d006d474c5fae336b789579e8",
+    "chordrec/onset_data.py": "26f43142d75020556cf33cd7d1926ced92241e399fb673c837b0176f78817347",
+    "results/onset_mechanisms/selection.json": "8d4485b294a5dd7eed56ba53a7bc0079e28921fe0b4c1ba0454af650d0b3a071",
+    "docs/research/onset_mechanisms_2026-12-04/protocol.md": "3e5ebb98cd90444626141732531a1ccb5feb9fca06e2560a8dda7596790211de",
+    "docs/research/onset_mechanisms_2026-12-04/protocol_record.json": "3dcdb7a61798dce850587d2d254467f89c6ed13db9da2826800a33cfd46e71e8",
+    "docs/research/onset_mechanisms_2026-12-04/protocol_addendum.md": "b6fcfadfc8f2ad0bc6db12ea5bc68116ceebff528db07b990967c1e73b827108",
+    "docs/datasets/klangio_onset_mechanisms/manifest.json": "6ac6d6c80f842fae88ff673166c82724128c5db4a2fd388d0b04b1ef75c32ed2"
+  },
+  "confirmation_manifest_sha256": "6ac6d6c80f842fae88ff673166c82724128c5db4a2fd388d0b04b1ef75c32ed2",
+  "selection": {
+    "config": {
+      "sample_rate": 22050,
+      "hop_length": 512,
+      "n_fft_long": 8192,
+      "midi_min": 36,
+      "n_octaves": 5,
+      "silence_db": -45.0,
+      "switch_penalty": 8.0
+    },
+    "development_manifest_sha256": "e0d1d5bd6c8391751061785296740c88924fa6053b36f6715be210eac731057a",
+    "radii": {
+      "simple": 0.3,
+      "learned": 0.3
+    },
+    "penalties": {
+      "simple": {
+        "midpoint": 2.0,
+        "mean": 8.0,
+        "normalized": 8.0
+      },
+      "learned": {
+        "midpoint": 4.0,
+        "mean": 8.0,
+        "normalized": 8.0
+      }
+    },
+    "source_sha256": "353c29bd8e2acdac84ebcacf49c84d52ca94ee8d006d474c5fae336b789579e8",
+    "shift": 0.1
+  },
+  "new_confirmation_recordings": 12,
+  "independence": "New recordings for added processing; released model used the parent corpus during training or validation.",
+  "comparison": "Prespecified operation contrasts; no additive attribution of gains; all alternatives retained.",
+  "after_confirmation": "No new candidate or setting selected using confirmation results.",
+  "development_input_guard_repeat": "Predictions and summary exactly unchanged after rejecting invalid inputs."
+}

@@ -1,0 +1,49 @@
+{
+  "checked_object_sha256": {
+    "docs/research/whole_change_2026-12-08/overlap_context_interpretation.py": "68d30d649c6ec1e591be4f0f8be73bba2c1dfbd485a214ede62b3c45a8e7af9b",
+    "results/whole_change/overlap_context/annotation_complete.json": "1100bb178d523e9a802066b089733f69dfd582b7a4bbe3cf21228fcf88e2e612",
+    "results/whole_change/overlap_context/interpretation/input_hashes.json": "00d519509c604b60b5cbd11d4ca615f32f8aff9b0b82ef2ae19382c7bbe09961",
+    "results/whole_change/overlap_context/interpretation/run.json": "9b4b171a0db0401cb8dd4e82a1f16221a4f97178de453e4dd77707546de963a7",
+    "results/whole_change/overlap_context/interpretation/summary.json": "f34364b5dae5684869d15b6bd4615682cd7e4dbed6d12db1f5c55dafeb5d7105",
+    "results/whole_change/overlap_context_audit/run.json": "732190fdef081c17b40fc127d98d606562b9e1d55a7c46e2cd09cbabbea6fa71"
+  },
+  "cost": {
+    "external_process_wall_seconds": null,
+    "note": "Previously printed in-process timer; this metadata publication and earlier previews were not included. No extra tests or result reconstruction were run for publication.",
+    "prior_readonly_reconstruction_wall_seconds": 0.5376562308520079,
+    "reported_rounded_seconds": 0.538,
+    "system_cpu_seconds": null,
+    "user_cpu_seconds": null
+  },
+  "kind": "Record of the previously completed independent read-only interpretation review; no recomputation performed when writing this record.",
+  "scope": {
+    "arithmetic_tolerance": 1e-10,
+    "checked_fields": [
+      "event and recording counts",
+      "all five original effect categories",
+      "positive-z, zero-z on supported cells and unsupported partition",
+      "both-original-zero with positive-z count",
+      "support seconds and quartiles",
+      "z coverage fractions on all supported cells",
+      "z minus E/P/larger-original counts and separate continuous positive/negative seconds",
+      "original labelled/timing/stable flags",
+      "complete source-group event-count lists",
+      "complete source-group both-original-zero positive-z count lists",
+      "numbers of all, represented and positive-support source groups"
+    ],
+    "complete_third_state_tables": 8,
+    "full_historical_hash_inventory_rechecked": false,
+    "group_rows": {
+      "all_individual_third_state_complete_source_groups_numeric_subtables_independently_recomputed": false,
+      "complete_group_count_lists_independently_recomputed": true,
+      "note": "The eight overall tables and their complete group-count/concentration lists were reconstructed; the producer code for all group rows was read, but every per-group numeric subtable was not separately rerun."
+    },
+    "interpretation": "Positive t_z is reference-overlap support, not a claim that the complete cell is correct. Coverage differences are isolated-cell comparisons, not decoded-path gains.",
+    "new_scores_features_cutpoints_models_or_paths": false,
+    "records_consumed_for_prior_reconstruction": 418,
+    "rows_consumed_for_prior_reconstruction": 38567,
+    "strata": "Both datasets \u00d7 all/core \u00d7 original candidate agreement/disagreement",
+    "uses_producer_regrouping_functions": false
+  },
+  "status": "passed_with_explicit_scope"
+}

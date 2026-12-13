@@ -1,0 +1,45 @@
+{
+  "failed_invocation": {
+    "completed_timed_calls": 0,
+    "evidence": "Saved traceback stops at frozen path conversion before output.mkdir and ModelWorker creation; prior validation and expected-interval reading still consumed work.",
+    "process": {
+      "exit_status": 1.0,
+      "maximum_rss_kb": 108804.0,
+      "system_seconds": 0.22,
+      "user_seconds": 0.56,
+      "wall_seconds": 0.78
+    },
+    "source_lines": {
+      "failure": 83,
+      "output_creation": 89,
+      "worker_creation": 107
+    }
+  },
+  "full_independent_audit": "results/whole_change/third_state_confirmation_independent_audit",
+  "input_sha256": {
+    "docs/research/whole_change_2026-12-06/audit_timing_invocation_cost.py": "021b85d02e189932705ca7f11a1075c66b452aa7cc854cd2ed5efe8f8d84c5ff",
+    "docs/research/whole_change_2026-12-06/third_state_confirmation_audit.py": "d43015e216aad733d2d75e5d18ece95a76c4fc07493ef4f898eeb4e6ecbce8af",
+    "docs/research/whole_change_2026-12-06/third_state_timing.py": "3e79ede128b1c6b6aec8bcfe75029659cd64eb2120fc719f351a923fd294a7a9",
+    "results/whole_change/third_state_confirmation/execution_freeze.json": "9fa4602fec8fef1676feb78465fe81d456ddb05111d0d14b75cd921b9c871295",
+    "results/whole_change/third_state_confirmation/timing/run.json": "de54f051414181c1bc3484a628b1cff73a893106a2f630d917b57d7709f82f25",
+    "results/whole_change/third_state_confirmation/timing_absolute_process_time.txt": "0a13ea0934f6e09aee7564e3012a3759106c3222baa45a8b83c58ab9a3999978",
+    "results/whole_change/third_state_confirmation/timing_console.log": "68c76ae9a90a2c294074e3d7134244a5fa713f8077dd98b6c2e427a7f331d117",
+    "results/whole_change/third_state_confirmation/timing_invocation_failure.json": "785fd388c6c4d0e9722e78853d029dada8db6f3de7c6a5c2a0de12c033bc4a41",
+    "results/whole_change/third_state_confirmation/timing_process_time.txt": "4ed5cdee6022ab977f5cacc7401e0fec7ba07d5952ce2812a3dde2d4e0ab764e",
+    "results/whole_change/third_state_confirmation_independent_audit/run.json": "987a3ec89bd2de6e904ed2c2e083e96664e07748613452144d8c9f95f74aaa43"
+  },
+  "schema": "third_state_timing_invocation_cost_audit_v1",
+  "scope": "Supplementary invocation costs only. The 0.78-second failure is not a method prediction call or per-call method cost. Successful command wall already includes startup, warmup, comparison and writing; per-call timers are nested and are not added again. These two command walls are not the complete historical research cost.",
+  "status": "passed",
+  "successful_invocation": {
+    "completed_timed_calls": 420,
+    "process": {
+      "exit_status": 0.0,
+      "maximum_rss_kb": 1749220.0,
+      "system_seconds": 9.5,
+      "user_seconds": 187.34,
+      "wall_seconds": 196.9
+    }
+  },
+  "sum_of_recorded_timing_invocation_process_walls_seconds": 197.68
+}

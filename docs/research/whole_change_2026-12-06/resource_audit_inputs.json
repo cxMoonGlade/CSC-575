@@ -1,0 +1,1603 @@
+{
+  "date": "2026-12-06",
+  "scope": "Read-only inventory and exposed-output summaries; no new selection, download, waveform analysis, inference or baseline evaluation.",
+  "path_base": "/home/cx/Documents/csc475/Proj",
+  "inputs": {
+    "docs/datasets/klangio_gst/manifest.json": {
+      "sha256": "e0d1d5bd6c8391751061785296740c88924fa6053b36f6715be210eac731057a",
+      "bytes": 72024,
+      "read_scope": "Full manifest; catalog for availability inventory."
+    },
+    "docs/datasets/klangio_onset_mechanisms/manifest.json": {
+      "sha256": "6ac6d6c80f842fae88ff673166c82724128c5db4a2fd388d0b04b1ef75c32ed2",
+      "bytes": 26585,
+      "read_scope": "Full manifest; catalog for availability inventory."
+    },
+    "docs/datasets/klangio_complementarity/manifest.json": {
+      "sha256": "1b51645bd10a77211e854dacf737441cefab3ed75f2e2e22ccc74fad89abde60",
+      "bytes": 23249,
+      "read_scope": "Full manifest; catalog for availability inventory."
+    },
+    "docs/datasets/klangio_gst/source_tree.json": {
+      "sha256": "fc3452c95ad33c4787c38993a26fd175930256822d1d5467646b6af49340ed77",
+      "bytes": 120859,
+      "read_scope": "Full path inventory; absent recording CSV contents not read."
+    },
+    "/home/cx/Documents/csc475/external/strumming-model/README.md": {
+      "sha256": "091fb15b537db96931921bb4333e5540e6528198d02f8df0ac7e3b54c2e822fd",
+      "bytes": 3797,
+      "read_scope": "Full local copy; bytes do NOT match pinned source tree, so provenance remains unverified."
+    },
+    "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/data.py": {
+      "sha256": "4d4461fff7963e2f1e08a58803ccba44c7480561fdbc71f9cdfe93c54acb8627",
+      "bytes": 9346,
+      "read_scope": "TargetProcessorWithChords lines124\u2013209, especially zero target173 and pulse187; dataset fields also inspected."
+    },
+    "/home/cx/Documents/csc475/external/strumming-model/klangio/modules/strumming_crnn/lit.py": {
+      "sha256": "9f3ba413b536d25b6ef0bc71ec8acfd46dba1f74364ee0ac325ae14a89529dad",
+      "bytes": 11793,
+      "read_scope": "Inference and training/validation functions, especially BCE120 and event argmax311\u2013342."
+    },
+    "docs/research/papers/Murgul_et_al_2025_Guitar_Strumming_ISMIR.pdf": {
+      "sha256": "aedd91ee64c00b217a71bdc8120171cded5f4c369a6b0e996e8a40f3ca0019e1",
+      "bytes": 292078,
+      "read_scope": "Direct pdftotext reading of printed pp477\u2013479, especially \u00a7\u00a72.2\u20132.3 and3. Figures not visually re-examined; \u00a7\u00a74\u20136 not reread."
+    },
+    "docs/research/recent_chord_literature_2026-11-15/guitar_and_systems.md": {
+      "sha256": "1842c594779b3f7157c3045664d7c5cb06cb8e7400b07c593d92a91fa5537ed2",
+      "bytes": 7452,
+      "read_scope": "Full Murgul record; inherited \u00a7\u00a74\u20136 facts explicitly distinguished from current reading."
+    },
+    "docs/research/strumming_comparison_2026-12-04/external_notes.md": {
+      "sha256": "8db01e74601d46ca73b4b8de0e736ead705739df90e03b585bf43ceac35ee35f",
+      "bytes": 5199,
+      "read_scope": "Full saved model provenance/array/runtime audit."
+    },
+    "docs/research/strumming_comparison_2026-12-04/data_notes.md": {
+      "sha256": "6e6858f7576d03c4cbd765a35a21cfd1019016775c86c2c6aa415cdc40949cf1",
+      "bytes": 8961,
+      "read_scope": "Data selection, reference policy and alignment checks."
+    },
+    "docs/research/onset_mechanisms_2026-12-04/data_notes.md": {
+      "sha256": "04d90ce9a5f81d5fa1563dbfbedb705030112c94021e2a9761dde3d1ec0c6878",
+      "bytes": 5058,
+      "read_scope": "Full source/reserve-material audit."
+    },
+    "docs/resources.md": {
+      "sha256": "d11e52d0e3faaa59883106b02d4674d5952eb4a9062e3eed5551bbbc7f430c1a",
+      "bytes": 4036,
+      "read_scope": "Local inventory and data descriptions."
+    },
+    "docs/research/design_data_software_audit.md": {
+      "sha256": "d9af6b93e8ce8003c62954751d0fbdb7dbd22e464e559e204c46d11c6a9db9f6",
+      "bytes": 23503,
+      "read_scope": "Existing CASD/ChoCo/JAAH resource audit; no new paper evaluation."
+    },
+    "docs/datasets/GuitarSet/README.md": {
+      "sha256": "fee367066339e91bc79f9ae1083f7bb7edc7f8a5abe4f089bcbf44f4b237a7f2",
+      "bytes": 1726,
+      "read_scope": "Full local note; historical unscored-test statement superseded by current results and AGENTS."
+    },
+    "docs/datasets/GuitarSet/inventory.json": {
+      "sha256": "70201657c8b72b7c63b72ad611ea4c392882d7d57a7bf66ed0b589946dba2b6e",
+      "bytes": 106913,
+      "read_scope": "Inventory summary and first schema records."
+    },
+    "docs/datasets/GuitarSet/sources.json": {
+      "sha256": "524aa3383b8847eae10d52fe5335f0065318b823b6b168f03b748020a8267b3c",
+      "bytes": 1189,
+      "read_scope": "Release and download provenance."
+    },
+    "configs/guitarset_split.json": {
+      "sha256": "93a8a51bdd5479ea6dd7e822d30db497bffb83924bc977acbde1721cd5829744",
+      "bytes": 69404,
+      "read_scope": "Split counts/exclusions/policy."
+    },
+    "docs/datasets/GuitarSet/annotations/00_BN1-129-Eb_solo.jams": {
+      "sha256": "2258ef6f5dc58437f2807dfc0c05416ad8498cd345f95d6563b13d19283e6d54",
+      "bytes": 950809,
+      "read_scope": "Namespaces, chord annotations and metadata; one sample."
+    },
+    "docs/datasets/IDMT-SMT-Guitar/validation_manifest.json": {
+      "sha256": "c87f4aab17cec2514739ba01a4aebf20cf1f58ff86c74b14848e3a771a73546f",
+      "bytes": 33961,
+      "read_scope": "Summary and schema."
+    },
+    "docs/datasets/IDMT-SMT-Guitar-fast/validation_manifest.json": {
+      "sha256": "9c6887213315d58e869bd83e5cf281a4f09f6fe0af63a1ba5e8b32c17c3aa56d",
+      "bytes": 267641,
+      "read_scope": "Schema and first reference records."
+    },
+    "docs/datasets/IDMT-SMT-Guitar-isolated/validation_manifest.json": {
+      "sha256": "2edd652c32575601616275984fb74dc4f8009992473fe61d6bd0ba2544950690",
+      "bytes": 63634,
+      "read_scope": "Schema and first reference records."
+    },
+    "docs/research/root_optimization/fast_validation/data_notes.md": {
+      "sha256": "1c180ca54cf234f56745efb43b485939047f10b762f8fd488e95093d16653748",
+      "bytes": 2711,
+      "read_scope": "Full repeated-piece and support note."
+    },
+    "docs/research/optimization_v2/idmt_review.md": {
+      "sha256": "a58fb60b9e469c2b4e3144436697c03a918ecd99a2d65cb7b4228eb1f0335bd8",
+      "bytes": 4750,
+      "read_scope": "Existing parser/reference-source audit."
+    },
+    "results/complementary_evidence/README.md": {
+      "sha256": "b8c87a0ff1f8c9b207e486c12c36d99a494f95f67085fd7252fc064e2ed39539",
+      "bytes": 6474,
+      "read_scope": "Existing confirmation evidence and scope."
+    },
+    "results/complementary_evidence/confirmation/per_recording.json": {
+      "sha256": "3b1cbf6020ff62fc3edadfb81bc3e9e5eab4ca6a475463f57fdd62a7daafee36",
+      "bytes": 1014389,
+      "read_scope": "Existing 4013/4028 joint/relative metrics only."
+    },
+    "results/complementary_evidence/confirmation/path_cases.json": {
+      "sha256": "c41c0d6582c9add13a1268de9802a019cb28e988fb5928cd9238f74e715841e0",
+      "bytes": 55738,
+      "read_scope": "Saved 4028 C-to-F example."
+    },
+    "results/complementary_evidence/timing/summary.csv": {
+      "sha256": "9cd1916a0d62cacb76e257c875f92a0adc35a31dbba9af2dbd0f7831331ad557",
+      "bytes": 862,
+      "read_scope": "Existing full inference costs; no new timing."
+    },
+    "results/complementary_evidence/timing/settings.json": {
+      "sha256": "8d543523de2776a707704ad857510866d3388d9547b52f733777f48981a6751e",
+      "bytes": 30055,
+      "read_scope": "Existing measurement exclusions and environment."
+    },
+    "chordrec/strum_data.py": {
+      "sha256": "f140d5fbb329eda261593e49974213c53a6c5082fb08720a546041b9393fd9c7",
+      "bytes": 20431,
+      "read_scope": "Mapping/reference construction and alignment diagnostic."
+    },
+    "chordrec/strum_external.py": {
+      "sha256": "44863db23868d03189782fffcb836ece13897843d7ebc8b43566da811522f283",
+      "bytes": 12089,
+      "read_scope": "Saved score/array conventions."
+    },
+    "chordrec/data.py": {
+      "sha256": "b80759287094851bd618b322a79ea6ca1396411a8f96b621381012ad2866d880",
+      "bytes": 7003,
+      "read_scope": "Accompaniment loader and timing exclusions."
+    },
+    "AGENTS.md": {
+      "sha256": "e654bf0f461eae11ec0053dc2e850dd3135bc130b6a0ca36af440f55921b1b58",
+      "bytes": 977,
+      "read_scope": "Current exposure/local-work instructions."
+    },
+    "results/strumming_comparison/external/development/recording_2007_line/frames.npz": {
+      "sha256": "f818590227bdc48b5aa1bf20cdcd91b188fc7ddeb62ebea7b2671d105f64a562",
+      "bytes": 653835,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_2007_line/events.npz": {
+      "sha256": "a20016887b53046761dc1210a3f9d64050b395d384945225cec62d9c7d0e4776",
+      "bytes": 18956,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_2007_phone/frames.npz": {
+      "sha256": "02f69db8964d341e4d51b3bbeed88c5d1ccba0bfd5527e8cb6ef21790aaec709",
+      "bytes": 653935,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_2007_phone/events.npz": {
+      "sha256": "d01840f02bd8f85fb460aed2e25eaa1beb990a03ad334ac2ab584636e84839f9",
+      "bytes": 18967,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_2009_line/frames.npz": {
+      "sha256": "47daa6ca9c37b4feea353f5ffe29ccfebd979f6a4e45eb1576403092186057cd",
+      "bytes": 673456,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_2009_line/events.npz": {
+      "sha256": "2865f015d35be4488832dc144659a705073d0df23a0c5f5485643bdf433b12f3",
+      "bytes": 17719,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_2009_phone/frames.npz": {
+      "sha256": "68004827dec0d326e2a9bcfb7e7a8af2fa94cbaabae40018eb9377159fa81808",
+      "bytes": 673382,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_2009_phone/events.npz": {
+      "sha256": "b144be294cd0316e9a4076cab08abbd459e786734723c7dbc864f35aab111560",
+      "bytes": 17718,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_2022_line/frames.npz": {
+      "sha256": "c23b55ff9430d6821e145c903e370582c56e307f1b9002672ea691014fa51d6b",
+      "bytes": 627138,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_2022_line/events.npz": {
+      "sha256": "85d64d6c231307d114592a4af7189fdc9838aa09d606d835dc0af175814d650d",
+      "bytes": 15656,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_2022_phone/frames.npz": {
+      "sha256": "03d1d20408e0c435882159c93f2fe51add088e91d81d27c7d4c98f82c84dc314",
+      "bytes": 627128,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_2022_phone/events.npz": {
+      "sha256": "2fe2dbf0e870777081afcb48434f6a0f1e60403bb20a9796086cbfc15efd2f11",
+      "bytes": 15405,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_4001_line/frames.npz": {
+      "sha256": "f265204168d290cd4907a69a0dc47134c36c019b49d6b6c79a012cb6e4499254",
+      "bytes": 642761,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_4001_line/events.npz": {
+      "sha256": "5618799070e3326d7ae2ca9eff55162bc88cfa3097a7466ed471a29fd77b0e9d",
+      "bytes": 9387,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_4001_phone/frames.npz": {
+      "sha256": "99520bc5a50329d56b98ec548ab0674267dd24d6b30338c4a4d6f663d67c98b7",
+      "bytes": 643279,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_4001_phone/events.npz": {
+      "sha256": "7dc64c2e4e73c44efa8261a5794f9513d0510fb257f7695d152d61b97736ceec",
+      "bytes": 9199,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_4003_line/frames.npz": {
+      "sha256": "755d3a0cb58a6fafe1e48f7151a5fb4000e0a0768a7047ce85fdada1a5f7548a",
+      "bytes": 642609,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_4003_line/events.npz": {
+      "sha256": "3ec6540c3d078dafffd607a32c9cfb85a7f81d3b96478af41fd165935d7b07e7",
+      "bytes": 9170,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_4003_phone/frames.npz": {
+      "sha256": "9cb71d56c7fd21df43b3723c7d5a6f6ab334d84799c2d9c645f651ea163d604a",
+      "bytes": 643333,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_4003_phone/events.npz": {
+      "sha256": "21eef75e0c29a193829a596225b996407dbe7253d2223bc5d123c557a42297bb",
+      "bytes": 9152,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_4004_line/frames.npz": {
+      "sha256": "f7db634198a4938719c92d0b40d6bd69a2c9581a4837ea53157994093d0ba26a",
+      "bytes": 516055,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_4004_line/events.npz": {
+      "sha256": "e202a5dcaeda6431f4abf377919c0f7ce3c00e1fb58053fbcedd7859aa5b7ca4",
+      "bytes": 7608,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_4004_phone/frames.npz": {
+      "sha256": "744e1ac33ce5345802878627b404d787d21b17ad7a96674d33f42d87628fa987",
+      "bytes": 516539,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_4004_phone/events.npz": {
+      "sha256": "2ec43c8b3c05ab66f87ff56bbb60f21613bca4ccca051bf77e5fb953ab586043",
+      "bytes": 7600,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_4014_line/frames.npz": {
+      "sha256": "053dc848d05899cf1642b1362c61026808e9e2340b36c036c692f72a997aba36",
+      "bytes": 585478,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_4014_line/events.npz": {
+      "sha256": "5235fb511462afd03df8a61f0676cd32e937ae2048d351419c4a40a040be3ce9",
+      "bytes": 11938,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_4014_phone/frames.npz": {
+      "sha256": "2aab2dd65c7a54cab12cba536eb9a1e807107954c376d7940a2946fae11e9b6a",
+      "bytes": 585323,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_4014_phone/events.npz": {
+      "sha256": "18e1d06c42b98521ff7ba14fbf468b5148951f94f06feb313e11bbfcd5df21c4",
+      "bytes": 12135,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_4023_line/frames.npz": {
+      "sha256": "b873659b0c93ff0b37690714286b6e1f2fc9016948d5cd9454a757ff98a38e7e",
+      "bytes": 626076,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_4023_line/events.npz": {
+      "sha256": "f64742ef7a1edea411243ae4f8333e474a1be43780c70665a8bdc8db2c2f85db",
+      "bytes": 20044,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/development/recording_4023_phone/frames.npz": {
+      "sha256": "a8f0e8e81622660601881522325271e0b6742f14ef7639d790aa0a32ff06e6d7",
+      "bytes": 625455,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/development/recording_4023_phone/events.npz": {
+      "sha256": "0a43a0b07b11ca4d81f87ad3d2d452467de6abbb8850c49f9c8048411bf40cde",
+      "bytes": 20142,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1002_line/frames.npz": {
+      "sha256": "7a41a46de2574710b8e69322cc3f5846b3b7d130706fbc8bc46c0df86297135a",
+      "bytes": 717711,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1002_line/events.npz": {
+      "sha256": "fb6e8648aae4a83e047080f9b6d4b7af6f5958dfd5937f9011b854dc8ad3172b",
+      "bytes": 14052,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1002_phone/frames.npz": {
+      "sha256": "48289c726435860f45a09768ab7a8a85af43cf17c98401631d8f2b13aac3945d",
+      "bytes": 721751,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1002_phone/events.npz": {
+      "sha256": "b7854e1105959be34df4f8c10d0736afed13433122416346ba19bbcb558078d9",
+      "bytes": 13277,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1003_line/frames.npz": {
+      "sha256": "2e3c5b87a99d3d5223816ddc2d01e15045628055430d0131e6179f3240d8af64",
+      "bytes": 695692,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1003_line/events.npz": {
+      "sha256": "d22354d43331959583227958e202bae06710c4317ca92552c14ea2cb880f42db",
+      "bytes": 7029,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1003_phone/frames.npz": {
+      "sha256": "2317a57d6126bd009fad9b54ab5ce46e43205b423cde4345834836de3e7cef48",
+      "bytes": 698258,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1003_phone/events.npz": {
+      "sha256": "a6d1e650c051ad9e3df9521f69746f0552e3cca8b7d96a2128965c48aa4f0ddb",
+      "bytes": 6980,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1011_line/frames.npz": {
+      "sha256": "ed5f114d9cb232b19fcd4a308211f56f75da149f8b1e4dd07b194b6935e08b74",
+      "bytes": 652188,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1011_line/events.npz": {
+      "sha256": "7255b47d2ce3ef8d548c1cc7091a206017a7e6637b7bcb7ffec1dbba4b3a6dac",
+      "bytes": 21093,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1011_phone/frames.npz": {
+      "sha256": "e82f8e8b4aedf294dee0f7dead1e969eeb0951b04fa1fbfd34ab462584653232",
+      "bytes": 651902,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1011_phone/events.npz": {
+      "sha256": "63c46ed19e45c1e78cae5aae9f3fdc2f112c45326e3869f3543c2f24d554fc01",
+      "bytes": 20597,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1012_line/frames.npz": {
+      "sha256": "c48ec7df7a8e847d9fe82138bcdd092c0264c536ae3736b293525eb6a28bb143",
+      "bytes": 675002,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1012_line/events.npz": {
+      "sha256": "4ffe40c8587db557912c9758b3a3be15042a9d2de649ea621de13577ceaa1144",
+      "bytes": 21536,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1012_phone/frames.npz": {
+      "sha256": "691621df5edf8dccc2bd5cfdbc23268fe37f7d68c48ddc4c0fc703eedf766093",
+      "bytes": 674353,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1012_phone/events.npz": {
+      "sha256": "b7c9bf851e2659c8b643fbf9b71526048659c00367b7cbe371fe6a5c1d087359",
+      "bytes": 21591,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1014_line/frames.npz": {
+      "sha256": "f3fb67c552db58d8edddadc52523ba00a278d36a0b491431ef09583158b5128b",
+      "bytes": 645669,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1014_line/events.npz": {
+      "sha256": "26def5df422fc32bcb0b9d0ca61b0e25f6cc1b9a2d8017729b300ee3d1c97e16",
+      "bytes": 13119,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1014_phone/frames.npz": {
+      "sha256": "354a6a66d9d24ac1202d97379c1ae489bd5d0db94b73d80a110c6829a77d6d68",
+      "bytes": 650039,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1014_phone/events.npz": {
+      "sha256": "a4eec584b206a1c9d4090a2972a01b1ae82bb595e5d05f67a86be9887d58daae",
+      "bytes": 13225,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1016_line/frames.npz": {
+      "sha256": "c4522a52f2735c991d21ef9381645e2ec80cc712757736755a64eb2039aad73b",
+      "bytes": 617641,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1016_line/events.npz": {
+      "sha256": "28edd55206647e5b972c9162c5e37717d987e273f0aa91cf4dc62cd4e0fd29e0",
+      "bytes": 7663,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1016_phone/frames.npz": {
+      "sha256": "a1ebab59e533b55795a00c9ecf0425ef2b24607eec0e1e16d6384f1a434df2e3",
+      "bytes": 620892,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1016_phone/events.npz": {
+      "sha256": "0e0ad87fd619f3c54acb83b5b9cd75b1c61b736417578a8df3f10474c96cd010",
+      "bytes": 7769,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1023_line/frames.npz": {
+      "sha256": "9eb0563adb206ee1bbbc6515d23eb0c8610f2bdb447794ed4f9496f1d1cf405a",
+      "bytes": 697744,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1023_line/events.npz": {
+      "sha256": "e4928812cada0c3a55eec79413d0644357059a5ff54146f5dc4b0c666c8267e2",
+      "bytes": 11971,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1023_phone/frames.npz": {
+      "sha256": "17e0245f406eb7a06ff63499a923e031d2c2cce21e03402e6172ac37b98747fb",
+      "bytes": 701182,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1023_phone/events.npz": {
+      "sha256": "4b3b7558b8f969b8437cfd41cac3cc3cd23137a94061a1a136e247e2e2d256aa",
+      "bytes": 11802,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1024_line/frames.npz": {
+      "sha256": "da41674878dcf3b640ae065bd68800ecfbc1884774462b02bbe35ff01f1b2430",
+      "bytes": 649360,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1024_line/events.npz": {
+      "sha256": "06c384b9784b3b38bb0bd8d96d90fd38c0693bdf6e74b8201ff7513f21eee3c1",
+      "bytes": 20766,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1024_phone/frames.npz": {
+      "sha256": "de48275327296c75123207eed6f6c3a3341b72ab741c473ddb24f0e44fc7bb8a",
+      "bytes": 650459,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/strumming_comparison/external/confirmation/recording_1024_phone/events.npz": {
+      "sha256": "dec42fcfb86a3a04ea59f5501b131ad9befdea3eb3f1454b38828b66174264fc",
+      "bytes": 20781,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1001_line/frames.npz": {
+      "sha256": "77f43a95530ed4cd39a658e614c05cb1df09bbb08731f18f7e222840222b458a",
+      "bytes": 615428,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1001_line/events.npz": {
+      "sha256": "86078387eb18c342e3499892ad929feb8fac2f1429c767a93c6288c979cc114f",
+      "bytes": 6472,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1001_phone/frames.npz": {
+      "sha256": "8784c296756847f05e2b6e666c1ae06f6e486f63d2d352c3e4b449ece164e725",
+      "bytes": 613832,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1001_phone/events.npz": {
+      "sha256": "382c8fa525ad2a2e2d61b4221d29f812885cafad12dd6f447f6d4d7d6b312788",
+      "bytes": 6263,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1004_line/frames.npz": {
+      "sha256": "a79e95c0e2590b9071a3b32384ed382af8e6e86d2763da69bfdfa4237c3e9974",
+      "bytes": 637612,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1004_line/events.npz": {
+      "sha256": "1d0c89409a10aa45e60e34a411d243681b119988fdaf54b4cd4ad8e6db1fee0c",
+      "bytes": 8195,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1004_phone/frames.npz": {
+      "sha256": "02541b3eda08d3b3f2155b091e412f7f83b9d2fe7bb12b2c87ea0cb233e9a366",
+      "bytes": 635893,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1004_phone/events.npz": {
+      "sha256": "99a6bdeeae34550e312aa8aa4f4e56c47b0f969ea9d35baeddddba185a0c8617",
+      "bytes": 9464,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1008_line/frames.npz": {
+      "sha256": "f2ffdd5a17517a701171b6bf9c602023b06ebd4d0a7f491f086877493156be8f",
+      "bytes": 625100,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1008_line/events.npz": {
+      "sha256": "236f2287b28f0c452aa9fa967598b8742effe2ebf92a120ed1f1f97df980f088",
+      "bytes": 29509,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1008_phone/frames.npz": {
+      "sha256": "097a2095fdb2bd507b8c6b704476dc42dd1b5f6e8b4a5a0662c77c94e41b9e36",
+      "bytes": 624212,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1008_phone/events.npz": {
+      "sha256": "9dca41044b03a2c112d09152a2de48cb0dd7d5a30c6e230d94d700a6cd25dfcf",
+      "bytes": 30115,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1026_line/frames.npz": {
+      "sha256": "7b3c56ec4a4897ade295c1efca1a2e5e4ca7e809f133fc7ad6004dc98eb96be9",
+      "bytes": 617716,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1026_line/events.npz": {
+      "sha256": "c86110ac3516f3bb360a01da53517fb0219376e6794a962f6bbbb9fdd1c50a18",
+      "bytes": 6705,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1026_phone/frames.npz": {
+      "sha256": "7de80cda0408dcde549e8d55d054a06181d6024e7ef6edac98698320899e6166",
+      "bytes": 618174,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_1026_phone/events.npz": {
+      "sha256": "1b1fa20721f5db34e1b41a139cc3b1fbf4eb78baceb4555137fdf23d5db53654",
+      "bytes": 6775,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2001_line/frames.npz": {
+      "sha256": "e3d2c677ecec6ba31faefe357c247a5d4c682f360ec05c52277c4d3ac95eeadf",
+      "bytes": 673043,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2001_line/events.npz": {
+      "sha256": "6c1c09149b637bdfeae8119f23468e479b10c491bddc3b67a56cadc44b10921c",
+      "bytes": 11680,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2001_phone/frames.npz": {
+      "sha256": "f74d40a842d3e116621da361b23b54efc3773702b32859683b40e36834419ed6",
+      "bytes": 673092,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2001_phone/events.npz": {
+      "sha256": "05afa9fe612af9ff821edfadc01e485516f26f628be956c3336b5324d51a7d01",
+      "bytes": 11574,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2010_line/frames.npz": {
+      "sha256": "64be71f2e9613bd361d6ee6bc0eef2336f329786353795fef644c202f9423f5a",
+      "bytes": 674824,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2010_line/events.npz": {
+      "sha256": "a6036ce179a3188becc189bf69c3a0e537f0963c2ad061a04813743e252124d7",
+      "bytes": 21615,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2010_phone/frames.npz": {
+      "sha256": "29920633cf011076d6d627c02d702361eeefd72c4ac7eee3ff107d0146535ff3",
+      "bytes": 674773,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2010_phone/events.npz": {
+      "sha256": "b3657442e3a75ba2f3a7e86f8b56675e483fcffda4f60b37fab4a2a319184301",
+      "bytes": 21617,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2018_line/frames.npz": {
+      "sha256": "c24d407f7de7e82b1173f6f4c00be85f63189e6ad2a18760dd9141656c6af5ae",
+      "bytes": 622956,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2018_line/events.npz": {
+      "sha256": "4cd6abd00bf4eb39e5996d925df1300dde089d71c3778652131408317719830e",
+      "bytes": 17607,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2018_phone/frames.npz": {
+      "sha256": "9735beded1b0e12ba040938542da30d24e97ab435474f35680799e0859076c66",
+      "bytes": 622664,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2018_phone/events.npz": {
+      "sha256": "eac3f99874a9a9014c98deecc6e21bb1b20ea702145ef299f853eb47fcf1d287",
+      "bytes": 17651,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2026_line/frames.npz": {
+      "sha256": "fdf13af324e3dac8cb44e4589a75b86edbf0e59d12858b28819159eea6d4a718",
+      "bytes": 646535,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2026_line/events.npz": {
+      "sha256": "c60aeef3f21e5e0e3e230d162a36b0a0a0489ad368d8e982b2ac736bc8f4fec4",
+      "bytes": 10216,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2026_phone/frames.npz": {
+      "sha256": "3bf4632b5d936198f4b7d85bffd479aeb63801daee59e9cd4e5843d46707002d",
+      "bytes": 647033,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_2026_phone/events.npz": {
+      "sha256": "f6783e3038e495b39d4620196f14d361ed3f17c3f389ec8b9eed4fd1f1f68f88",
+      "bytes": 11407,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4005_line/frames.npz": {
+      "sha256": "88c52b2dcad3e738c204cc697f1b8a09807147bef7bade9bb8b0cfa8441bc2ca",
+      "bytes": 633289,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4005_line/events.npz": {
+      "sha256": "7d6f2a7d035064b2f33504f85c2d4a1b83a6361daee24236f6b4984145e48eb8",
+      "bytes": 17901,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4005_phone/frames.npz": {
+      "sha256": "798ac052869d049e974f5ec5f5ce0b31f5de47a0873f71afd18b04d65ce694e5",
+      "bytes": 633319,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4005_phone/events.npz": {
+      "sha256": "02a9446fe5e88da1b08f5d20c21afa35ca3218347d6a9d4f7f2be3544e8ae992",
+      "bytes": 17864,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4008_line/frames.npz": {
+      "sha256": "8621e5fee4ade0a8ebed309c0502f40fd026ce58ddba5625bf27e163d1b89eb8",
+      "bytes": 626297,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4008_line/events.npz": {
+      "sha256": "cff5f9fe5da739f5e6b146a0c16a26cd9953128ab2eb74642ad87f59503037ce",
+      "bytes": 15304,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4008_phone/frames.npz": {
+      "sha256": "56fc296997ba005078f79b01cf295cfa6e7648f8c65a516d69fba7a1bec6ceca",
+      "bytes": 626599,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4008_phone/events.npz": {
+      "sha256": "9b464794f1286e91dcbd65ed120110bb56eaf3bae6a659a5a904ad356f640a88",
+      "bytes": 15315,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4009_line/frames.npz": {
+      "sha256": "c1c7e9fa4e1b6c89d30f3ff1a2deb82a7895b350953af88542def076406692cd",
+      "bytes": 650963,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4009_line/events.npz": {
+      "sha256": "70622f8d349ea42115b387d0a125cae9fd2ac5a10da716d730037fe75e9a197c",
+      "bytes": 26495,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4009_phone/frames.npz": {
+      "sha256": "c184188d26bce8d6bfb156080977ce3f259538c0f154829cb712d00d3cabb016",
+      "bytes": 649952,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4009_phone/events.npz": {
+      "sha256": "48abc34f73d58602ef51aed618677b0db77e190b0074c611d3e871c126be8093",
+      "bytes": 26489,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4025_line/frames.npz": {
+      "sha256": "7e89d5acf00ae1b28fee4004db108c868e5082177004ef333111a97d052d544d",
+      "bytes": 656178,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4025_line/events.npz": {
+      "sha256": "bb88e0ce6d54fb4b9c343bb9411db4de101d30d095542277a8a5ebd39ef971ca",
+      "bytes": 15685,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4025_phone/frames.npz": {
+      "sha256": "750554636d609b4dae52ab52277596dea5e1b523496dcc372121bfdfb253827d",
+      "bytes": 656117,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/onset_mechanisms/external/confirmation/recording_4025_phone/events.npz": {
+      "sha256": "4c4e2c0dd1bb225741d7469141725566989a3f61778c2d254602e03a97d88dbf",
+      "bytes": 15906,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1005_line/frames.npz": {
+      "sha256": "6c79e4af7bdd2706c4c5c5b19ee689a9f824fbc501c16fa84b4fcd0c135156f5",
+      "bytes": 623587,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1005_line/events.npz": {
+      "sha256": "19bb3769542a9188330b30a464abf3c24e4ebb61eccfc6c98431a45a4932f4b2",
+      "bytes": 13037,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1005_phone/frames.npz": {
+      "sha256": "7c891dda4eed70094335feb80b047f5e500f3d7603ba86c8181b1c163c5dfd7f",
+      "bytes": 626950,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1005_phone/events.npz": {
+      "sha256": "bf811afdf8cc75138b8f3b99daa844f9cf6d3f0137f5e7f1cea5e21109d6ddc1",
+      "bytes": 13122,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1013_line/frames.npz": {
+      "sha256": "e9d9092106f3c233209fa9294ab3c9506f59e9693604a92ec51b72780ba7bd47",
+      "bytes": 619505,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1013_line/events.npz": {
+      "sha256": "247678f28d8a0fc901ec45280b002d734a7fadca86d793c57d6f1258386b38d1",
+      "bytes": 8491,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1013_phone/frames.npz": {
+      "sha256": "d8faf8cea6df96071dd4ca376eea9b7415ce28cfd2f2f7ab346dede1fceea402",
+      "bytes": 624246,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1013_phone/events.npz": {
+      "sha256": "15f647fe9c0cd0f0ae07d8d65922def7e7dfd53174d0188f6f326199919cb5bd",
+      "bytes": 8478,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1017_line/frames.npz": {
+      "sha256": "54cccb2d5c8c4be11f2424f9151a3a26f204eb32b438efc8b435e154704c5f41",
+      "bytes": 720428,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1017_line/events.npz": {
+      "sha256": "3315df99cf37fae45830ac269bbd66773ee535f7a21fe23b4c5dc6b71070c994",
+      "bytes": 17784,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1017_phone/frames.npz": {
+      "sha256": "63d9b216de60933d88465e0fa9d47f8359eae63a6fb7118132f087cc79ce80de",
+      "bytes": 722667,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1017_phone/events.npz": {
+      "sha256": "244d4e51ed57a423ac435b12798c54e4db1ee63eeb8015f8be04998f1f7970b3",
+      "bytes": 17661,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1021_line/frames.npz": {
+      "sha256": "a28b51a57bf0b32d290b4812243c154e263be8e298660f4d967d50e2e7694293",
+      "bytes": 625806,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1021_line/events.npz": {
+      "sha256": "f6bf7028bcf83c4d326997f27f461654d94d7cbebf17e58ca1d4e0015071c215",
+      "bytes": 20076,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1021_phone/frames.npz": {
+      "sha256": "6164a703cbdd125782cb6431908ee34345e0af708a214aa3efceda0295b78c50",
+      "bytes": 625310,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_1021_phone/events.npz": {
+      "sha256": "61fe79ce34c31b41bcfd61c1bfe3a2d9d87b5c46515dc31296be24b2da01d190",
+      "bytes": 16869,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2004_line/frames.npz": {
+      "sha256": "a1ad384d76a40191c620814706a63b5a880627eeb60d5ee54b9800ba552c40f2",
+      "bytes": 714887,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2004_line/events.npz": {
+      "sha256": "55870d17948b4d8b09209ed47e21e3234ff5b39c9a498178d906c42c671a9866",
+      "bytes": 6969,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2004_phone/frames.npz": {
+      "sha256": "451d58d4bda196011bfc77caed1b0205cf671316a5ff1712df33c8be32376129",
+      "bytes": 715443,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2004_phone/events.npz": {
+      "sha256": "94ea06dc27fde9a3e04b887edc309dcac13c11890d972cf22f2e55bd35d6621a",
+      "bytes": 6969,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2005_line/frames.npz": {
+      "sha256": "78f91cba43e5364b54dd11f2855bacfa051db399237bc9f102b3ccbefb306f86",
+      "bytes": 626812,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2005_line/events.npz": {
+      "sha256": "835817edbf435ba913ec3c96d4e74638d07e0b13187c1d7fb60783d293e0b335",
+      "bytes": 13590,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2005_phone/frames.npz": {
+      "sha256": "552bc87a75eeb35383380bd15edd81b43937ead7810fb4cf7836a52d324cc617",
+      "bytes": 627034,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2005_phone/events.npz": {
+      "sha256": "02c2dc9d628f436530bfaaa8fc44b9663540d55de58e14b49f1a85fa233db590",
+      "bytes": 13497,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2008_line/frames.npz": {
+      "sha256": "accfae5a8e4511281b0053067198497377c4d6a3a2be754e372626875c2eed03",
+      "bytes": 623761,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2008_line/events.npz": {
+      "sha256": "151181fd07b65d8b77d8bc7c4a1987afc685270c528f25cdc2de73da973ec0fc",
+      "bytes": 29229,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2008_phone/frames.npz": {
+      "sha256": "a1a5162779f921e9a45a9d464fba429204b1b8b34c22fde93fad281781d4d4fe",
+      "bytes": 623205,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2008_phone/events.npz": {
+      "sha256": "16cd6288e96094e4b967c8b5f1bca37cf52077e5b87b0a92eaa7ae6eb03b3a17",
+      "bytes": 30083,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2011_line/frames.npz": {
+      "sha256": "b9a40ff46d8f05d4129f0d90b42ce29469d06e41c648b698a8f31de516833d43",
+      "bytes": 728824,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2011_line/events.npz": {
+      "sha256": "665693e53db3bcd7f87bb158c697941ad2cdd1b454400342b4baed2afeb0004d",
+      "bytes": 15037,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2011_phone/frames.npz": {
+      "sha256": "62172a3179e0c1fe2adc6751e4e31e54e9dd4a156617edeadccec7ade549ef06",
+      "bytes": 729168,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_2011_phone/events.npz": {
+      "sha256": "9f5a6ade0140cbe1e6fbb1be7127abcbb3b46ea8a6524f467e38cfb10fcd1a14",
+      "bytes": 15322,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4007_line/frames.npz": {
+      "sha256": "0208310218854b08abfeb58169b0d4957afe1a920483438e9d34407ad499a9a9",
+      "bytes": 589459,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4007_line/events.npz": {
+      "sha256": "1f8610196615d520b83501c0b79d6021336362170d3425ab2257d459fbd5df5e",
+      "bytes": 17153,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4007_phone/frames.npz": {
+      "sha256": "50866baaed05aa74d83f5ff5e73dfaa1b196644c511fd0a3b6a4fabcb5cb0637",
+      "bytes": 589333,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4007_phone/events.npz": {
+      "sha256": "f11b5aeacdb88e8d6c180e2615e808dcef32e90049ec68e16c3c991ebc149b2f",
+      "bytes": 17145,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4013_line/frames.npz": {
+      "sha256": "9ee1edaf9a8a2131d32394e03944eadd6868240b43f8548f7ab69f90a2a97774",
+      "bytes": 629430,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4013_line/events.npz": {
+      "sha256": "4c07c3f40e3a107494ecb9565c3395f89e0caf1d11cfa8ad368a6dedead546cd",
+      "bytes": 15584,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4013_phone/frames.npz": {
+      "sha256": "113db31d46bbef26abe93eafbe2adbcd1a87e9f6a6daa6a7b1348417ad0fbe4e",
+      "bytes": 629705,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4013_phone/events.npz": {
+      "sha256": "6cbe292d9a67e554c06e8451970d374a65e33291abb679dc02811c2b9b73d4de",
+      "bytes": 15483,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4015_line/frames.npz": {
+      "sha256": "1816f193f3844bc18ba395777c2078803d9c2cc451332a3bdc3027c1821aead9",
+      "bytes": 529421,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4015_line/events.npz": {
+      "sha256": "4f8172d19e1696b1f71768266a366e38d935f4ea4dc4ac8400dcc740d19609fb",
+      "bytes": 10799,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4015_phone/frames.npz": {
+      "sha256": "d1a4d36791ff8499f8f0c7781e15015170d9fba70663146d365fb9efa5e3ef5e",
+      "bytes": 529470,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4015_phone/events.npz": {
+      "sha256": "ec669042f4898de630d33a20c7b8b1e6f748a6c14a2d4976c5f20297540d93ff",
+      "bytes": 10810,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4028_line/frames.npz": {
+      "sha256": "31d3d52dc5134ec28e1ac9fc796918fdab74acb1cd6e257b14a078b07a91312d",
+      "bytes": 626423,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4028_line/events.npz": {
+      "sha256": "98c221f6990abb20e90264382a412f90396c8bad95d6cfcc0c2f430d20faef71",
+      "bytes": 13112,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4028_phone/frames.npz": {
+      "sha256": "ba4c92ed90a1f5a13a47898b6e63b81dfd3889c0683d7e02aa097a80e79dacdf",
+      "bytes": 626554,
+      "read_scope": "Shapes, dtypes, storage sizes; additionally outlier score summaries for4013/4028."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4028_phone/events.npz": {
+      "sha256": "47e3332a1ea2321a0c760b412b6ad0dac1633d953d3f6dac4e0e98a1e8c211c2",
+      "bytes": 13236,
+      "read_scope": "Event count; outlier timestamps used for existing annotation-nearest-detection check."
+    },
+    "docs/datasets/klangio_complementarity/annotations/recording_4013.strums": {
+      "sha256": "1d9de48a50f93d4d829600974aeab937fa41a82f738ee400e631cbbc6a5e275a",
+      "bytes": 4075,
+      "read_scope": "Full event annotation, raw mapping and bounded-reference checks."
+    },
+    "docs/datasets/klangio_complementarity/audio/recording_4013_phone.wav": {
+      "sha256": "eb552ed356755c95f5544ce3ac5703870534c1604540a43c45b2f59f8c053d16",
+      "bytes": 5265584,
+      "read_scope": "Header duration and content hash only; waveform samples not processed."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4013_phone/metadata.json": {
+      "sha256": "02c5ff1809905bf9c156259dae2981892c26df5a211a5bd69e727afe950221b3",
+      "bytes": 3177,
+      "read_scope": "All field names and header/inference metadata."
+    },
+    "docs/datasets/klangio_complementarity/audio/recording_4013_line.wav": {
+      "sha256": "16e9a43e57e661e0aae40ae264ed75c37dba288b1431aec1ae55c96cadbdf590",
+      "bytes": 5265584,
+      "read_scope": "Header duration and content hash only; waveform samples not processed."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4013_line/metadata.json": {
+      "sha256": "1b246a924698a3ffe6b2230b6fba0d8f46112a66708bfa05c0c26e4ecc5d3c18",
+      "bytes": 3174,
+      "read_scope": "All field names and header/inference metadata."
+    },
+    "docs/datasets/klangio_complementarity/annotations/recording_4028.strums": {
+      "sha256": "3c5107a3bfda64388aa332cfe64d227eac864637152faef4b9303435c154d812",
+      "bytes": 3450,
+      "read_scope": "Full event annotation, raw mapping and bounded-reference checks."
+    },
+    "docs/datasets/klangio_complementarity/audio/recording_4028_phone.wav": {
+      "sha256": "7518380f34a2105a006a5487c37d05d64852b247d00b1497106a1be0802532a1",
+      "bytes": 5247944,
+      "read_scope": "Header duration and content hash only; waveform samples not processed."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4028_phone/metadata.json": {
+      "sha256": "e4ad0ab480ea8bc6bdcb4f7b68749b43722dcff98e4c77d55650aa32a6ef6590",
+      "bytes": 3176,
+      "read_scope": "All field names and header/inference metadata."
+    },
+    "docs/datasets/klangio_complementarity/audio/recording_4028_line.wav": {
+      "sha256": "e62d248c3d3174a48b3a397b99f35560de2c0ea7ef7624dbf3031ae600706b9a",
+      "bytes": 5247944,
+      "read_scope": "Header duration and content hash only; waveform samples not processed."
+    },
+    "results/complementary_evidence/external/confirmation/recording_4028_line/metadata.json": {
+      "sha256": "9c185b37846c23ae5eefddc6f70a1eb1dc5e8b7abba84882d4ad1c5b1fdb69e4",
+      "bytes": 3176,
+      "read_scope": "All field names and header/inference metadata."
+    }
+  },
+  "pinned_external_file_checks": {
+    "README.md": {
+      "actual_git_blob": "043e9841213cb966067067b20c487621e84efc99",
+      "pinned_git_blob": "68611efd45922b7b58fa16fadee53d1c496d50a8",
+      "matches_pinned_tree": false
+    },
+    "klangio/modules/strumming_crnn/data.py": {
+      "actual_git_blob": "fb34935eff3bf4a0e1146f3a1dfa0e7b0e25dcc4",
+      "pinned_git_blob": "fb34935eff3bf4a0e1146f3a1dfa0e7b0e25dcc4",
+      "matches_pinned_tree": true
+    },
+    "klangio/modules/strumming_crnn/lit.py": {
+      "actual_git_blob": "5d28df9884ebc19c77fe412298d75246b7aad1ef",
+      "pinned_git_blob": "5d28df9884ebc19c77fe412298d75246b7aad1ef",
+      "matches_pinned_tree": true
+    }
+  },
+  "exposed_recordings": [
+    "recording_1001",
+    "recording_1002",
+    "recording_1003",
+    "recording_1004",
+    "recording_1005",
+    "recording_1008",
+    "recording_1011",
+    "recording_1012",
+    "recording_1013",
+    "recording_1014",
+    "recording_1016",
+    "recording_1017",
+    "recording_1021",
+    "recording_1023",
+    "recording_1024",
+    "recording_1026",
+    "recording_2001",
+    "recording_2004",
+    "recording_2005",
+    "recording_2007",
+    "recording_2008",
+    "recording_2009",
+    "recording_2010",
+    "recording_2011",
+    "recording_2018",
+    "recording_2022",
+    "recording_2026",
+    "recording_4001",
+    "recording_4003",
+    "recording_4004",
+    "recording_4005",
+    "recording_4007",
+    "recording_4008",
+    "recording_4009",
+    "recording_4013",
+    "recording_4014",
+    "recording_4015",
+    "recording_4023",
+    "recording_4025",
+    "recording_4028"
+  ],
+  "result_recording_directories": [
+    "results/complementary_evidence/confirmation/predictions/recording_1005_line",
+    "results/complementary_evidence/confirmation/predictions/recording_1005_phone",
+    "results/complementary_evidence/confirmation/predictions/recording_1013_line",
+    "results/complementary_evidence/confirmation/predictions/recording_1013_phone",
+    "results/complementary_evidence/confirmation/predictions/recording_1017_line",
+    "results/complementary_evidence/confirmation/predictions/recording_1017_phone",
+    "results/complementary_evidence/confirmation/predictions/recording_1021_line",
+    "results/complementary_evidence/confirmation/predictions/recording_1021_phone",
+    "results/complementary_evidence/confirmation/predictions/recording_2004_line",
+    "results/complementary_evidence/confirmation/predictions/recording_2004_phone",
+    "results/complementary_evidence/confirmation/predictions/recording_2005_line",
+    "results/complementary_evidence/confirmation/predictions/recording_2005_phone",
+    "results/complementary_evidence/confirmation/predictions/recording_2008_line",
+    "results/complementary_evidence/confirmation/predictions/recording_2008_phone",
+    "results/complementary_evidence/confirmation/predictions/recording_2011_line",
+    "results/complementary_evidence/confirmation/predictions/recording_2011_phone",
+    "results/complementary_evidence/confirmation/predictions/recording_4007_line",
+    "results/complementary_evidence/confirmation/predictions/recording_4007_phone",
+    "results/complementary_evidence/confirmation/predictions/recording_4013_line",
+    "results/complementary_evidence/confirmation/predictions/recording_4013_phone",
+    "results/complementary_evidence/confirmation/predictions/recording_4015_line",
+    "results/complementary_evidence/confirmation/predictions/recording_4015_phone",
+    "results/complementary_evidence/confirmation/predictions/recording_4028_line",
+    "results/complementary_evidence/confirmation/predictions/recording_4028_phone",
+    "results/complementary_evidence/external/confirmation/recording_1005_line",
+    "results/complementary_evidence/external/confirmation/recording_1005_phone",
+    "results/complementary_evidence/external/confirmation/recording_1013_line",
+    "results/complementary_evidence/external/confirmation/recording_1013_phone",
+    "results/complementary_evidence/external/confirmation/recording_1017_line",
+    "results/complementary_evidence/external/confirmation/recording_1017_phone",
+    "results/complementary_evidence/external/confirmation/recording_1021_line",
+    "results/complementary_evidence/external/confirmation/recording_1021_phone",
+    "results/complementary_evidence/external/confirmation/recording_2004_line",
+    "results/complementary_evidence/external/confirmation/recording_2004_phone",
+    "results/complementary_evidence/external/confirmation/recording_2005_line",
+    "results/complementary_evidence/external/confirmation/recording_2005_phone",
+    "results/complementary_evidence/external/confirmation/recording_2008_line",
+    "results/complementary_evidence/external/confirmation/recording_2008_phone",
+    "results/complementary_evidence/external/confirmation/recording_2011_line",
+    "results/complementary_evidence/external/confirmation/recording_2011_phone",
+    "results/complementary_evidence/external/confirmation/recording_4007_line",
+    "results/complementary_evidence/external/confirmation/recording_4007_phone",
+    "results/complementary_evidence/external/confirmation/recording_4013_line",
+    "results/complementary_evidence/external/confirmation/recording_4013_phone",
+    "results/complementary_evidence/external/confirmation/recording_4015_line",
+    "results/complementary_evidence/external/confirmation/recording_4015_phone",
+    "results/complementary_evidence/external/confirmation/recording_4028_line",
+    "results/complementary_evidence/external/confirmation/recording_4028_phone",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_1001_line",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_1001_phone",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_1004_line",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_1004_phone",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_1008_line",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_1008_phone",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_1026_line",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_1026_phone",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_2001_line",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_2001_phone",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_2010_line",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_2010_phone",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_2018_line",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_2018_phone",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_2026_line",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_2026_phone",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_4005_line",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_4005_phone",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_4008_line",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_4008_phone",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_4009_line",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_4009_phone",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_4025_line",
+    "results/complementary_evidence/onset_confirmation_exposed/predictions/recording_4025_phone",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1002_line",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1002_phone",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1003_line",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1003_phone",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1011_line",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1011_phone",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1012_line",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1012_phone",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1014_line",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1014_phone",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1016_line",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1016_phone",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1023_line",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1023_phone",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1024_line",
+    "results/complementary_evidence/original_confirmation_exposed/predictions/recording_1024_phone",
+    "results/complementary_evidence/original_development/predictions/recording_2007_line",
+    "results/complementary_evidence/original_development/predictions/recording_2007_phone",
+    "results/complementary_evidence/original_development/predictions/recording_2009_line",
+    "results/complementary_evidence/original_development/predictions/recording_2009_phone",
+    "results/complementary_evidence/original_development/predictions/recording_2022_line",
+    "results/complementary_evidence/original_development/predictions/recording_2022_phone",
+    "results/complementary_evidence/original_development/predictions/recording_4001_line",
+    "results/complementary_evidence/original_development/predictions/recording_4001_phone",
+    "results/complementary_evidence/original_development/predictions/recording_4003_line",
+    "results/complementary_evidence/original_development/predictions/recording_4003_phone",
+    "results/complementary_evidence/original_development/predictions/recording_4004_line",
+    "results/complementary_evidence/original_development/predictions/recording_4004_phone",
+    "results/complementary_evidence/original_development/predictions/recording_4014_line",
+    "results/complementary_evidence/original_development/predictions/recording_4014_phone",
+    "results/complementary_evidence/original_development/predictions/recording_4023_line",
+    "results/complementary_evidence/original_development/predictions/recording_4023_phone",
+    "results/complementary_evidence/timing/predictions/recording_1005_line",
+    "results/complementary_evidence/timing/predictions/recording_1005_phone",
+    "results/complementary_evidence/timing/predictions/recording_1013_line",
+    "results/complementary_evidence/timing/predictions/recording_1013_phone",
+    "results/complementary_evidence/timing/predictions/recording_1017_line",
+    "results/complementary_evidence/timing/predictions/recording_1017_phone",
+    "results/complementary_evidence/timing/predictions/recording_1021_line",
+    "results/complementary_evidence/timing/predictions/recording_1021_phone",
+    "results/complementary_evidence/timing/predictions/recording_2004_line",
+    "results/complementary_evidence/timing/predictions/recording_2004_phone",
+    "results/complementary_evidence/timing/predictions/recording_2005_line",
+    "results/complementary_evidence/timing/predictions/recording_2005_phone",
+    "results/complementary_evidence/timing/predictions/recording_2008_line",
+    "results/complementary_evidence/timing/predictions/recording_2008_phone",
+    "results/complementary_evidence/timing/predictions/recording_2011_line",
+    "results/complementary_evidence/timing/predictions/recording_2011_phone",
+    "results/complementary_evidence/timing/predictions/recording_4007_line",
+    "results/complementary_evidence/timing/predictions/recording_4007_phone",
+    "results/complementary_evidence/timing/predictions/recording_4013_line",
+    "results/complementary_evidence/timing/predictions/recording_4013_phone",
+    "results/complementary_evidence/timing/predictions/recording_4015_line",
+    "results/complementary_evidence/timing/predictions/recording_4015_phone",
+    "results/complementary_evidence/timing/predictions/recording_4028_line",
+    "results/complementary_evidence/timing/predictions/recording_4028_phone",
+    "results/complementary_evidence/timing_development_cli_check/predictions/recording_2007_line",
+    "results/complementary_evidence/timing_development_cli_check/predictions/recording_2007_phone",
+    "results/onset_mechanisms/confirmation/predictions/recording_1001_line",
+    "results/onset_mechanisms/confirmation/predictions/recording_1001_phone",
+    "results/onset_mechanisms/confirmation/predictions/recording_1004_line",
+    "results/onset_mechanisms/confirmation/predictions/recording_1004_phone",
+    "results/onset_mechanisms/confirmation/predictions/recording_1008_line",
+    "results/onset_mechanisms/confirmation/predictions/recording_1008_phone",
+    "results/onset_mechanisms/confirmation/predictions/recording_1026_line",
+    "results/onset_mechanisms/confirmation/predictions/recording_1026_phone",
+    "results/onset_mechanisms/confirmation/predictions/recording_2001_line",
+    "results/onset_mechanisms/confirmation/predictions/recording_2001_phone",
+    "results/onset_mechanisms/confirmation/predictions/recording_2010_line",
+    "results/onset_mechanisms/confirmation/predictions/recording_2010_phone",
+    "results/onset_mechanisms/confirmation/predictions/recording_2018_line",
+    "results/onset_mechanisms/confirmation/predictions/recording_2018_phone",
+    "results/onset_mechanisms/confirmation/predictions/recording_2026_line",
+    "results/onset_mechanisms/confirmation/predictions/recording_2026_phone",
+    "results/onset_mechanisms/confirmation/predictions/recording_4005_line",
+    "results/onset_mechanisms/confirmation/predictions/recording_4005_phone",
+    "results/onset_mechanisms/confirmation/predictions/recording_4008_line",
+    "results/onset_mechanisms/confirmation/predictions/recording_4008_phone",
+    "results/onset_mechanisms/confirmation/predictions/recording_4009_line",
+    "results/onset_mechanisms/confirmation/predictions/recording_4009_phone",
+    "results/onset_mechanisms/confirmation/predictions/recording_4025_line",
+    "results/onset_mechanisms/confirmation/predictions/recording_4025_phone",
+    "results/onset_mechanisms/development/predictions/recording_2007_line",
+    "results/onset_mechanisms/development/predictions/recording_2007_phone",
+    "results/onset_mechanisms/development/predictions/recording_2009_line",
+    "results/onset_mechanisms/development/predictions/recording_2009_phone",
+    "results/onset_mechanisms/development/predictions/recording_2022_line",
+    "results/onset_mechanisms/development/predictions/recording_2022_phone",
+    "results/onset_mechanisms/development/predictions/recording_4001_line",
+    "results/onset_mechanisms/development/predictions/recording_4001_phone",
+    "results/onset_mechanisms/development/predictions/recording_4003_line",
+    "results/onset_mechanisms/development/predictions/recording_4003_phone",
+    "results/onset_mechanisms/development/predictions/recording_4004_line",
+    "results/onset_mechanisms/development/predictions/recording_4004_phone",
+    "results/onset_mechanisms/development/predictions/recording_4014_line",
+    "results/onset_mechanisms/development/predictions/recording_4014_phone",
+    "results/onset_mechanisms/development/predictions/recording_4023_line",
+    "results/onset_mechanisms/development/predictions/recording_4023_phone",
+    "results/onset_mechanisms/development_initial/predictions/recording_2007_line",
+    "results/onset_mechanisms/development_initial/predictions/recording_2007_phone",
+    "results/onset_mechanisms/development_initial/predictions/recording_2009_line",
+    "results/onset_mechanisms/development_initial/predictions/recording_2009_phone",
+    "results/onset_mechanisms/development_initial/predictions/recording_2022_line",
+    "results/onset_mechanisms/development_initial/predictions/recording_2022_phone",
+    "results/onset_mechanisms/development_initial/predictions/recording_4001_line",
+    "results/onset_mechanisms/development_initial/predictions/recording_4001_phone",
+    "results/onset_mechanisms/development_initial/predictions/recording_4003_line",
+    "results/onset_mechanisms/development_initial/predictions/recording_4003_phone",
+    "results/onset_mechanisms/development_initial/predictions/recording_4004_line",
+    "results/onset_mechanisms/development_initial/predictions/recording_4004_phone",
+    "results/onset_mechanisms/development_initial/predictions/recording_4014_line",
+    "results/onset_mechanisms/development_initial/predictions/recording_4014_phone",
+    "results/onset_mechanisms/development_initial/predictions/recording_4023_line",
+    "results/onset_mechanisms/development_initial/predictions/recording_4023_phone",
+    "results/onset_mechanisms/external/confirmation/recording_1001_line",
+    "results/onset_mechanisms/external/confirmation/recording_1001_phone",
+    "results/onset_mechanisms/external/confirmation/recording_1004_line",
+    "results/onset_mechanisms/external/confirmation/recording_1004_phone",
+    "results/onset_mechanisms/external/confirmation/recording_1008_line",
+    "results/onset_mechanisms/external/confirmation/recording_1008_phone",
+    "results/onset_mechanisms/external/confirmation/recording_1026_line",
+    "results/onset_mechanisms/external/confirmation/recording_1026_phone",
+    "results/onset_mechanisms/external/confirmation/recording_2001_line",
+    "results/onset_mechanisms/external/confirmation/recording_2001_phone",
+    "results/onset_mechanisms/external/confirmation/recording_2010_line",
+    "results/onset_mechanisms/external/confirmation/recording_2010_phone",
+    "results/onset_mechanisms/external/confirmation/recording_2018_line",
+    "results/onset_mechanisms/external/confirmation/recording_2018_phone",
+    "results/onset_mechanisms/external/confirmation/recording_2026_line",
+    "results/onset_mechanisms/external/confirmation/recording_2026_phone",
+    "results/onset_mechanisms/external/confirmation/recording_4005_line",
+    "results/onset_mechanisms/external/confirmation/recording_4005_phone",
+    "results/onset_mechanisms/external/confirmation/recording_4008_line",
+    "results/onset_mechanisms/external/confirmation/recording_4008_phone",
+    "results/onset_mechanisms/external/confirmation/recording_4009_line",
+    "results/onset_mechanisms/external/confirmation/recording_4009_phone",
+    "results/onset_mechanisms/external/confirmation/recording_4025_line",
+    "results/onset_mechanisms/external/confirmation/recording_4025_phone",
+    "results/strumming_comparison/confirmation/predictions/recording_1002_line",
+    "results/strumming_comparison/confirmation/predictions/recording_1002_phone",
+    "results/strumming_comparison/confirmation/predictions/recording_1003_line",
+    "results/strumming_comparison/confirmation/predictions/recording_1003_phone",
+    "results/strumming_comparison/confirmation/predictions/recording_1011_line",
+    "results/strumming_comparison/confirmation/predictions/recording_1011_phone",
+    "results/strumming_comparison/confirmation/predictions/recording_1012_line",
+    "results/strumming_comparison/confirmation/predictions/recording_1012_phone",
+    "results/strumming_comparison/confirmation/predictions/recording_1014_line",
+    "results/strumming_comparison/confirmation/predictions/recording_1014_phone",
+    "results/strumming_comparison/confirmation/predictions/recording_1016_line",
+    "results/strumming_comparison/confirmation/predictions/recording_1016_phone",
+    "results/strumming_comparison/confirmation/predictions/recording_1023_line",
+    "results/strumming_comparison/confirmation/predictions/recording_1023_phone",
+    "results/strumming_comparison/confirmation/predictions/recording_1024_line",
+    "results/strumming_comparison/confirmation/predictions/recording_1024_phone",
+    "results/strumming_comparison/development/grid/recording_2007_line",
+    "results/strumming_comparison/development/grid/recording_2007_phone",
+    "results/strumming_comparison/development/grid/recording_2009_line",
+    "results/strumming_comparison/development/grid/recording_2009_phone",
+    "results/strumming_comparison/development/grid/recording_2022_line",
+    "results/strumming_comparison/development/grid/recording_2022_phone",
+    "results/strumming_comparison/development/grid/recording_4001_line",
+    "results/strumming_comparison/development/grid/recording_4001_phone",
+    "results/strumming_comparison/development/grid/recording_4003_line",
+    "results/strumming_comparison/development/grid/recording_4003_phone",
+    "results/strumming_comparison/development/grid/recording_4004_line",
+    "results/strumming_comparison/development/grid/recording_4004_phone",
+    "results/strumming_comparison/development/grid/recording_4014_line",
+    "results/strumming_comparison/development/grid/recording_4014_phone",
+    "results/strumming_comparison/development/grid/recording_4023_line",
+    "results/strumming_comparison/development/grid/recording_4023_phone",
+    "results/strumming_comparison/development/predictions/recording_2007_line",
+    "results/strumming_comparison/development/predictions/recording_2007_phone",
+    "results/strumming_comparison/development/predictions/recording_2009_line",
+    "results/strumming_comparison/development/predictions/recording_2009_phone",
+    "results/strumming_comparison/development/predictions/recording_2022_line",
+    "results/strumming_comparison/development/predictions/recording_2022_phone",
+    "results/strumming_comparison/development/predictions/recording_4001_line",
+    "results/strumming_comparison/development/predictions/recording_4001_phone",
+    "results/strumming_comparison/development/predictions/recording_4003_line",
+    "results/strumming_comparison/development/predictions/recording_4003_phone",
+    "results/strumming_comparison/development/predictions/recording_4004_line",
+    "results/strumming_comparison/development/predictions/recording_4004_phone",
+    "results/strumming_comparison/development/predictions/recording_4014_line",
+    "results/strumming_comparison/development/predictions/recording_4014_phone",
+    "results/strumming_comparison/development/predictions/recording_4023_line",
+    "results/strumming_comparison/development/predictions/recording_4023_phone",
+    "results/strumming_comparison/external/confirmation/recording_1002_line",
+    "results/strumming_comparison/external/confirmation/recording_1002_phone",
+    "results/strumming_comparison/external/confirmation/recording_1003_line",
+    "results/strumming_comparison/external/confirmation/recording_1003_phone",
+    "results/strumming_comparison/external/confirmation/recording_1011_line",
+    "results/strumming_comparison/external/confirmation/recording_1011_phone",
+    "results/strumming_comparison/external/confirmation/recording_1012_line",
+    "results/strumming_comparison/external/confirmation/recording_1012_phone",
+    "results/strumming_comparison/external/confirmation/recording_1014_line",
+    "results/strumming_comparison/external/confirmation/recording_1014_phone",
+    "results/strumming_comparison/external/confirmation/recording_1016_line",
+    "results/strumming_comparison/external/confirmation/recording_1016_phone",
+    "results/strumming_comparison/external/confirmation/recording_1023_line",
+    "results/strumming_comparison/external/confirmation/recording_1023_phone",
+    "results/strumming_comparison/external/confirmation/recording_1024_line",
+    "results/strumming_comparison/external/confirmation/recording_1024_phone",
+    "results/strumming_comparison/external/development/recording_2007_line",
+    "results/strumming_comparison/external/development/recording_2007_phone",
+    "results/strumming_comparison/external/development/recording_2009_line",
+    "results/strumming_comparison/external/development/recording_2009_phone",
+    "results/strumming_comparison/external/development/recording_2022_line",
+    "results/strumming_comparison/external/development/recording_2022_phone",
+    "results/strumming_comparison/external/development/recording_4001_line",
+    "results/strumming_comparison/external/development/recording_4001_phone",
+    "results/strumming_comparison/external/development/recording_4003_line",
+    "results/strumming_comparison/external/development/recording_4003_phone",
+    "results/strumming_comparison/external/development/recording_4004_line",
+    "results/strumming_comparison/external/development/recording_4004_phone",
+    "results/strumming_comparison/external/development/recording_4014_line",
+    "results/strumming_comparison/external/development/recording_4014_phone",
+    "results/strumming_comparison/external/development/recording_4023_line",
+    "results/strumming_comparison/external/development/recording_4023_phone",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1002_line",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1002_phone",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1003_line",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1003_phone",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1011_line",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1011_phone",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1012_line",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1012_phone",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1014_line",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1014_phone",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1016_line",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1016_phone",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1023_line",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1023_phone",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1024_line",
+    "results/strumming_comparison/timing_confirmation/predictions/recording_1024_phone",
+    "results/strumming_comparison/timing_development_check/predictions/recording_2007_line",
+    "results/strumming_comparison/timing_development_check/predictions/recording_2007_phone"
+  ],
+  "remaining_eligible_by_group": {
+    "1": [
+      "recording_1006",
+      "recording_1007",
+      "recording_1009",
+      "recording_1010",
+      "recording_1015",
+      "recording_1018",
+      "recording_1019",
+      "recording_1020",
+      "recording_1025",
+      "recording_1027",
+      "recording_1028"
+    ],
+    "2": [
+      "recording_2002",
+      "recording_2003",
+      "recording_2006",
+      "recording_2012",
+      "recording_2013",
+      "recording_2014",
+      "recording_2015",
+      "recording_2016",
+      "recording_2017",
+      "recording_2019",
+      "recording_2020",
+      "recording_2021",
+      "recording_2023",
+      "recording_2024",
+      "recording_2025",
+      "recording_2027",
+      "recording_2028"
+    ],
+    "4": [
+      "recording_4002",
+      "recording_4006",
+      "recording_4010",
+      "recording_4012",
+      "recording_4016",
+      "recording_4017",
+      "recording_4018",
+      "recording_4019",
+      "recording_4020",
+      "recording_4021",
+      "recording_4022",
+      "recording_4024",
+      "recording_4027"
+    ]
+  },
+  "remaining_ineligible": [
+    {
+      "recording": "recording_4011",
+      "recording_group": "4",
+      "events": 241,
+      "first_onset": 0.5141269841269835,
+      "last_onset": 58.07639455782313,
+      "chord_changes": 0,
+      "repeated_strums": 240,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.48761904761904873,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj"
+      ]
+    }
+  ],
+  "frame_inventory": [
+    {
+      "root": "results/strumming_comparison/external/development",
+      "audio_files": 16,
+      "frames": 94682,
+      "events": 2052,
+      "frame_archive_bytes": 9935782,
+      "array_bytes": 10992584
+    },
+    {
+      "root": "results/strumming_comparison/external/confirmation",
+      "audio_files": 16,
+      "frames": 102632,
+      "events": 2208,
+      "frame_archive_bytes": 10719843,
+      "array_bytes": 11914784
+    },
+    {
+      "root": "results/onset_mechanisms/external/confirmation",
+      "audio_files": 24,
+      "frames": 146458,
+      "events": 3572,
+      "frame_archive_bytes": 15355601,
+      "array_bytes": 17003336
+    },
+    {
+      "root": "results/complementary_evidence/external/confirmation",
+      "audio_files": 24,
+      "frames": 146162,
+      "events": 3381,
+      "frame_archive_bytes": 15327428,
+      "array_bytes": 16969000
+    }
+  ],
+  "outlier_checks": [
+    {
+      "recording": "recording_4013",
+      "filename_group": "4",
+      "unknown_conditions": [
+        "capo",
+        "physical_tuning",
+        "instrument_model",
+        "title",
+        "performer_identity"
+      ],
+      "manifest_performer": null,
+      "manifest_tempo_bpm": null,
+      "manifest_technique": null,
+      "raw_to_project_labels": {
+        "A-major": "A:maj",
+        "E-major": "E:maj",
+        "D-major": "D:maj"
+      },
+      "channels": {
+        "phone": {
+          "audio_seconds": 59.7,
+          "scoreable_start": 0.5684807256235818,
+          "scoreable_end": 58.13074829931973,
+          "scoreable_seconds": 57.56226757369615,
+          "scoreable_percent": 96.41920866615769,
+          "scored_chord_changes": 23,
+          "annotated_events": 145,
+          "detected_events": 145,
+          "nearest_detected_onsets_within_50ms": 145,
+          "median_detection_minus_annotation_ms": 2.8336837664753034,
+          "median_frame_max_chord_score": 0.0017088607419282198
+        },
+        "line": {
+          "audio_seconds": 59.7,
+          "scoreable_start": 0.5684807256235818,
+          "scoreable_end": 58.13074829931973,
+          "scoreable_seconds": 57.56226757369615,
+          "scoreable_percent": 96.41920866615769,
+          "scored_chord_changes": 23,
+          "annotated_events": 145,
+          "detected_events": 146,
+          "nearest_detected_onsets_within_50ms": 145,
+          "median_detection_minus_annotation_ms": 1.3661110806637566,
+          "median_frame_max_chord_score": 0.0012364028953015804
+        }
+      }
+    },
+    {
+      "recording": "recording_4028",
+      "filename_group": "4",
+      "unknown_conditions": [
+        "capo",
+        "physical_tuning",
+        "instrument_model",
+        "title",
+        "performer_identity"
+      ],
+      "manifest_performer": null,
+      "manifest_tempo_bpm": null,
+      "manifest_technique": null,
+      "raw_to_project_labels": {
+        "F-major": "F:maj",
+        "Bb-major": "A#:maj",
+        "C-major": "C:maj"
+      },
+      "channels": {
+        "phone": {
+          "audio_seconds": 59.5,
+          "scoreable_start": 0.5836281179138325,
+          "scoreable_end": 58.0762358276644,
+          "scoreable_seconds": 57.492607709750565,
+          "scoreable_percent": 96.62623144495893,
+          "scored_chord_changes": 11,
+          "annotated_events": 121,
+          "detected_events": 122,
+          "nearest_detected_onsets_within_50ms": 121,
+          "median_detection_minus_annotation_ms": -0.21698690055416137,
+          "median_frame_max_chord_score": 0.0002506874152459204
+        },
+        "line": {
+          "audio_seconds": 59.5,
+          "scoreable_start": 0.5836281179138325,
+          "scoreable_end": 58.0762358276644,
+          "scoreable_seconds": 57.492607709750565,
+          "scoreable_percent": 96.62623144495893,
+          "scored_chord_changes": 11,
+          "annotated_events": 121,
+          "detected_events": 121,
+          "nearest_detected_onsets_within_50ms": 121,
+          "median_detection_minus_annotation_ms": 4.503168811062608,
+          "median_frame_max_chord_score": 0.00038953765761107206
+        }
+      }
+    }
+  ],
+  "not_read": [
+    "Release movement CSV bytes for4013/4028",
+    "Complete checkpoint training logs",
+    "Fresh external literature/resource search",
+    "Manual listening/chord validation"
+  ],
+  "fresh_confirmation_selected": false,
+  "new_predictions_run": false,
+  "frozen_files_modified": false,
+  "note_sha256": "145b4743f8222e906c7f696ae60244c2cc58823f0becc3da3ade66812ab1239e"
+}

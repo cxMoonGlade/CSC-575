@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "sources": {
+    "docs/research/whole_change_2026-12-08/sequence_resolution_certificate.py": "0029b05d265be5e634b7ec763d1f90900bb30ca48414b06fc7473a5f536e906f",
+    "tests/test_sequence_resolution_certificate.py": "98d3712ccf902ff3dd7b7292175634ebc22e1928245c17217db0ef6b81598b47",
+    "docs/research/whole_change_2026-12-08/edge_reliability.py": "1c2efffb4f05da8db329b342e36964d87909f613eb364d5041c82960e696b036"
+  },
+  "sources_unchanged": true,
+  "process_wall_seconds": 0.5244274120777845,
+  "command": [
+    "/home/cx/Documents/csc475/Proj/../.venv-strumming/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_sequence_resolution_certificate.py",
+    "--junitxml=/home/cx/Documents/csc475/Proj/results/whole_change/sequence_resolution_certificate_pre_execution_tests/junit.xml"
+  ],
+  "process_exit_status": 0,
+  "tests": 15,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0
+}

@@ -1,0 +1,91 @@
+{
+  "accounting": "Internal phases are nested in process wall and must not be added to it. audio_to_intervals includes the four neural subphases. WAV write includes roundtrip I/O; other hashing, pair validation and imports remain in stage/process wall. Core stages mean prepare/render/infer/observe/evaluate plus the failed startup. Independent audit outer time is recorded separately after this command exits; unrecorded preparation/freezing effort is not claimed complete.",
+  "additional_unassigned_time_files": [],
+  "historical_research_cost_complete": false,
+  "internal_stage_wall_seconds": {
+    "evaluate": 0.9887685179710388,
+    "infer": 35.04346319101751,
+    "observe": 27.8175742123276,
+    "render": 12.015113543719053
+  },
+  "missing_process_stages": [],
+  "nested_phase_sums": {
+    "audio_loading_resampling_seconds": 0.5349202025681734,
+    "audio_to_intervals_seconds": 30.13027679733932,
+    "decoder_seconds": {
+      "joint_model": 0.018879109993577003,
+      "projection_viterbi": 0.3926918860524893,
+      "raw_P": 0.0197695791721344
+    },
+    "enframe_seconds": 0.06342157907783985,
+    "model_loading_seconds": 0.9421313516795635,
+    "native_cell_aggregation_seconds": 0.09023865684866905,
+    "network_including_spectrogram_seconds": 29.26403284445405,
+    "per_clip_read_and_verification_seconds": 1.6411290615797043,
+    "postprocessing_seconds": 0.267571073025465,
+    "projection_extraction_including_io_resampling_seconds": 26.41495429351926,
+    "render_source_load_seconds": 0.02236258052289486,
+    "rendering_seconds": 1.0141115207225084,
+    "warmup_seconds": 0.23742708377540112,
+    "wav_write_including_roundtrip_seconds": 6.440341239795089
+  },
+  "process_reports": {
+    "evaluate": {
+      "exit_status": 0.0,
+      "maximum_rss_kb": 138648.0,
+      "path": "results/whole_change/continued_source/evaluate_time.txt",
+      "sha256": "585b5d6b2117f52e7db1a38f795c29c09d9b744a6fb4e334be5ab655b3571304",
+      "system_seconds": 0.16,
+      "user_seconds": 4.98,
+      "wall_seconds": 1.86
+    },
+    "infer": {
+      "exit_status": 0.0,
+      "maximum_rss_kb": 1720024.0,
+      "path": "results/whole_change/continued_source/infer_time.txt",
+      "sha256": "7f6c8f55ed678079cc6f5c45299fa9e83ea64ab4841339dd5929bf84e777f6dc",
+      "system_seconds": 1.07,
+      "user_seconds": 38.85,
+      "wall_seconds": 36.61
+    },
+    "observe": {
+      "exit_status": 0.0,
+      "maximum_rss_kb": 271832.0,
+      "path": "results/whole_change/continued_source/observe_time.txt",
+      "sha256": "55b35232d92546f1184b556219c934a85c04f462ef8d65915853753a289ffb5d",
+      "system_seconds": 4.13,
+      "user_seconds": 28.11,
+      "wall_seconds": 28.92
+    },
+    "prepare": {
+      "exit_status": 0.0,
+      "maximum_rss_kb": 117076.0,
+      "path": "results/whole_change/continued_source/prepare_time.txt",
+      "sha256": "ce946ad516141a2453dc9f74fb3422ddc613ddde6a237fbb4bda58ac3159c63a",
+      "system_seconds": 0.05,
+      "user_seconds": 3.78,
+      "wall_seconds": 0.49
+    },
+    "prepare_failed": {
+      "exit_status": 1.0,
+      "maximum_rss_kb": 19524.0,
+      "path": "results/whole_change/continued_source/prepare_wrong_environment_time.txt",
+      "sha256": "d8e8da2208bdca808f7a2ed31ff724fd4117cfbdcdfcad05d15292d8e61f680e",
+      "system_seconds": 0.0,
+      "user_seconds": 0.02,
+      "wall_seconds": 0.02
+    },
+    "render": {
+      "exit_status": 0.0,
+      "maximum_rss_kb": 149136.0,
+      "path": "results/whole_change/continued_source/render_time.txt",
+      "sha256": "88d717806dfa3429cb702016391ccb816b9f139d8012abbbf9ec3e79e26af222",
+      "system_seconds": 2.96,
+      "user_seconds": 7.52,
+      "wall_seconds": 12.52
+    }
+  },
+  "recorded_core_stage_process_coverage_complete": true,
+  "reported_process_wall_sum_seconds": 80.42,
+  "scope": "This continued-source construction workflow, including its recorded failed startup; not historical research cost"
+}

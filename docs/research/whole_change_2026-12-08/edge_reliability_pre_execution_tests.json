@@ -1,0 +1,31 @@
+{
+  "artifacts": {
+    "results/whole_change/edge_reliability_pre_execution_tests/console.log": "587e0ea33da474ed9bde61b6bf83671448fb3c5b01d980e745c69a15222f1fe8",
+    "results/whole_change/edge_reliability_pre_execution_tests/junit.xml": "e3d5079e569556806fb9133948d803a76d12a7472156747541d4dcdef37d771e"
+  },
+  "command": [
+    "../.venv-strumming/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_edge_reliability.py",
+    "--junitxml=results/whole_change/edge_reliability_pre_execution_tests/junit.xml"
+  ],
+  "elapsed_seconds": 0.49240369722247124,
+  "errors": 0,
+  "failures": 0,
+  "passed": 16,
+  "process_exit": 0,
+  "skipped": 0,
+  "sources": {
+    "docs/research/whole_change_2026-12-08/edge_reliability.py": "1c2efffb4f05da8db329b342e36964d87909f613eb364d5041c82960e696b036",
+    "docs/research/whole_change_2026-12-08/edge_reliability_protocol.md": "8d6d7ae85734f95de09014b3a8f8e6cd7874d604aa1997ae74725effef934117",
+    "tests/test_edge_reliability.py": "338713260f8a73d3d3bef954864d48ad434c14b90e787f378079d057aa468f36"
+  },
+  "sources_unchanged": true,
+  "status": "passed",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  }
+}

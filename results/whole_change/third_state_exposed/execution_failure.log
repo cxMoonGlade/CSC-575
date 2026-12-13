@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-06/third_state_exposed.py", line 516, in <module>
+    main()
+    ~~~~^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-06/third_state_exposed.py", line 512, in main
+    {"freeze": freeze, "check": check, "run": run}[args.stage](args.output)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-06/third_state_exposed.py", line 424, in run
+    check_observables(data, previous)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-06/third_state_exposed.py", line 203, in check_observables
+    raise AssertionError(f"Inherited observable changed: {key}")
+AssertionError: Inherited observable changed: runs

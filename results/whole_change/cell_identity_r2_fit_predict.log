@@ -1,0 +1,20 @@
+{"completed_fits": 1, "expected_fits": 870, "heldout_group": "idmt:classical_1", "method": "point_F", "elapsed_seconds": 9.334585079923272}
+{"completed_fits": 2, "expected_fits": 870, "heldout_group": "idmt:classical_1", "method": "point_C", "elapsed_seconds": 9.453417019918561}
+{"completed_fits": 3, "expected_fits": 870, "heldout_group": "idmt:classical_1", "method": "point_FC", "elapsed_seconds": 10.930564034730196}
+{"completed_fits": 4, "expected_fits": 870, "heldout_group": "idmt:classical_1", "method": "cell_F", "elapsed_seconds": 12.290991207584739}
+{"completed_fits": 5, "expected_fits": 870, "heldout_group": "idmt:classical_1", "method": "cell_C", "elapsed_seconds": 12.404718639329076}
+{"completed_fits": 6, "expected_fits": 870, "heldout_group": "idmt:classical_1", "method": "cell_FC", "elapsed_seconds": 13.86206422187388}
+{"completed_fits": 7, "expected_fits": 870, "heldout_group": "idmt:classical_2", "method": "point_F", "elapsed_seconds": 15.211321260780096}
+{"completed_fits": 8, "expected_fits": 870, "heldout_group": "idmt:classical_2", "method": "point_C", "elapsed_seconds": 15.323524484410882}
+Traceback (most recent call last):
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/cell_identity_study_r2.py", line 202, in <module>
+    main()
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/cell_identity_study_r2.py", line 197, in main
+    result = getattr(original, args.stage)(args.study.resolve())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/cell_identity_study.py", line 427, in fit_predict
+    fitted = head.fit_softmax(h_train, data["targets"][train_mask], data["group_ids"][train_mask],
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/cell_identity_head_r2.py", line 229, in fit_softmax
+    raise NumericalFitError(_safe(report))
+cell_identity_head_r2.NumericalFitError: optimizer_failure

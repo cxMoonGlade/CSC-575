@@ -1,0 +1,10 @@
+{
+  "scope": "All three harmful, both-anchor-agreement candidates from anchor_reliability; post-diagnostic source/reference consistency audit only.",
+  "selection": "4025_phone A-E-A; 4013_phone D-A-D; 4013_line E-D-E. None omitted on the basis of spectral results.",
+  "windows": "One central 4096-sample Hann window per left, middle and right neural run, at 22050 Hz. This 0.18576-s window fits the shortest 0.20075-s run. Both audio channels use exactly the same absolute windows for each case.",
+  "fft": "8192 points, including zero padding; physical window length remains 4096 samples. Top20 local maxima between 65 and 2095 Hz, with three-bin log-parabola frequency interpolation. No alternate window or parameter search.",
+  "harmonics": "Save the nearest integer-ratio relationship to every lower selected peak, reporting the best residual continuously. This is possible harmonic structure, not identification of a fundamental.",
+  "source_check": "Verify audio Git blob and annotation SHA256 against each fixed manifest; reconstruct continuous reference from original strums and compare with saved reference intervals. Retain neighboring original events and full window reference overlap.",
+  "model_context": "Retain saved neural events, neural interval labels and full-run projection summaries. Their support differs from the central FFT window and is explicitly recorded.",
+  "boundary": "Spectral components, harmonics, voicing, tuning, source labels and reference construction are kept distinct. No annotation is changed or declared wrong; no new model predictions or unused audio are evaluated."
+}

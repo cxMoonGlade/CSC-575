@@ -1,0 +1,16 @@
+Completed 20 held-out groups, 80 fits
+Completed 40 held-out groups, 160 fits
+Completed 60 held-out groups, 240 fits
+Traceback (most recent call last):
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/action_evidence.py", line 472, in <module>
+    try: result=prepare(args.study,test_record=args.test_record) if args.stage=="prepare" else globals()[args.stage](args.study)
+                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/action_evidence.py", line 358, in fit_predict
+    white,fitted=fit_one(x,statistics,idx,target,training_ids,represented,columns); active_report=fitted["report"]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/action_evidence.py", line 323, in fit_one
+    fitted=head.fit_softmax(h, targets, group_ids, training_groups, backend="numpy")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/cell_identity_head_r3.py", line 229, in fit_softmax
+    raise NumericalFitError(_safe(report))
+cell_identity_head_r3.NumericalFitError: gradient_gate

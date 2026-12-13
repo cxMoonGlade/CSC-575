@@ -1,0 +1,107 @@
+{
+  "completed_study_sha256": "019b75979d504787230797389ab3e91d1f350e341330214af68f5a2b669a0203",
+  "selection_sha256": "b3805e5054e95066ebd3b0cfa66caf7ce56f8564ff3bc5a04769f3ff748df507",
+  "protocol_sha256": "10ac37fe2366414df3cf696a972fcd0d9a7e8b1547a73fb59fa430199a3f19d1",
+  "results_sha256": "6a90b6f5c77e52da27acf00b9009cf714ed5529595382775f3a7c7b949015139",
+  "costs_sha256": "a96d642011988bf79701a6a7ab3b62c14f27e72c0382d12c7298cf634424fb43",
+  "generator_sha256": "818c5480143089449d653e56aaa61e48c73c87d7adef7a5b1883ec4df277ae58",
+  "html": "playback.html",
+  "html_sha256": "f24e965d7660b3048d3ba1887608d8ff43217a25ba2b4245dffe70bbb0e38699",
+  "examples": [
+    {
+      "sequence": "primary_b6_r00_o48_harmonic_a0.5_e0_root",
+      "condition": {
+        "sequence": "primary_b6_r00_o48_harmonic_a0.5_e0_root",
+        "dataset": "primary",
+        "bank": 6,
+        "seed": 2026120310,
+        "tonic": 0,
+        "register": 48,
+        "timbre": "harmonic",
+        "third": 0.5,
+        "seventh": 0.0,
+        "voicing": "root",
+        "split": "confirmation"
+      },
+      "audio_file": "primary_b6_r00_o48_harmonic_a0.5_e0_root.wav",
+      "audio_sha256": "87ae80bd2ac9127992aeb724f4b0ac9274358fe29a4fe084226db316aad10fcd",
+      "recorded_audio_sha256": "87ae80bd2ac9127992aeb724f4b0ac9274358fe29a4fe084226db316aad10fcd",
+      "restored_peak_timestamp": 1796291080,
+      "decoded_samples_match_renderer": true,
+      "float32_samples_sha256": "21ecb0de671cc1f86cbc07e806bbff7f48e137ec4f98d22c8eb348b15d5f2a01",
+      "saved_track_sha256": {
+        "reference.csv": "16f003d6de304de9b5d7679ee4440ec77bf0cea2783204d2e14139be57547ecd",
+        "triad_raw.csv": "d56ad3c4e512f320061ebbb03d50b5d753a91a286b57fa7e40919751670e67f9",
+        "pooled_raw.csv": "be91d3abe838d49d41976f6e335e676848d5a102b7eb86f75f748263bfc06b95",
+        "triad_shared.csv": "b044247babf64834f3411705eb3d98b2164fd07e8fd81670260438f4d38d408d",
+        "pooled_shared.csv": "7cc915bb574929a5d8aeb6d05c443a59640d5be539f1578e181962d733794d94",
+        "triad_calibrated.csv": "d56ad3c4e512f320061ebbb03d50b5d753a91a286b57fa7e40919751670e67f9",
+        "pooled_calibrated.csv": "d9eb306a19128b06ac871bc861c50756236465bd14826673f854d06b82fd31d7"
+      }
+    },
+    {
+      "sequence": "primary_b6_r00_o48_harmonic_a0.5_e1_root",
+      "condition": {
+        "sequence": "primary_b6_r00_o48_harmonic_a0.5_e1_root",
+        "dataset": "primary",
+        "bank": 6,
+        "seed": 2026120310,
+        "tonic": 0,
+        "register": 48,
+        "timbre": "harmonic",
+        "third": 0.5,
+        "seventh": 1.0,
+        "voicing": "root",
+        "split": "confirmation"
+      },
+      "audio_file": "primary_b6_r00_o48_harmonic_a0.5_e1_root.wav",
+      "audio_sha256": "7baa092340d1a254c6ce466ec07d5bd7da7c55ab6279022368e19cfa46529bae",
+      "recorded_audio_sha256": "7baa092340d1a254c6ce466ec07d5bd7da7c55ab6279022368e19cfa46529bae",
+      "restored_peak_timestamp": 1796291103,
+      "decoded_samples_match_renderer": true,
+      "float32_samples_sha256": "66cb136dd63a0bc003f93e21729cb90b5a9e0bdf75260db7ce16d1f9e661782b",
+      "saved_track_sha256": {
+        "reference.csv": "16f003d6de304de9b5d7679ee4440ec77bf0cea2783204d2e14139be57547ecd",
+        "triad_raw.csv": "92c55e7e765ff8ab87d40d5295a6d6a19b45d182e36eee5c5dfe54bb00beb5a5",
+        "pooled_raw.csv": "f0edf1524433ed14b3da9b30a5cea5848c3549c3e51ec872113a20549dcfd0aa",
+        "triad_shared.csv": "e1dfab81950e344a7940205224689dc8b8fdcc08500cd847603ac89fa3ebd9f3",
+        "pooled_shared.csv": "36e546109fd8de4eba179786f31293f8d2389794ab0d93cb8fa0f56b93025a62",
+        "triad_calibrated.csv": "38faebd908803dd9b9e85e5a966d6a4de9f607cfa07479ffe5b8a263d72c3808",
+        "pooled_calibrated.csv": "847f28f3af1c56f1a4feeaef78fcb158e7f77fd29fafd8bba25dfb0f072947df"
+      }
+    },
+    {
+      "sequence": "sixth_b10_r00_o48_harmonic_a1_e1_root",
+      "condition": {
+        "sequence": "sixth_b10_r00_o48_harmonic_a1_e1_root",
+        "dataset": "sixth",
+        "bank": 10,
+        "seed": 2026120314,
+        "tonic": 0,
+        "register": 48,
+        "timbre": "harmonic",
+        "third": 1.0,
+        "seventh": 1.0,
+        "voicing": "root",
+        "split": "confirmation"
+      },
+      "audio_file": "sixth_b10_r00_o48_harmonic_a1_e1_root.wav",
+      "audio_sha256": "0000d12dd04ffa246c26aa621f24a81dd9d1e2b1601a634b1455aa9792c15f1f",
+      "recorded_audio_sha256": "0000d12dd04ffa246c26aa621f24a81dd9d1e2b1601a634b1455aa9792c15f1f",
+      "restored_peak_timestamp": 1796291072,
+      "decoded_samples_match_renderer": true,
+      "float32_samples_sha256": "7f8f2affcbf7f7223ef014fa7891ba183dc1e082502c8d9372b2cba3f2ec54ea",
+      "saved_track_sha256": {
+        "reference.csv": "310675878ca945dfbda1c4aa2c775ee06125119393688a77cc6c18358a397f67",
+        "triad_raw.csv": "4ab00633819f06ad1df8de9fbed109b3d5cf0d36ceadc2f611918d906146bff7",
+        "pooled_raw.csv": "2bdaf28da416d21000ed5bd248e2f10b103e829d9a9c36b7ae6a4dd5c3518df5",
+        "triad_shared.csv": "c7137ad4a83ee4bc7a6fd784a5665488169f4081857996fe282689241ff1fa6c",
+        "pooled_shared.csv": "28d24472b488ca8d6b77247df37be834b5cd5bbb827e9edc4c8578f441e5701c",
+        "triad_calibrated.csv": "04285de2c9e41174cbbfa82418ba097007dab737e780e1c04febc44a9d4c1f4f",
+        "pooled_calibrated.csv": "28d24472b488ca8d6b77247df37be834b5cd5bbb827e9edc4c8578f441e5701c"
+      }
+    }
+  ],
+  "audio": "Frozen synthesis, unchanged float32 samples; WAV PEAK timestamps restored when needed to match recorded file hashes.",
+  "predictions": "Saved confirmation intervals for three cases fixed before inspecting results."
+}

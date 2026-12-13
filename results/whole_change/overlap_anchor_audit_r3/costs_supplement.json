@@ -1,0 +1,115 @@
+{
+  "all_measured_audit_attempt_seconds": 41.309999999999995,
+  "audit_attempts": [
+    {
+      "directory": "results/whole_change/overlap_anchor_audit",
+      "external": {
+        "elapsed_seconds": 0.76,
+        "exit_status": 1.0,
+        "max_rss_kib": 113232.0
+      },
+      "internal_wall_seconds": 0.3818977940827608,
+      "status": "failed"
+    },
+    {
+      "directory": "results/whole_change/overlap_anchor_audit_r2",
+      "external": {
+        "elapsed_seconds": 20.74,
+        "exit_status": 1.0,
+        "max_rss_kib": 650724.0
+      },
+      "internal_wall_seconds": 19.900800347328186,
+      "status": "failed"
+    },
+    {
+      "directory": "results/whole_change/overlap_anchor_audit_r3",
+      "external": {
+        "elapsed_seconds": 19.81,
+        "exit_status": 0.0,
+        "max_rss_kib": 650960.0
+      },
+      "internal_wall_seconds": 19.40975114144385,
+      "status": "passed"
+    }
+  ],
+  "experiment_stage_seconds": 18.419999999999998,
+  "input_sha256": {
+    "docs/research/whole_change_2026-12-08/overlap_anchor_audit.py": "86ce711536e451d15ade751107b468381931568175f8c35745d74cd423be5088",
+    "docs/research/whole_change_2026-12-08/overlap_anchor_audit_costs.py": "961883c2bd2af6af6401a00d4c97675f4d4ff6f08bc416afce882f0e7bfa7007",
+    "docs/research/whole_change_2026-12-08/overlap_anchor_pre_execution_tests.json": "e83d6ff912609b43bc40fcb6c7b692058acd84dac208dd1e3ee96400e670dce3",
+    "results/whole_change/overlap_anchor/annotation_complete.json": "45d0fb48f7ebf74d7471ae0cfc0fc8fee66a671def41ce5e346f0dc2e3b854c1",
+    "results/whole_change/overlap_anchor/freeze.json": "8463013771a3a637c7a4d3d4559267b38340ec7ded36c541bcb2d2d9e5425c73",
+    "results/whole_change/overlap_anchor/observations_complete.json": "6a8f048d4929ae07502fe50077ffd87c6368ca953ad7b991ea0cd8b9c4feb14c",
+    "results/whole_change/overlap_anchor_annotate_time.txt": "314fc10bedcdbcb8aedf4f5fa458890243a31720d397287c4d70ccaf9e8dac7a",
+    "results/whole_change/overlap_anchor_audit/audit_source.py": "973e07c6e993d88607b879eb560d2029abf91f6178c1d4ea7edf6dcbe2d3f00b",
+    "results/whole_change/overlap_anchor_audit/failure_diagnosis.json": "6a1f6367f0253e7b7502e1b376d9674ba15c603a8e84367c3497d1e1e616d8c1",
+    "results/whole_change/overlap_anchor_audit/run.json": "c2538b6207e2991ffccb894e1c35f9926c24ce5887269aa6d45ed770781a67d6",
+    "results/whole_change/overlap_anchor_audit_r2/audit_source.py": "4b037202ff2e15e4411f8623a9982f44cb698904b2ba26f5cbc40b0c555abdc1",
+    "results/whole_change/overlap_anchor_audit_r2/failure_diagnosis.json": "f9962e6dcb57f37c577950d7a8e1b8d108d93fb599339b4fdd271eceafa97a7c",
+    "results/whole_change/overlap_anchor_audit_r2/run.json": "64869929d8c9657a52ad3a981854b45868e0305fbe6bb16b7b0ae5aa9001b14b",
+    "results/whole_change/overlap_anchor_audit_r2_time.txt": "26d14df7012e6b603765d57e78163c98dbe7cbba44747ccd5d773c235e55318d",
+    "results/whole_change/overlap_anchor_audit_r3/run.json": "0244585636ff02d14c53b0f2121f090cc10e530ec37c4c242a7bb8885e919d4d",
+    "results/whole_change/overlap_anchor_audit_r3_time.txt": "5d13e3020d63ee7aaec7f29efdd5a242180a187956a8f819ef401fa5735ad1db",
+    "results/whole_change/overlap_anchor_audit_time.txt": "8ee760f6e85d6fa187e7557c2d5b8a52fe0261ae5ae99b946a59e7143eb43f20",
+    "results/whole_change/overlap_anchor_observe_time.txt": "e2850a24aeeeb6f3d860aee64608b23ca2cbf1ca0ba9b1ed0c8bfdea4f06fb19",
+    "results/whole_change/overlap_anchor_prepare_time.txt": "71ae2e8c4a84d3eef0412a3753d9b9c3245134cad18e273c8bb36b5f32f9ab34"
+  },
+  "measured_experiment_and_audits_seconds": 59.72999999999999,
+  "nested_annotation_seconds": {
+    "post_validation_seconds_nested": 0.049777572974562645,
+    "pre_validation_seconds_nested": 0.38605563528835773,
+    "record_seconds_including_io": 13.295389460399747
+  },
+  "nested_observation_seconds": {
+    "load_seconds": 0.4255855828523636,
+    "observation_and_consistency_seconds": 1.0546202715486288,
+    "output_hash_seconds_nested": 0.03956185467541218,
+    "post_validation_seconds_nested": 0.04874749109148979,
+    "pre_validation_seconds_nested": 0.06628958135843277,
+    "write_seconds": 1.201724724844098
+  },
+  "pre_execution_test_wrapper_seconds_separate": 0.7589091993868351,
+  "scope": "GNU wall times are added once. Nested phases are explanatory only. Failed audit attempts are included; no experiment stage failed. Developer validation is separate. Audit repair/read-only diagnostic previews were not timed; this is not total research cost. User/system CPU times were not recorded.",
+  "stage_external": {
+    "annotate": {
+      "elapsed_seconds": 15.26,
+      "exit_status": 0.0,
+      "max_rss_kib": 627600.0
+    },
+    "observe": {
+      "elapsed_seconds": 2.9,
+      "exit_status": 0.0,
+      "max_rss_kib": 43608.0
+    },
+    "prepare": {
+      "elapsed_seconds": 0.26,
+      "exit_status": 0.0,
+      "max_rss_kib": 56604.0
+    }
+  },
+  "stage_internal_seconds": {
+    "annotate": 14.775263199582696,
+    "observe": 2.8378135412931442,
+    "prepare": 0.19780927523970604
+  },
+  "status": "recorded",
+  "storage": {
+    "bytes": 559687444,
+    "scope": "Apparent observation/annotation artifact bytes; excludes prior inputs, source snapshots, logs, completion markers and audit outputs.",
+    "stages": {
+      "annotations": {
+        "bytes": 467191415,
+        "files": 420
+      },
+      "observations": {
+        "bytes": 92496029,
+        "files": 419
+      }
+    }
+  },
+  "supplement_internal_seconds_before_write": 0.004506349563598633,
+  "unitemized_internal_seconds": {
+    "annotate": 1.0440405309200287,
+    "observe": 0.0012840349227190018
+  }
+}

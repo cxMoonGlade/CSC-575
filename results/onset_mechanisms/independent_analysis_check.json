@@ -1,0 +1,472 @@
+{
+  "status": "passed",
+  "checks": 58,
+  "scope": "Separate direct duration differences, shared reference-event sets, matched timing means, and 10000 paired-performance bootstrap draws agree with the analysis for both splits. No significance tests were performed.",
+  "analysis_source_sha256": "6a07092aef10a7d92e1ccb5e4a4f22f5350d734edd5a2ec45efc5412faf7b01c",
+  "comparisons": [
+    {
+      "split": "development",
+      "first": "frame_viterbi",
+      "second": "constant_shift",
+      "paired_performances": 8,
+      "common_matches": 135,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "frame_viterbi",
+      "second": "snap_simple",
+      "paired_performances": 8,
+      "common_matches": 125,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "frame_viterbi",
+      "second": "snap_learned",
+      "paired_performances": 8,
+      "common_matches": 139,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "constant_shift",
+      "second": "snap_simple",
+      "paired_performances": 8,
+      "common_matches": 132,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "constant_shift",
+      "second": "snap_learned",
+      "paired_performances": 8,
+      "common_matches": 164,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "simple_midpoint_raw",
+      "second": "simple_mean_raw",
+      "paired_performances": 8,
+      "common_matches": 68,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "simple_midpoint_shared",
+      "second": "simple_mean_shared",
+      "paired_performances": 8,
+      "common_matches": 136,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "simple_midpoint_calibrated",
+      "second": "simple_mean_calibrated",
+      "paired_performances": 8,
+      "common_matches": 131,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "simple_mean_shared",
+      "second": "simple_normalized_shared",
+      "paired_performances": 8,
+      "common_matches": 141,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "simple_mean_calibrated",
+      "second": "simple_normalized_calibrated",
+      "paired_performances": 8,
+      "common_matches": 141,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "snap_simple",
+      "second": "simple_normalized_calibrated",
+      "paired_performances": 8,
+      "common_matches": 135,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "learned_midpoint_raw",
+      "second": "learned_mean_raw",
+      "paired_performances": 8,
+      "common_matches": 135,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "learned_midpoint_shared",
+      "second": "learned_mean_shared",
+      "paired_performances": 8,
+      "common_matches": 174,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "learned_midpoint_calibrated",
+      "second": "learned_mean_calibrated",
+      "paired_performances": 8,
+      "common_matches": 169,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "learned_mean_shared",
+      "second": "learned_normalized_shared",
+      "paired_performances": 8,
+      "common_matches": 177,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "learned_mean_calibrated",
+      "second": "learned_normalized_calibrated",
+      "paired_performances": 8,
+      "common_matches": 177,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "snap_learned",
+      "second": "learned_normalized_calibrated",
+      "paired_performances": 8,
+      "common_matches": 174,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "simple_midpoint_raw",
+      "second": "simple_midpoint_shared",
+      "paired_performances": 8,
+      "common_matches": 75,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "simple_midpoint_raw",
+      "second": "simple_midpoint_calibrated",
+      "paired_performances": 8,
+      "common_matches": 76,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "simple_mean_raw",
+      "second": "simple_mean_shared",
+      "paired_performances": 8,
+      "common_matches": 83,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "simple_mean_raw",
+      "second": "simple_mean_calibrated",
+      "paired_performances": 8,
+      "common_matches": 83,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "simple_normalized_raw",
+      "second": "simple_normalized_shared",
+      "paired_performances": 8,
+      "common_matches": 83,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "simple_normalized_raw",
+      "second": "simple_normalized_calibrated",
+      "paired_performances": 8,
+      "common_matches": 83,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "learned_midpoint_raw",
+      "second": "learned_midpoint_shared",
+      "paired_performances": 8,
+      "common_matches": 146,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "learned_midpoint_raw",
+      "second": "learned_midpoint_calibrated",
+      "paired_performances": 8,
+      "common_matches": 147,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "learned_mean_raw",
+      "second": "learned_mean_shared",
+      "paired_performances": 8,
+      "common_matches": 145,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "learned_mean_raw",
+      "second": "learned_mean_calibrated",
+      "paired_performances": 8,
+      "common_matches": 145,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "learned_normalized_raw",
+      "second": "learned_normalized_shared",
+      "paired_performances": 8,
+      "common_matches": 145,
+      "passed": true
+    },
+    {
+      "split": "development",
+      "first": "learned_normalized_raw",
+      "second": "learned_normalized_calibrated",
+      "paired_performances": 8,
+      "common_matches": 145,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "frame_viterbi",
+      "second": "constant_shift",
+      "paired_performances": 12,
+      "common_matches": 171,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "frame_viterbi",
+      "second": "snap_simple",
+      "paired_performances": 12,
+      "common_matches": 156,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "frame_viterbi",
+      "second": "snap_learned",
+      "paired_performances": 12,
+      "common_matches": 177,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "constant_shift",
+      "second": "snap_simple",
+      "paired_performances": 12,
+      "common_matches": 166,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "constant_shift",
+      "second": "snap_learned",
+      "paired_performances": 12,
+      "common_matches": 196,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "simple_midpoint_raw",
+      "second": "simple_mean_raw",
+      "paired_performances": 12,
+      "common_matches": 127,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "simple_midpoint_shared",
+      "second": "simple_mean_shared",
+      "paired_performances": 12,
+      "common_matches": 163,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "simple_midpoint_calibrated",
+      "second": "simple_mean_calibrated",
+      "paired_performances": 12,
+      "common_matches": 161,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "simple_mean_shared",
+      "second": "simple_normalized_shared",
+      "paired_performances": 12,
+      "common_matches": 166,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "simple_mean_calibrated",
+      "second": "simple_normalized_calibrated",
+      "paired_performances": 12,
+      "common_matches": 166,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "snap_simple",
+      "second": "simple_normalized_calibrated",
+      "paired_performances": 12,
+      "common_matches": 162,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "learned_midpoint_raw",
+      "second": "learned_mean_raw",
+      "paired_performances": 12,
+      "common_matches": 164,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "learned_midpoint_shared",
+      "second": "learned_mean_shared",
+      "paired_performances": 12,
+      "common_matches": 203,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "learned_midpoint_calibrated",
+      "second": "learned_mean_calibrated",
+      "paired_performances": 12,
+      "common_matches": 201,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "learned_mean_shared",
+      "second": "learned_normalized_shared",
+      "paired_performances": 12,
+      "common_matches": 206,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "learned_mean_calibrated",
+      "second": "learned_normalized_calibrated",
+      "paired_performances": 12,
+      "common_matches": 206,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "snap_learned",
+      "second": "learned_normalized_calibrated",
+      "paired_performances": 12,
+      "common_matches": 200,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "simple_midpoint_raw",
+      "second": "simple_midpoint_shared",
+      "paired_performances": 12,
+      "common_matches": 139,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "simple_midpoint_raw",
+      "second": "simple_midpoint_calibrated",
+      "paired_performances": 12,
+      "common_matches": 143,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "simple_mean_raw",
+      "second": "simple_mean_shared",
+      "paired_performances": 12,
+      "common_matches": 133,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "simple_mean_raw",
+      "second": "simple_mean_calibrated",
+      "paired_performances": 12,
+      "common_matches": 133,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "simple_normalized_raw",
+      "second": "simple_normalized_shared",
+      "paired_performances": 12,
+      "common_matches": 133,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "simple_normalized_raw",
+      "second": "simple_normalized_calibrated",
+      "paired_performances": 12,
+      "common_matches": 133,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "learned_midpoint_raw",
+      "second": "learned_midpoint_shared",
+      "paired_performances": 12,
+      "common_matches": 165,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "learned_midpoint_raw",
+      "second": "learned_midpoint_calibrated",
+      "paired_performances": 12,
+      "common_matches": 167,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "learned_mean_raw",
+      "second": "learned_mean_shared",
+      "paired_performances": 12,
+      "common_matches": 169,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "learned_mean_raw",
+      "second": "learned_mean_calibrated",
+      "paired_performances": 12,
+      "common_matches": 169,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "learned_normalized_raw",
+      "second": "learned_normalized_shared",
+      "paired_performances": 12,
+      "common_matches": 169,
+      "passed": true
+    },
+    {
+      "split": "confirmation",
+      "first": "learned_normalized_raw",
+      "second": "learned_normalized_calibrated",
+      "paired_performances": 12,
+      "common_matches": 169,
+      "passed": true
+    }
+  ]
+}

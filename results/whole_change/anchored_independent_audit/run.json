@@ -1,0 +1,19 @@
+{
+  "populations_audited": [
+    "exposed",
+    "idmt"
+  ],
+  "verified_files": 6257,
+  "gates": {
+    "primary_klangio_joint_and_every_match_identity": true,
+    "every_control_preserves_duration_and_match_identity": true,
+    "idmt_pooled_duration_and_every_file_match_identity": true
+  },
+  "all_required_gates_available": true,
+  "all_required_gates_pass": true,
+  "audit_wall_before_final_write_seconds": 2.3519670125097036,
+  "prediction_methods_run": false,
+  "new_predictions_persisted": false,
+  "scope": "Read-only verification of existing outputs. Isolated ABA effects are evaluator-only counterfactuals; no new selector or score search.",
+  "artifact_manifest_sha256": "cae7ea24f4f3bdc20911c64fd794e22cdca37d38829149a899616802e07decc5"
+}

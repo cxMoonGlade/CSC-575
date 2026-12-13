@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Development: recording_4003_line</title><style>
+body{font:16px system-ui,sans-serif;max-width:1200px;margin:2rem auto;padding:0 1rem;color:#182831;background:#fafbfc}
+h1{font-size:1.6rem}p{line-height:1.5}audio,svg{width:100%}svg{background:white;cursor:crosshair}
+button,input,select{font:inherit}button{cursor:pointer;padding:.4rem .7rem}input{width:7.5rem}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin:1rem 0}
+.note,.credits{color:#465767}.current{font-variant-numeric:tabular-nums}.legend{display:flex;flex-wrap:wrap;gap:1rem;font-size:.9rem}
+.swatch{display:inline-block;width:.9em;height:.9em;margin-right:.3em;border:1px solid #667}
+#message{min-height:1.5em;color:#8a280f}.timeline-title{margin-bottom:.25rem;font-size:1rem}
+</style></head><body><h1>Development: recording_4003_line</h1><p>Largest change in full-recording accuracy: Combined minus Frame + Viterbi = +3.60 percentage points. The initial 8-second excerpt maximizes label disagreement. The released model used this corpus during training/validation.</p>
+<p class="note">Reference intervals are derived from annotated strumming events.</p>
+<audio id="audio" controls preload="metadata" src="recording_4003_line.wav"></audio>
+<p class="current" id="current">0.00 s</p>
+<div class="legend"><span><i class="swatch" style="background:#c8e5c6"></i>Scored chord</span>
+<span><i class="swatch" style="background:#f5ce8e"></i>Scored N</span>
+<span><i class="swatch" style="background:#d9c8ee"></i>Unsupported reference</span>
+<span><i class="swatch" style="background:#e5e8ea"></i>Unannotated</span></div>
+<h2 class="timeline-title">Full recording</h2>
+<svg id="overview" role="img" aria-label="Full recording with reference coverage and saved predictions"></svg>
+<div class="controls"><label>Interval <select id="examples"></select></label>
+<label>Start (s) <input id="start" type="number" min="0" step="0.01"></label>
+<label>End (s) <input id="end" type="number" min="0" step="0.01"></label>
+<button id="focus">Focus interval</button><button id="play-range">Play interval</button>
+<button id="play-context">Play with 1 s context</button><button id="whole">Show whole recording</button></div>
+<p id="message" role="status"></p>
+<h2 class="timeline-title" id="zoom-title">Selected interval</h2>
+<svg id="detail" role="img" aria-label="Selected interval with reference coverage and saved predictions"></svg>
+<p>Click either timeline to seek. Interval playback stops at its end. Chord names retain the saved labels; the coverage row uses the major/minor scoring vocabulary.</p>
+<p class="credits">Audio: <a href="https://github.com/Klangio/guitar-strumming-transcription">Klangio guitar strumming recordings</a>, Sebastian Murgul, Johannes Schimper and Michael Heizmann.
+<a href="https://github.com/Klangio/guitar-strumming-transcription#license">Dataset-specific terms are not separately stated in the repository</a>. To play the recording, place <code>recording_4003_line.wav</code> beside this page.</p>
+<script id="payload" type="application/json">{"duration": 61.35, "tracks": [["Reference", [[0.5048299319727887, 3.52342403628118, "E:maj"], [3.52342403628118, 6.472358276643991, "B:maj"], [6.472358276643991, 9.467732426303856, "A:maj"], [9.467732426303856, 12.46310657596372, "B:maj"], [12.46310657596372, 15.504920634920635, "E:maj"], [15.504920634920635, 18.47707482993198, "B:maj"], [18.47707482993198, 21.49566893424036, "A:maj"], [21.49566893424036, 24.514263038548755, "B:maj"], [24.514263038548755, 27.48641723356009, "E:maj"], [27.48641723356009, 30.48179138321996, "B:maj"], [30.48179138321996, 33.47716553287982, "A:maj"], [33.47716553287982, 36.49575963718821, "B:maj"], [36.49575963718821, 39.49113378684808, "E:maj"], [39.49113378684808, 42.48650793650794, "B:maj"], [42.48650793650794, 45.50510204081632, "A:maj"], [45.50510204081632, 48.50047619047619, "B:maj"], [48.50047619047619, 51.47263038548753, "E:maj"], [51.47263038548753, 54.49122448979592, "B:maj"], [54.49122448979592, 57.44015873015873, "A:maj"], [57.44015873015873, 59.34419501133787, "B:maj"]]], ["Frame + Viterbi", [[0.0, 3.4017233560090707, "E:maj"], [3.4017233560090707, 6.373877551020408, "B:maj"], [6.373877551020408, 9.369251700680273, "A:maj"], [9.369251700680273, 12.294965986394558, "B:maj"], [12.294965986394558, 15.429659863945577, "E:maj"], [15.429659863945577, 18.37859410430839, "B:maj"], [18.37859410430839, 21.466848072562357, "A:maj"], [21.466848072562357, 24.29968253968254, "B:maj"], [24.29968253968254, 27.364716553287984, "E:maj"], [27.364716553287984, 30.313650793650794, "B:maj"], [30.313650793650794, 33.378684807256235, "A:maj"], [33.378684807256235, 36.281179138321995, "B:maj"], [36.281179138321995, 39.39265306122449, "E:maj"], [39.39265306122449, 42.36480725623583, "B:maj"], [42.36480725623583, 45.42984126984127, "A:maj"], [45.42984126984127, 48.28589569160998, "B:maj"], [48.28589569160998, 51.35092970521542, "E:maj"], [51.35092970521542, 54.323083900226756, "B:maj"], [54.323083900226756, 57.36489795918367, "A:maj"], [57.36489795918367, 61.35, "B:maj"]]], ["Onset segments", [[0.0, 0.46439909297052157, "N"], [0.46439909297052157, 3.4829931972789114, "E:maj"], [3.4829931972789114, 6.246167800453515, "B:maj"], [6.246167800453515, 6.292607709750567, "B:min"], [6.292607709750567, 6.455147392290249, "G:maj"], [6.455147392290249, 9.195102040816327, "A:maj"], [9.195102040816327, 9.450521541950113, "D:maj"], [9.450521541950113, 12.19047619047619, "B:maj"], [12.19047619047619, 12.422675736961452, "G:maj"], [12.422675736961452, 15.51092970521542, "E:maj"], [15.51092970521542, 18.297324263038547, "B:maj"], [18.297324263038547, 18.45986394557823, "E:maj"], [18.45986394557823, 21.478458049886623, "A:maj"], [21.478458049886623, 24.264852607709752, "B:maj"], [24.264852607709752, 27.46920634920635, "E:maj"], [27.46920634920635, 30.209160997732425, "B:maj"], [30.209160997732425, 30.48780045351474, "E:maj"], [30.48780045351474, 33.22775510204082, "A:maj"], [33.22775510204082, 33.41351473922902, "D:maj"], [33.41351473922902, 36.29278911564626, "B:maj"], [36.29278911564626, 36.432108843537414, "G#:maj"], [36.432108843537414, 39.172063492063494, "E:maj"], [39.172063492063494, 39.47392290249433, "E:min"], [39.47392290249433, 42.283537414965984, "B:maj"], [42.283537414965984, 42.4692970521542, "E:maj"], [42.4692970521542, 42.515736961451246, "C#:min"], [42.515736961451246, 45.255691609977326, "A:maj"], [45.255691609977326, 45.48789115646259, "A:min"], [45.48789115646259, 48.22784580498866, "B:maj"], [48.22784580498866, 48.4368253968254, "D#:maj"], [48.4368253968254, 51.478639455782314, "E:maj"], [51.478639455782314, 54.24181405895692, "B:maj"], [54.24181405895692, 54.474013605442174, "E:min"], [54.474013605442174, 57.42294784580499, "A:maj"], [57.42294784580499, 61.35, "B:maj"]]], ["Onset + Viterbi", [[0.0, 0.46439909297052157, "N"], [0.46439909297052157, 3.4829931972789114, "E:maj"], [3.4829931972789114, 6.455147392290249, "B:maj"], [6.455147392290249, 9.450521541950113, "A:maj"], [9.450521541950113, 12.422675736961452, "B:maj"], [12.422675736961452, 15.51092970521542, "E:maj"], [15.51092970521542, 18.45986394557823, "B:maj"], [18.45986394557823, 21.478458049886623, "A:maj"], [21.478458049886623, 24.264852607709752, "B:maj"], [24.264852607709752, 27.46920634920635, "E:maj"], [27.46920634920635, 30.209160997732425, "B:maj"], [30.209160997732425, 33.41351473922902, "A:maj"], [33.41351473922902, 36.29278911564626, "B:maj"], [36.29278911564626, 39.47392290249433, "E:maj"], [39.47392290249433, 42.4692970521542, "B:maj"], [42.4692970521542, 45.48789115646259, "A:maj"], [45.48789115646259, 48.22784580498866, "B:maj"], [48.22784580498866, 51.478639455782314, "E:maj"], [51.478639455782314, 54.24181405895692, "B:maj"], [54.24181405895692, 57.42294784580499, "A:maj"], [57.42294784580499, 61.35, "B:maj"]]], ["Joint model", [[0.0, 0.505769670009613, "N"], [0.505769670009613, 3.5055227279663086, "E:maj"], [3.5055227279663086, 6.491966724395752, "B:maj"], [6.491966724395752, 9.45786190032959, "A:maj"], [9.45786190032959, 12.485625267028809, "B:maj"], [12.485625267028809, 15.523594856262207, "E:maj"], [15.523594856262207, 18.490562438964844, "B:maj"], [18.490562438964844, 21.50173568725586, "A:maj"], [21.50173568725586, 24.498798370361328, "B:maj"], [24.498798370361328, 27.4918270111084, "E:maj"], [27.4918270111084, 30.511945724487305, "B:maj"], [30.511945724487305, 33.47517013549805, "A:maj"], [33.47517013549805, 36.48127746582031, "B:maj"], [36.48127746582031, 39.498863220214844, "E:maj"], [39.498863220214844, 42.511356353759766, "B:maj"], [42.511356353759766, 45.509159088134766, "A:maj"], [45.509159088134766, 48.48716354370117, "B:maj"], [48.48716354370117, 51.4835205078125, "E:maj"], [51.4835205078125, 54.482784271240234, "B:maj"], [54.482784271240234, 57.4569091796875, "A:maj"], [57.4569091796875, 61.35, "B:maj"]]], ["Combined", [[0.0, 0.505769670009613, "N"], [0.505769670009613, 3.5055227279663086, "E:maj"], [3.5055227279663086, 6.491966724395752, "B:maj"], [6.491966724395752, 9.45786190032959, "A:maj"], [9.45786190032959, 12.485625267028809, "B:maj"], [12.485625267028809, 15.523594856262207, "E:maj"], [15.523594856262207, 18.490562438964844, "B:maj"], [18.490562438964844, 21.50173568725586, "A:maj"], [21.50173568725586, 24.498798370361328, "B:maj"], [24.498798370361328, 27.4918270111084, "E:maj"], [27.4918270111084, 30.511945724487305, "B:maj"], [30.511945724487305, 33.47517013549805, "A:maj"], [33.47517013549805, 36.48127746582031, "B:maj"], [36.48127746582031, 39.498863220214844, "E:maj"], [39.498863220214844, 42.511356353759766, "B:maj"], [42.511356353759766, 45.509159088134766, "A:maj"], [45.509159088134766, 48.48716354370117, "B:maj"], [48.48716354370117, 51.4835205078125, "E:maj"], [51.4835205078125, 54.482784271240234, "B:maj"], [54.482784271240234, 57.4569091796875, "A:maj"], [57.4569091796875, 61.35, "B:maj"]]]], "coverage": [[0.0, 0.5048299319727887, "unannotated"], [0.5048299319727887, 59.34419501133787, "chord"], [59.34419501133787, 61.35, "unannotated"]], "focus": [[23.00482993197279, 31.00482993197279]], "sourceNC": false}</script><script>
+const data=JSON.parse(document.getElementById('payload').textContent),audio=document.getElementById('audio');
+const width=1150,left=140,inner=995,rowHeight=39,ns='http://www.w3.org/2000/svg';
+const roots=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
+const enharmonic={Db:1,Eb:3,Gb:6,Ab:8,Bb:10,Cb:11,Fb:4,'E#':5,'B#':0};
+const statusNames={chord:'Chord',N:data.sourceNC?'NC → N':'N',unsupported:'Unsupported',unannotated:'Unannotated'};
+const statusColors={chord:'#c8e5c6',N:'#f5ce8e',unsupported:'#d9c8ee',unannotated:'#e5e8ea'};
+const views=[];let zoom=[0,data.duration],clipEnd=null,frame=null;
+const startInput=document.getElementById('start'),endInput=document.getElementById('end'),message=document.getElementById('message');
+startInput.max=endInput.max=data.duration;
+function element(svg,tag,attrs,text){const e=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;svg.appendChild(e);return e;}
+function color(label){if(label==='N')return'#f5ce8e';const name=label.split(':')[0],root=enharmonic[name]??roots.indexOf(name);return root<0?'#ddd':`hsl(${root*30} 48% ${label.endsWith(':min')?68:83}%)`;}
+function draw(id,range){
+ const svg=document.getElementById(id);svg.replaceChildren();const rows=[['Coverage',data.coverage],...data.tracks];
+ const span=range[1]-range[0];svg.setAttribute('viewBox',`0 0 ${width} ${rows.length*rowHeight+27}`);
+ rows.forEach(([name,intervals],i)=>{element(svg,'text',{x:2,y:i*rowHeight+25,'font-size':13},name);
+ intervals.forEach(([a,b,label])=>{const begin=Math.max(a,range[0]),end=Math.min(b,range[1]);if(end<=begin)return;
+ const x=left+(begin-range[0])/span*inner,w=(end-begin)/span*inner;
+ const rect=element(svg,'rect',{x,y:i*rowHeight+4,width:w,height:32,fill:i===0?statusColors[label]:color(label),stroke:'#84929b','stroke-width':.5});
+ const title=document.createElementNS(ns,'title');title.textContent=`${i===0?statusNames[label]:label}: ${a.toFixed(3)}–${b.toFixed(3)} s`;rect.appendChild(title);
+ const text=i===0?statusNames[label]:label;if(w>Math.max(30,text.length*6.1))element(svg,'text',{x:x+w/2,y:i*rowHeight+25,'text-anchor':'middle','font-size':11},text);
+ });});
+ for(let i=0;i<=5;i++){const t=range[0]+i*span/5;element(svg,'text',{x:left+i*inner/5,y:rows.length*rowHeight+18,'text-anchor':'middle','font-size':11},`${t.toFixed(1)} s`);}
+ const cursor=element(svg,'line',{y1:0,y2:rows.length*rowHeight,stroke:'#141b22','stroke-width':2});
+ const view={id,svg,range,cursor};const old=views.findIndex(v=>v.id===id);if(old<0)views.push(view);else views[old]=view;
+ svg.onclick=event=>{const box=svg.getBoundingClientRect(),x=(event.clientX-box.left)/box.width*width;if(x<left||x>left+inner)return;clipEnd=null;audio.currentTime=Math.max(range[0],Math.min(range[1],range[0]+(x-left)/inner*span));update();};
+ update();
+}
+function update(){
+ if(clipEnd!==null&&audio.currentTime>=clipEnd){const stop=clipEnd;clipEnd=null;audio.pause();audio.currentTime=stop;}
+ for(const view of views){const x=left+(audio.currentTime-view.range[0])/(view.range[1]-view.range[0])*inner;view.cursor.setAttribute('x1',x);view.cursor.setAttribute('x2',x);view.cursor.setAttribute('visibility',x>=left&&x<=left+inner?'visible':'hidden');}
+ document.getElementById('current').textContent=`${audio.currentTime.toFixed(2)} / ${data.duration.toFixed(2)} s`;
+}
+function animate(){frame=null;update();if(!audio.paused)frame=requestAnimationFrame(animate);}
+audio.addEventListener('play',()=>{if(frame===null)frame=requestAnimationFrame(animate);});
+audio.addEventListener('pause',()=>{if(frame!==null)cancelAnimationFrame(frame);frame=null;update();});
+audio.addEventListener('timeupdate',update);audio.addEventListener('seeked',update);
+function selected(){const a=Number(startInput.value),b=Math.min(Number(endInput.value),data.duration);if(!Number.isFinite(a)||!Number.isFinite(b)||a<0||b<=a||Number(endInput.value)>data.duration+1e-8){message.textContent='Choose a start and end inside the recording.';return null;}message.textContent='';return[a,b];}
+function focus(range){zoom=[Math.max(0,range[0]-1),Math.min(data.duration,range[1]+1)];draw('detail',zoom);document.getElementById('zoom-title').textContent=`Selected interval: ${range[0].toFixed(2)}–${range[1].toFixed(2)} s (1 s context)`;}
+function choose(i){const range=data.focus[i];startInput.value=range[0].toFixed(9);endInput.value=range[1].toFixed(9);focus(range);}
+const examples=document.getElementById('examples');data.focus.forEach(([a,b],i)=>{const option=document.createElement('option');option.value=i;option.textContent=`${i+1}: ${a.toFixed(2)}–${b.toFixed(2)} s`;examples.appendChild(option);});
+examples.addEventListener('change',()=>choose(Number(examples.value)));
+document.getElementById('focus').onclick=()=>{const range=selected();if(range)focus(range);};
+async function playRange(context){const range=selected();if(!range)return;focus(range);audio.pause();audio.currentTime=Math.max(0,range[0]-context);clipEnd=Math.min(data.duration,range[1]+context);try{await audio.play();}catch(error){clipEnd=null;message.textContent=`Playback failed: ${error.message}`;}}
+document.getElementById('play-range').onclick=()=>playRange(0);
+document.getElementById('play-context').onclick=()=>playRange(1);
+document.getElementById('whole').onclick=()=>{clipEnd=null;draw('detail',[0,data.duration]);document.getElementById('zoom-title').textContent='Whole recording';};
+audio.addEventListener('error',()=>{message.textContent='The browser could not decode the embedded WAV file.';});
+draw('overview',[0,data.duration]);choose(0);
+</script></body></html>

@@ -1,0 +1,55 @@
+{
+  "N": 38567,
+  "actual_data_read": false,
+  "backend_gradient_max_abs_difference": 1.942890293094024e-16,
+  "candidate_predictions_evaluated": false,
+  "classes": 24,
+  "construction_arrays_exact_R2": true,
+  "d": 780,
+  "environment": {
+    "cpu_threads": 1,
+    "device": "NVIDIA GeForce RTX 5090",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torch": "2.11.0+cu128"
+  },
+  "evaluations": 14,
+  "fit_arrays_sha256": "5da41751ad804844b273ac0906d4dbb8c47ea2642b0b9ceeff9777034185473f",
+  "fit_report_sha256": "323f520830934c7f7d3bd610fe93543db5a620f91633d153417d240db9ac8428",
+  "generated_inputs_sha256": "23e913848042d19d5ed3a8e9f0a104ce3a84d487b9d69c8c2c381a200d810d05",
+  "grad_inf": 4.492996693548912e-07,
+  "groups": 145,
+  "interpretation": "One fixed synthetic R3 optimizer validation on exactly the R2 arrays, not efficacy evidence or a guarantee for real fits. No competing recipe, warm start, restart or alternate solver was run.",
+  "iterations": 13,
+  "max_rss_kib": 2421820,
+  "objective": 407.3495587512474,
+  "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+  "options": {
+    "ftol": 0.0,
+    "gtol": 1e-06,
+    "maxiter": 1000
+  },
+  "rank": 780,
+  "recipe_role": "Exact R2 data construction reused; optimizer metadata is superseded only by R3 OPTIONS.",
+  "recipe_sha256": "01f170e13440e473f1baf19fc99382099bf6d5f7ad3724847ee72bd6d35d6d9b",
+  "seconds": {
+    "construction_seconds": 0.2687771748751402,
+    "fit_outer_seconds": 0.5639957394450903,
+    "generated_input_hash_seconds": 0.05674652010202408,
+    "group_statistics_seconds": 0.9121271464973688,
+    "transform_seconds": 0.7167154457420111,
+    "whitening_seconds": 0.1977839581668377
+  },
+  "sources": {
+    "docs/research/whole_change_2026-12-08/cell_identity_head.py": "bc2719e829d31e3fdb38e9a97703a7aa1e2c8149cdfa283622b26ffdedd03c4c",
+    "docs/research/whole_change_2026-12-08/cell_identity_head_r2.py": "ce9111cdd20fafd6584ec67b5f3a7c605ad9145c2f25bfbc13b9082cdc0d80ab",
+    "docs/research/whole_change_2026-12-08/cell_identity_head_r2_synthetic_fit.py": "bcb12f948d16756b4df5d5b89a400d0d2b5b01fef3f0fca1b0154acb8c906801",
+    "docs/research/whole_change_2026-12-08/cell_identity_head_r2_synthetic_recipe.json": "01f170e13440e473f1baf19fc99382099bf6d5f7ad3724847ee72bd6d35d6d9b",
+    "docs/research/whole_change_2026-12-08/cell_identity_head_r3.py": "8c13efdbc1def5073e53045005660eb4c0938b32d424577409f6ac1bcd917f8a",
+    "docs/research/whole_change_2026-12-08/cell_identity_head_r3_synthetic_fit.py": "b3359b8809321ffab878b3ea274bc4a04800e45d12a0a10b9991d7d72eaaebd8",
+    "results/whole_change/cell_identity_r2_synthetic_fit/generated_inputs.json": "23e913848042d19d5ed3a8e9f0a104ce3a84d487b9d69c8c2c381a200d810d05",
+    "tests/test_cell_identity_head_r3.py": "f712c7f7741ecad3bb42e217c30460fa05c5fa67e259d495e46265f82eef3f97"
+  },
+  "status": "passed",
+  "wall_seconds_before_run_write": 3.398472072556615
+}

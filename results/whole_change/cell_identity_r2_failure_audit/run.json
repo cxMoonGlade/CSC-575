@@ -1,0 +1,95 @@
+{
+  "artifacts": {
+    "accepted_fits.json": "159d15cce68728622b703246f3994388206113991d1ab59789348252b1e5b890",
+    "cell_identity_fit_audit.py": "d56ec69adf6e2a64b00c1b664a909d30f499d8cb69ba08f4a1e9ce29cf74dd84",
+    "cell_identity_fit_audit_r2.py": "e38c067836386fdf81174c4ad07157a75b943605762d04da4c0bc1a98478fd66",
+    "cell_identity_r2_failure_audit.py": "9ead7efc7be9ebfd10ddce24c171d81b16b567cd46f279e6654ca7cd852e3b8b",
+    "costs.json": "78ac90a949cd84ac9a756c0dcca051bd9ea964efabdb0167bd48d296f6a810d6",
+    "group_moments.json": "db7cc8c4c1de2d4d9341ff69c859cb758b1ea873e10114abcc4f13422a547f9b",
+    "input_hashes.json": "6b4dc5cb4b0d84d6668e4157450a307d533a4d2fb8cfc3ceb3fa058df498a9e3",
+    "numbers.json": "2a370d4e751160f99cad0aa6c7b0d9944d712fc349e7907ee0fe396b38a42b52",
+    "test_cell_identity_r2_failure_audit.py": "fb12621f04fc20570f0ce6898e019ef8030804d4d0417adf265a984d45b69b27"
+  },
+  "basis_restoration": "Exact frozen R2 subset_group_statistics/prepare_whitener procedure on saved point group moments, not an independent alternative basis. Moments, weights, objective and complete final gradient are independently rebuilt.",
+  "candidate_predictions_generated": false,
+  "cause_scope": "ABNORMAL optimizer status is preserved. Its underlying cause is not identified by this audit; small final gradient does not retroactively satisfy the separately required optimizer-success flag.",
+  "combined_acceptance_passes": false,
+  "costs": {
+    "bytes_hashed": 6062933845,
+    "input_hashing_seconds_nested": 1.6726785618811846,
+    "internal_seconds_before_run_write": 6.835909727960825,
+    "peak_rss_kib": 4379168
+  },
+  "counts": {
+    "accepted_fits": 8,
+    "baselines_hash_equal_to_R1": 836,
+    "completed_fits": 8,
+    "events": 38567,
+    "groups": 145,
+    "heldout_metrics": 0,
+    "heldout_records": 4,
+    "learned_prediction_paths": 32,
+    "partial_artifacts": 918,
+    "partial_record_predictions_hashed_only": 32,
+    "records": 418,
+    "training_groups": 144,
+    "training_records": 414,
+    "verified_hashes": 7821
+  },
+  "failure_sha256": "ce4d5c17be83a097f7469bac660551b08871732463eb4dfefe0dbffbd0f6d6e4",
+  "gradient_condition_passes": true,
+  "gradient_max_abs_difference": 0.0,
+  "heldout_group": "idmt:classical_2",
+  "heldout_metrics_computed": false,
+  "heldout_prediction_contents_read": false,
+  "history": {
+    "R1_failure_is_not_a_recognition_result": true,
+    "failure_audit": {
+      "failure_sha256": "b2b7e590681724edcccdfa68e0a184df86aa20401da9d543b43eb8f4e973e439",
+      "heldout_metrics": 0,
+      "learned_predictions": 0,
+      "optimization_calls": 0,
+      "path": "results/whole_change/cell_identity_failure_audit/run.json",
+      "sha256": "2f8ad68897b593fb1b38363ece63b72b9da5254954b4c0db4dec9edd7e433e14"
+    },
+    "synthetic_validation": {
+      "grad_inf": 2.6615140326022302e-08,
+      "path": "results/whole_change/cell_identity_r2_synthetic_fit/run.json",
+      "recipe_sha256": "01f170e13440e473f1baf19fc99382099bf6d5f7ad3724847ee72bd6d35d6d9b",
+      "sha256": "ba81a5c1ac07dd843289b457b47c15d8ec737e692d42ae33de216accf8a857e8"
+    }
+  },
+  "independent_gradient_inf": 5.8908821182201976e-08,
+  "neural_forward_calls": 0,
+  "observation_audit": {
+    "counts": {
+      "events": 38567,
+      "groups": 145,
+      "record_count": 418,
+      "zero_full_support_records": 26
+    },
+    "large_feature_payload_rehashed": false,
+    "run": "results/whole_change/cell_identity_observation_audit/run.json",
+    "run_sha256": "05d826722d0bce309878672348bf9be2e75f14a4ed930a06105f608898ab9c36",
+    "scope": "Relies on the completed observation/target audit for raw feature payloads; current training, fit, prediction, reference and evaluation bytes are verified again here.",
+    "verified_hashes": "results/whole_change/cell_identity_observation_audit/verified_hashes.json",
+    "verified_hashes_sha256": "0174ba410f565fe5a6315e55cc5fb308762379218de20d26a52080dbbda6dbe1"
+  },
+  "optimization_calls": 0,
+  "optimizer_success_condition_passes": false,
+  "schema": "cell_identity_r2_failure_audit_v1",
+  "sources": {
+    "docs/research/whole_change_2026-12-08/cell_identity_fit_audit.py": "d56ec69adf6e2a64b00c1b664a909d30f499d8cb69ba08f4a1e9ce29cf74dd84",
+    "docs/research/whole_change_2026-12-08/cell_identity_fit_audit_r2.py": "e38c067836386fdf81174c4ad07157a75b943605762d04da4c0bc1a98478fd66",
+    "docs/research/whole_change_2026-12-08/cell_identity_r2_failure_audit.py": "9ead7efc7be9ebfd10ddce24c171d81b16b567cd46f279e6654ca7cd852e3b8b",
+    "tests/test_cell_identity_r2_failure_audit.py": "fb12621f04fc20570f0ce6898e019ef8030804d4d0417adf265a984d45b69b27"
+  },
+  "status": "passed",
+  "study_absolute": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity_r2",
+  "study_freeze_sha256": "c0bc7b4fc5cb11a289f9d7d326f83bd63c41b147028f3ef268a0bd8be13d8bef",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  }
+}

@@ -1,0 +1,1383 @@
+{
+  "selection": "All 24 reference intervals of recording 4013, both channels; no interval omitted.",
+  "comparison": "Cosine similarity of fixed central-window spectral vectors across all adjacent intervals.",
+  "groups": {
+    "within_pair": "(0,1), (2,3), ..., (22,23)",
+    "between_pairs": "(1,2), (3,4), ..., (21,22)"
+  },
+  "scope": "Post-inspection diagnostic. Descriptive summaries only; overlapping edges and paired channels are not independent samples. Similarity does not adjudicate chord labels or locate transitions.",
+  "input_sha256": {
+    "results/whole_change/spectral_interval_audit/recording_4013_phone_arrays.npz": "04130d844236ec3306e078f16a646902f01f5117d0b7bdf9b6be94a48f36a93d",
+    "results/whole_change/spectral_interval_audit/recording_4013_line_arrays.npz": "8a25987ed9aa84e5ba943c5315143c2bb0646f6c0ffc9bc6104836824c202733",
+    "results/whole_change/spectral_interval_audit/inspection.json": "d88c1eb6545216f0ff635ec0776fed1ef428c5207941f1b526a2c34580d39161"
+  },
+  "source_sha256": {
+    "docs/research/whole_change_2026-12-06/spectral_pair_similarity.py": "55611b302a9e4eceabe8c4dfdaab1d8d09b262378cff09bd2e39ab83d4ac818e"
+  },
+  "summaries": [
+    {
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "fixed_group": "within_pair",
+      "count": 12,
+      "mean": 0.9376071031710871,
+      "median": 0.9492374823655365,
+      "minimum": 0.8116149507090474,
+      "maximum": 0.9833262671283391
+    },
+    {
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "fixed_group": "between_pairs",
+      "count": 11,
+      "mean": 0.3220245882953366,
+      "median": 0.2890429129156019,
+      "minimum": 0.1948573595567011,
+      "maximum": 0.5202845628398024
+    },
+    {
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "fixed_group": "within_pair",
+      "count": 12,
+      "mean": 0.9448175136945699,
+      "median": 0.9665512772382524,
+      "minimum": 0.8171085141096284,
+      "maximum": 0.9932648116209937
+    },
+    {
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "fixed_group": "between_pairs",
+      "count": 11,
+      "mean": 0.4913800206125568,
+      "median": 0.4698071572341699,
+      "minimum": 0.36042580373256344,
+      "maximum": 0.6840451334008162
+    },
+    {
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "fixed_group": "within_pair",
+      "count": 12,
+      "mean": 0.9870955699421625,
+      "median": 0.9921807496209429,
+      "minimum": 0.9629768673169932,
+      "maximum": 0.9982936685036258
+    },
+    {
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "fixed_group": "between_pairs",
+      "count": 11,
+      "mean": 0.3867814779926062,
+      "median": 0.3625254009488765,
+      "minimum": 0.27281708532137267,
+      "maximum": 0.5555295157267464
+    },
+    {
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "fixed_group": "within_pair",
+      "count": 12,
+      "mean": 0.9443549395253287,
+      "median": 0.9603497944504171,
+      "minimum": 0.8351095640172308,
+      "maximum": 0.9780738292974518
+    },
+    {
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "fixed_group": "between_pairs",
+      "count": 11,
+      "mean": 0.2531340976247751,
+      "median": 0.2516671829760489,
+      "minimum": 0.196946501736567,
+      "maximum": 0.3127157539257175
+    },
+    {
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "fixed_group": "within_pair",
+      "count": 12,
+      "mean": 0.9508949307316142,
+      "median": 0.9690096801069457,
+      "minimum": 0.8217406842535816,
+      "maximum": 0.9887345551138421
+    },
+    {
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "fixed_group": "between_pairs",
+      "count": 11,
+      "mean": 0.4955192331890277,
+      "median": 0.511740796142957,
+      "minimum": 0.3995241435044076,
+      "maximum": 0.5385233058303687
+    },
+    {
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "fixed_group": "within_pair",
+      "count": 12,
+      "mean": 0.9858452797081055,
+      "median": 0.9859762858151027,
+      "minimum": 0.9711841428137402,
+      "maximum": 0.9984755949416423
+    },
+    {
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "fixed_group": "between_pairs",
+      "count": 11,
+      "mean": 0.35832072223824213,
+      "median": 0.3274843059582659,
+      "minimum": 0.2970773833781378,
+      "maximum": 0.44540454540769764
+    }
+  ],
+  "adjacent_interval_similarities": [
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 0,
+      "right_interval": 1,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9258044160278487
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 1,
+      "right_interval": 2,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.33303763915420914
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 2,
+      "right_interval": 3,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9482795143228558
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 3,
+      "right_interval": 4,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.20885372702996655
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 4,
+      "right_interval": 5,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9501954504082173
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 5,
+      "right_interval": 6,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.22468252849497347
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 6,
+      "right_interval": 7,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9476344542630997
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 7,
+      "right_interval": 8,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.5202845628398024
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 8,
+      "right_interval": 9,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9635332768822575
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 9,
+      "right_interval": 10,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.500077358294679
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 10,
+      "right_interval": 11,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9721946935359929
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 11,
+      "right_interval": 12,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.2464462344408362
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 12,
+      "right_interval": 13,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.8116149507090474
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 13,
+      "right_interval": 14,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.1948573595567011
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 14,
+      "right_interval": 15,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.8961853120788879
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 15,
+      "right_interval": 16,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.36991253819857184
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 16,
+      "right_interval": 17,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9833262671283391
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 17,
+      "right_interval": 18,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.41318030505097053
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 18,
+      "right_interval": 19,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9589135412057583
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 19,
+      "right_interval": 20,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.24189530527239037
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 20,
+      "right_interval": 21,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9375942042223336
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 21,
+      "right_interval": 22,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.2890429129156019
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 22,
+      "right_interval": 23,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.956009157268407
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 0,
+      "right_interval": 1,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.918274078587171
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 1,
+      "right_interval": 2,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.528014546141722
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 2,
+      "right_interval": 3,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9704209516659721
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 3,
+      "right_interval": 4,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.44918638402378147
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 4,
+      "right_interval": 5,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9669197536517318
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 5,
+      "right_interval": 6,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.43356877674300315
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 6,
+      "right_interval": 7,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.966182800824773
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 7,
+      "right_interval": 8,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.6840451334008162
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 8,
+      "right_interval": 9,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9679452178224625
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 9,
+      "right_interval": 10,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.630103987138845
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 10,
+      "right_interval": 11,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9819693643495735
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 11,
+      "right_interval": 12,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.3686758896750469
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 12,
+      "right_interval": 13,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.8171085141096284
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 13,
+      "right_interval": 14,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.39660312075535314
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 14,
+      "right_interval": 15,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.8702627498576603
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 15,
+      "right_interval": 16,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.5085587889212208
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 16,
+      "right_interval": 17,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9932648116209937
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 17,
+      "right_interval": 18,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.5761906389716028
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 18,
+      "right_interval": 19,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9769115786031884
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 19,
+      "right_interval": 20,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.36042580373256344
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 20,
+      "right_interval": 21,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.95186859610724
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 21,
+      "right_interval": 22,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.4698071572341699
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 22,
+      "right_interval": 23,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9566817471344449
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 0,
+      "right_interval": 1,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9629768673169932
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 1,
+      "right_interval": 2,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.42407363065069126
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 2,
+      "right_interval": 3,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9956075452817614
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 3,
+      "right_interval": 4,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.27281708532137267
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 4,
+      "right_interval": 5,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9716287571548501
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 5,
+      "right_interval": 6,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.2877387588246825
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 6,
+      "right_interval": 7,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9919019377332318
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 7,
+      "right_interval": 8,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.5335691405509153
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 8,
+      "right_interval": 9,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9982936685036258
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 9,
+      "right_interval": 10,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.5555295157267464
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 10,
+      "right_interval": 11,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9924595615086542
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 11,
+      "right_interval": 12,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.31175176522987724
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 12,
+      "right_interval": 13,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9959294175185209
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 13,
+      "right_interval": 14,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.27576923904349643
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 14,
+      "right_interval": 15,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.969675952299914
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 15,
+      "right_interval": 16,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.4434873791563732
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 16,
+      "right_interval": 17,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9883299061459331
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 17,
+      "right_interval": 18,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.4603669391957603
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 18,
+      "right_interval": 19,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9873936691513236
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 19,
+      "right_interval": 20,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.32696740326987694
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 20,
+      "right_interval": 21,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9958771369424312
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 21,
+      "right_interval": 22,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.3625254009488765
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "phone",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 22,
+      "right_interval": 23,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9950724197487115
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 0,
+      "right_interval": 1,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9552474725285627
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 1,
+      "right_interval": 2,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.2240485671683238
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 2,
+      "right_interval": 3,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.968817484861682
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 3,
+      "right_interval": 4,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.196946501736567
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 4,
+      "right_interval": 5,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.937094242815268
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 5,
+      "right_interval": 6,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.2213492164927645
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 6,
+      "right_interval": 7,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9675743050681942
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 7,
+      "right_interval": 8,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.30010611299492607
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 8,
+      "right_interval": 9,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9780738292974518
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 9,
+      "right_interval": 10,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.3127157539257175
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 10,
+      "right_interval": 11,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9693443465762731
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 11,
+      "right_interval": 12,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.2516671829760489
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 12,
+      "right_interval": 13,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.8351095640172308
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 13,
+      "right_interval": 14,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.20708171284478394
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 14,
+      "right_interval": 15,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9586504249410472
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 15,
+      "right_interval": 16,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.29994179741526616
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 16,
+      "right_interval": 17,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9620491639597869
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 17,
+      "right_interval": 18,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.3119308894975253
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 18,
+      "right_interval": 19,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9749660481546478
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 19,
+      "right_interval": 20,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.20362178954644877
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 20,
+      "right_interval": 21,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.8874193544405443
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 21,
+      "right_interval": 22,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.2550655492741549
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "raw_fft_magnitude_65_2095_hz",
+      "left_interval": 22,
+      "right_interval": 23,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9379130376432547
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 0,
+      "right_interval": 1,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9614857569352023
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 1,
+      "right_interval": 2,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.5276460830845778
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 2,
+      "right_interval": 3,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9817930954999835
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 3,
+      "right_interval": 4,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.511740796142957
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 4,
+      "right_interval": 5,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9499974750408263
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 5,
+      "right_interval": 6,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.4500572745570598
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 6,
+      "right_interval": 7,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9803833923282647
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 7,
+      "right_interval": 8,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.5368229505394537
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 8,
+      "right_interval": 9,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9884220040441007
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 9,
+      "right_interval": 10,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.5385233058303687
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 10,
+      "right_interval": 11,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9765336032786889
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 11,
+      "right_interval": 12,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.4386556077797534
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 12,
+      "right_interval": 13,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.8217406842535816
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 13,
+      "right_interval": 14,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.5069744131883774
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 14,
+      "right_interval": 15,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9381669995240101
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 15,
+      "right_interval": 16,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.4844108015335733
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 16,
+      "right_interval": 17,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9797690999644066
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 17,
+      "right_interval": 18,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.534696528887408
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 18,
+      "right_interval": 19,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9887345551138421
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 19,
+      "right_interval": 20,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.3995241435044076
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 20,
+      "right_interval": 21,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.8973750245228681
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 21,
+      "right_interval": 22,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.5216596600313665
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "cqt_60_note_magnitudes",
+      "left_interval": 22,
+      "right_interval": 23,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9463374782735962
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 0,
+      "right_interval": 1,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9796080529267784
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 1,
+      "right_interval": 2,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.36743036943640306
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 2,
+      "right_interval": 3,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9893275116798634
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 3,
+      "right_interval": 4,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.2970773833781378
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 4,
+      "right_interval": 5,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9711841428137402
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 5,
+      "right_interval": 6,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.30249657388095447
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 6,
+      "right_interval": 7,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9867007153979215
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 7,
+      "right_interval": 8,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.4069231478392895
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 8,
+      "right_interval": 9,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9984755949416423
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 9,
+      "right_interval": 10,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.44540454540769764
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 10,
+      "right_interval": 11,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9796640946431869
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 11,
+      "right_interval": 12,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.31338578317344934
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 12,
+      "right_interval": 13,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9795721167885795
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 13,
+      "right_interval": 14,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.30316424963828764
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 14,
+      "right_interval": 15,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9934185490463521
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 15,
+      "right_interval": 16,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.4200729667833884
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 16,
+      "right_interval": 17,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9856190729997212
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 17,
+      "right_interval": 18,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.43174681238422413
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 18,
+      "right_interval": 19,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9964130613038558
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 19,
+      "right_interval": 20,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.3263418067405651
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 20,
+      "right_interval": 21,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9863334986304843
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 21,
+      "right_interval": 22,
+      "fixed_group": "between_pairs",
+      "cosine_similarity": 0.3274843059582659
+    },
+    {
+      "recording": "recording_4013",
+      "channel": "line",
+      "representation": "projection_12_pitch_classes",
+      "left_interval": 22,
+      "right_interval": 23,
+      "fixed_group": "within_pair",
+      "cosine_similarity": 0.9838269453251397
+    }
+  ]
+}

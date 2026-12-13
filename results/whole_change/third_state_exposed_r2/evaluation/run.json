@@ -1,0 +1,18 @@
+{
+  "records": 912,
+  "method_rows": 5472,
+  "isolated_action_rows": 52,
+  "execution_freeze_sha256": "f40c8f5fc107c28f6d97a1a46bf19061f5a32e2d1c1ded4ab47ffee77b80b3df",
+  "manifest_sha256": "9bfad2deebc9925b786245af12f7cbc14ddac8983441c8fbd799c0e0f60096f4",
+  "artifact_manifest_sha256": "c6b0f542a866fa1a61a5871ac60572e0654ac7abc35f1e0f6668f215c9a37f0d",
+  "decoder_seconds": {
+    "full_state_relabel": 0.1470509860664606,
+    "third_state_veto": 0.119180241599679
+  },
+  "prediction_pass_seconds_including_prevalidation": 2.0435797795653343,
+  "command_internal_wall_before_run_write_seconds": 4.852568743750453,
+  "cost_scope": "Cached-evidence experiment: no neural inference or acoustic extraction. Each decoder timer includes its inherited run construction, fixed action and interval output. Command internal wall includes validation, cache I/O, prediction and scoring passes, and output hashing/writing before run.json; it excludes process startup, top-level imports and this final run write. Component timers are nested; these are not full audio-to-output method runtimes.",
+  "interpretation": "The research method and explanatory control are fixed; no selection or automatic confirmation eligibility is inferred from these descriptive endpoints.",
+  "python": "3.13.13 | packaged by conda-forge | (main, Apr  8 2026, 02:00:33) [GCC 14.3.0]",
+  "platform": "Linux-6.17.0-1030-oem-x86_64-with-glibc2.39"
+}

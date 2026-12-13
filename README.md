@@ -1,8 +1,42 @@
-# Third Strength and Seventh Tones in Chord Recognition
+# Guitar Chord Recognition: Templates and Learned Sequences
 
-CSC475/575 final project · Christopher Xu · Solo project · December 3, 2026
+CSC475/575 final project · Christopher Xu · Solo project · December 2026
 
-[ISMIR final report](report/final_report.pdf) · [Original progress report](report/progress_report.pdf) · [Playback notebook](notebooks/listen.ipynb)
+[Final report](report/final_report.pdf) · [Report source](report/final_report.tex) · [Reproduction guide](docs/course_completion_2026-12-09/REPRODUCE.md) · [Original progress report](report/progress_report.pdf)
+
+The final report contains ten pages of main text and two pages with 21 references in the ISMIR two-column format. It connects the completed experiments to learned chroma, temporal models, sequence training and chord-evaluation literature.
+
+The project produces timed major/minor chord labels, playback and CSV export from guitar audio. It compares spectral and note representations, tests third strength and seventh tones in controlled inputs, and extends the system with a frozen neural strumming/chord model and a learned sequence model.
+
+## Machine-learning extension
+
+The released joint model [20] supplies event times and chord scores. Its weights remain frozen. The project implements its adapter, compares timing combinations, and trains a separate sequence model with two global coefficients for neural evidence alone or three when projection change evidence is included.
+
+On the initial eight reserved performances (16 phone/pickup files), the complete network was more accurate than either the template baseline or the timing combinations:
+
+| Method | Accuracy | Stable switches | Correct change matches |
+| --- | ---: | ---: | ---: |
+| Projection frame Viterbi | 87.70% | 119 | 154 |
+| Simple onsets + projection Viterbi | 88.85% | 35 | 227 |
+| Neural onsets + projection Viterbi | 89.09% | 35 | 228 |
+| Complete joint network | 91.23% | 18 | 258 |
+
+All methods share the reference support and 292 reference changes. The recordings were reserved from the new processing choices, but their parent corpus was used to train or validate the released network. Full audio-to-interval costs were 6.30, 6.94, 14.34 and 8.04 seconds, respectively, with loading and warm-up recorded separately. [Comparison and reproduction](results/strumming_comparison/README.md) · [Playback examples](results/strumming_comparison/presentation/index.html)
+
+The learned sequence comparison uses all 418 already-examined natural recordings from 145 source groups. Five group folds keep related channels, instruments and tempi together. Projection lowered conditional sequence loss in both datasets, but both sequence models lost accuracy and original change matches relative to the original network:
+
+| Dataset / output | Accuracy | Stable switches | Lost original labelled / timing matches |
+| --- | ---: | ---: | ---: |
+| Klangio / original network | 93.02% | 233 | 0 / 0 |
+| Klangio / neural sequence | 91.99% | 65 | 43 / 66 |
+| Klangio / neural + projection sequence | 92.11% | 63 | 37 / 58 |
+| IDMT / original network | 65.10% | 2,103 | 0 / 0 |
+| IDMT / neural sequence | 54.81% | 252 | 259 / 532 |
+| IDMT / neural + projection sequence | 55.01% | 220 | 257 / 517 |
+
+Projection improves the matching sequence control, but fewer stable switches do not establish preservation of real changes. These are exposed-data development results. Stable switches can include mistimed true changes, and newly matched changes do not compensate for lost original identities. [Method and complete results](docs/research/whole_change_2026-12-08/structured_sequence_result_note.md) · [Generated-table evidence](docs/course_completion_2026-12-09/core_evidence.json)
+
+The earlier [boundary](results/onset_mechanisms/README.md), [relative-evidence](results/complementary_evidence/README.md) and [whole-excursion studies](results/whole_change/README.md) retain other tested explanations and negative results. New method exploration ended on 9 December; current work prepares the course deliverables. The original template study follows below.
 
 ## Project description
 
@@ -74,17 +108,33 @@ The root-error columns pool strengths, timbres, registers and confirmation banks
 
 Shared λ = 4 introduced interior quality-error rates of 5.02%, 2.58% and 2.30% for Long STFT, projection and NNLS. Synthetic calibration removed them. For projection, labelled quality-change recall increased from 35.40% to 69.05%, with 99.27% precision after calibration. Matching requires the correct ordered labels within 100 ms, unlike the label-independent guitar boundary metric. Full-duration calibrated quality errors remained at 2.30%, 2.10% and 2.10%, outside the defined interiors.
 
-[Raw, shared and calibrated error curves](results/controlled_study/figures) and [full-duration curves](results/controlled_study/figures_all) retain both qualities and timbres. The [results guide](results/controlled_study/README.md) links all per-sequence, paired, register and source-bank analyses. A lower same-root quality-error rate alone can be misleading when errors move to another root. The controlled result supports examining seventh-aware templates next; it does not identify the cause of the guitar case or establish transfer to new pieces.
+[Raw, shared and calibrated error curves](results/controlled_study/figures) and [full-duration curves](results/controlled_study/figures_all) retain both qualities and timbres. The [results guide](results/controlled_study/README.md) links the complete analyses. The observed root competition motivated the following template experiment.
+
+### Seventh templates: improvement and failure conditions
+
+The extension adds dominant-seventh and minor-seventh templates, then takes the larger triad/seventh score for each major/minor label before decoding. This candidate is labelled Pooled 48. Projection features and the output vocabulary remain fixed. Each method selects its switching penalty on development data.
+
+| Comparison | Triad accuracy | Pooled 48 accuracy |
+|---|---:|---:|
+| New synthetic confirmation, 1,728 sequences | 79.91% | 96.21% |
+| Strength/voicing stress, 1,152 sequences | 57.31% | 96.42% |
+| Major-sixth test, 288 sequences | 57.75% | 0.00% |
+| Fast IDMT, exploratory revisit | 67.80% | 66.78% |
+
+These calibrated, duration-weighted scores cover full synthetic sequences and supported IDMT intervals. Synthetic penalties were 0.25 for both methods, whereas GuitarSet development selected 4 and 2. The new primary comparison used fresh phases and envelopes. Seventh-present interior root error fell from 35.09% to zero, although full-duration quality error rose from 1.83% to 2.24% near boundaries. Major-sixth chords exposed a vocabulary problem: C6 and Am7 share a pitch-class set, and the expanded templates favoured the minor-seventh interpretation. On the fast-IDMT revisit, fewer quality errors coincided with more root errors. The existing recognizer remains the default.
+
+The [extension results](results/seventh_extension/README.md) include error plots, all source-bank effects and a [three-case audio demonstration](results/seventh_extension/demo/playback.html).
 
 ## Running and listening
 
-Use Python 3.13; saved runs use 3.13.13. Install the locked environment, then run tests:
+Use Python 3.13; saved runs use 3.13.13. Install the locked environment for the original template pipeline:
 
 ```bash
 python3.13 -m venv .venv
 .venv/bin/python -m pip install -r requirements-lock.txt
-.venv/bin/python -m pytest -q
 ```
+
+The neural adapter uses a separate Python 3.12 environment. The [reproduction guide](docs/course_completion_2026-12-09/REPRODUCE.md) distinguishes the environments, focused checks and the cached inputs required by the sequence study.
 
 The [projection player](results/root_optimization/demo_projection/playback.html) compares saved guitar predictions, supports timeline seeking and interval playback, and has a [CSV export](results/root_optimization/demo_projection/prediction.csv). The [synthetic player](results/controlled_study/demo/playback.html) presents matched seventh-absent/present audio under raw, shared and calibrated decoding. Download the HTML and open it in a browser; audio is embedded. GitHub displays the source. The [notebook](notebooks/listen.ipynb) retains the original frozen comparison.
 
@@ -114,7 +164,7 @@ Reviews organize chord recognition around spectral representations, chord models
 
 Mauch and Dixon [9] use harmonic note profiles and NNLS. Reassigned spectra [10] and learned chroma [11] offer other representations. Ding et al. [6] compare estimated pitches with score-derived inputs in a learned two-stage recognizer. The present ideal control provides a diagnostic comparison with fixed templates. ChordFormer [7] examines quality confusions at correct roots, and a component-prediction ablation in Poltronieri et al. [8] improves root accuracy while reducing major/minor accuracy. These studies motivate separate root and quality analyses.
 
-Suitable switching penalties depend on the acoustic model [12]. Duration modelling [13] and event-based prediction [14] address temporal structure more explicitly. Phan et al. [15] provide a released model for a possible later comparison. The [literature review](docs/research/recent_chord_literature_2026-11-15/review.md) records reading depth and applicability; these methods were not run as new baselines here.
+Suitable switching penalties depend on the acoustic model [12]. Duration modelling [13] and event-based prediction [14] address temporal structure more explicitly. Phan et al. [15] provide another released model, which was not evaluated here. The ML comparison above uses the joint strumming/chord model of Murgul et al. [20]. The [literature review](docs/research/recent_chord_literature_2026-11-15/review.md) records reading depth and applicability; the other models in that literature review were not run as baselines here.
 
 ## Christopher Xu
 
@@ -135,13 +185,17 @@ The solo project covers implementation, evaluation, demonstrations and writing. 
 
 ## Final goals and milestones
 
-The **basic goal** is complete: a reproducible recognizer, saved comparisons and playable outputs. The **expected goal** is complete: GuitarSet-only decoder calibration, exploratory IDMT reassessment, ideal-feature analysis, paired synthetic confirmation, margin/error curves and final reporting. Seventh-aware templates and a frozen recent model remain **advanced extensions**, requiring new confirmation material.
+The **basic and expected work** is complete: a reproducible recognizer and player, representation comparisons, decoder calibration, controlled confirmation and reporting. The **advanced ML work** includes integration of a frozen joint network and a separately trained sequence model with a fixed single-source control. The original synthetic and seventh-template studies remain complete, including their real-recording regressions. The stronger research goal of reducing false switches while preserving every original change and accuracy was not achieved; that exploration was closed on 9 December rather than used as a condition for course completion.
+
+The final report includes the [GitHub repository link](https://github.com/cxMoonGlade/CSC-575). December ML additions are prepared locally and have not yet been published. The [local submission guide](docs/course_completion_2026-12-09/SUBMISSION.md) records the deliverables and genuine commit history.
 
 | Dates | Completed work |
 |---|---|
 | Nov. 7–10 | Recognition pipeline, feature/fusion comparison, note representations and frozen fast-IDMT evaluation. |
 | Nov. 11–17 | Literature follow-up, error diagnostics, research question and progress report. |
 | Dec. 3 | Decoder calibration, controlled development/confirmation, independent result checks, demonstrations and final report. |
+| Dec. 4–8 | Frozen model comparison, complementarity analyses, whole-excursion confirmation, fixed learning and controlled mixture diagnostics. |
+| Dec. 9 | Course-report integration, selected-result verification, reproduction and demonstration checks. |
 
 ## References
 
@@ -184,3 +238,5 @@ Full BibTeX entries are in [references.bib](references.bib).
 [18] Q. Xi, R. M. Bittner, J. Pauwels, X. Ye, and J. P. Bello. "GuitarSet." Version 1.1.0, Zenodo, 2019. [Dataset](https://doi.org/10.5281/zenodo.3371780).
 
 [19] C. Kehling, A. Männchen, and A. Eppler. "IDMT-SMT-Guitar Dataset." Version 1.0.0, Zenodo, 2023. [Dataset](https://doi.org/10.5281/zenodo.7544110).
+
+[20] S. Murgul, J. Schimper, and M. Heizmann. "Joint Transcription of Acoustic Guitar Strumming Directions and Chords." *ISMIR*, 477–483, 2025. [DOI](https://doi.org/10.5281/zenodo.17811416).

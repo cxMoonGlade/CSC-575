@@ -1,0 +1,14 @@
+{
+  "failure_kind": "audit_cost_field_schema_mismatch",
+  "missing_field": "load_observe_write_seconds",
+  "actual_fields": [
+    "load_seconds",
+    "observation_and_consistency_seconds",
+    "write_seconds"
+  ],
+  "source_sha256": "4b037202ff2e15e4411f8623a9982f44cb698904b2ba26f5cbc40b0c555abdc1",
+  "source_snapshot": "audit_source.py",
+  "experiment_source_changed": false,
+  "all_observation_annotation_and_summary_checks_completed": true,
+  "next_attempt_output": "results/whole_change/overlap_anchor_audit_r3"
+}

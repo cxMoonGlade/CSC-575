@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/overlap_anchor_audit.py", line 540, in <module>
+    main()
+    ~~~~^^
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/overlap_anchor_audit.py", line 525, in main
+    result = run(args.study)
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/overlap_anchor_audit.py", line 475, in run
+    per_record_seconds = sum(r[record_field] for r in marker["costs"])
+  File "/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/overlap_anchor_audit.py", line 475, in <genexpr>
+    per_record_seconds = sum(r[record_field] for r in marker["costs"])
+                             ~^^^^^^^^^^^^^^
+KeyError: 'load_observe_write_seconds'

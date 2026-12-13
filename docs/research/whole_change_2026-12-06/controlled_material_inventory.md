@@ -1,0 +1,33 @@
+# Material for a controlled change test
+
+6 December 2026. Existing files can support a small mechanism test while the Klangio acoustic-label question remains open. The options below require no new recording or download. They do not provide fresh-recording confirmation. This inventory used annotation parsing, file hashes and WAV headers only; no audio was rendered, analyzed or passed through a model. [Calculated inventory and input hashes](controlled_material_inventory.json)
+
+## Recorded chord components
+
+The local IDMT subset contains 88 isolated chord WAVs: 44 major and 44 minor, covering all 24 supported labels. They represent 44 matched fingering/quality/shift groups on two instruments, with 44 files from each. All audio and XML hashes still match the saved validation manifest. The files are mono PCM, 44.1 kHz, 16 bit and 2.5 seconds each: 220 seconds and 19.41 MB in total.
+
+The source guide describes E- and A-shape chords shifted from fret 0 through 10 (§1.3.1, printed p.4), standard tuning, direct electric-guitar recording and the audio format (§2.1, pp.5–7). XML specifies MIDI pitches and individual note onsets/offsets (§2.2.1, pp.8–10). Each filename-derived triad agrees with the pitch-class set of its XML notes. This provides two annotation representations; it does not constitute an independent acoustic audit of every note. The guide gives no numerical annotation-accuracy guarantee in the sections read. [Local guide](../../datasets/IDMT-SMT-Guitar/IDMT-SMT-GUITAR_V2/SMT_GUITAR_dataset_description.pdf), [earlier source audit](../root_optimization/isolated_data_review.md)
+
+All-note common intervals begin between 0.230 and 0.411 seconds and extend to 2.5 seconds. Thus **0.5–2.0 seconds is inside every annotated all-note interval**, without selecting on recognition output. These are annotation-defined common intervals, not measured acoustic stability. Every note offset equals the file end, so the annotations do not locate a physical decay endpoint. First-to-last note onset spreads range from 28 to 214 ms. Retaining the original attacks therefore needs an explicit treatment of incomplete initial triads.
+
+The archive guide identifies Fender Stratocaster and Ibanez RG2820 guitars; directory names specify the neck single-coil and bridge humbucker recording groups. Individual XML files contain only audio filename, instrument class and recording date as global metadata. Source attribution and **CC BY-NC-ND 4.0** are recorded in the saved [audio provenance](../../datasets/IDMT-SMT-Guitar-isolated/audio_sources.json). Any proposed constructed audio remains local; this inventory makes no claim about permission to redistribute modified recordings.
+
+All 88 files have existing evaluation rows. New concatenations therefore remain controlled constructions of exposed material. They could separate repeated attacks of the same annotated chord from changes between annotated chords. They cannot establish natural transition performance, independent performances, or independence from the released network's training history. Reusing one clip also repeats its waveform; derived conditions must be paired by source group, not counted as independent recordings.
+
+## Exact synthetic components
+
+The existing [synthetic generator](../../../chordrec/synthetic.py) can return the separate rendered note components and their exact event schedule. Its notes have specified frequencies, phases, harmonic weights and envelopes; triad membership is known by construction. It uses simultaneous note attacks, not guitar string-by-string excitation. This makes it a more exact pitch-content intervention but a weaker model of recorded strumming. The existing synthetic experiment has already been evaluated; a new schedule would test a new controlled condition, not create a new natural corpus.
+
+The smallest useful construction would use only supported triads, a common event schedule and paired component phases/envelopes. Generation, mixing, resampling, feature extraction and both inference branches belong in its cost record. Timing can be exact at the construction level while overlapping windows and fades make the acoustic transition interval non-instantaneous; reference interiors and boundary uncertainty should be specified before running it.
+
+## A discriminating factor, not a parameter search
+
+The research question remains whether evidence about a complete proposed chord excursion can reject false switches while retaining a real short excursion. Following the granularity change and constraint analysis in `creative-thinking-for-research`, the hidden assumption to test is that two locally permitted edges establish a valid middle chord.
+
+A minimal paired contrast is **A–A–A versus A–B–A with the same middle duration, attack schedule and gain treatment**. Chord replacement is the intervention. A second, fixed reattack condition can repeat the middle chord without adding a true change. The same pitch-content contrast should be applied within each source pair; durations and gain must not be adjusted after viewing predictions. For recorded components, the shared 0.5–2.0-second crops avoid unequal incomplete-triad lead-ins, but re-enveloping those crops creates artificial attacks and must be described as such.
+
+The desired outcome is a reduction in false changes in A–A–A together with retention of both edges in duration-matched A–B–A. Deleting both middle runs would support a generic smoothing explanation, not selective use of chord evidence. Comparing single and repeated middle attacks checks whether extra onset opportunities drive the effect. Use the raw joint model, frozen local relative constraint and one prespecified whole-excursion rule on exactly the same inputs; record the available neural and projection evidence as well as the final intervals.
+
+For a stronger attribution, inspect whether the old local transition permissions are the same across the paired conditions while whole-interval chord support differs. If they differ, the pair still tests end-to-end behavior but does not isolate the proposed structural advantage. If the baseline produces no false excursion, or the onset detector misses the constructed events, the condition is uninformative about excursion repair; it should not trigger stimulus tuning. An exact score-array invariance check can separately verify that the local gate ignores a constant per-chord evidence offset, but that algebraic property cannot substitute for the audio test.
+
+This is a candidate mechanism contrast, not a frozen experiment or a selected set of clips. No methods, new sequences or dataset splits were created here.

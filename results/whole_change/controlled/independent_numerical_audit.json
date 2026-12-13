@@ -1,0 +1,2548 @@
+{
+  "actual_source_scope": "704 constructions from 88 previously exposed IDMT isolated-chord recordings in 44 dependent source pairs; no unused recordings or new prediction rules.",
+  "inputs": {
+    "docs/research/whole_change_2026-12-06/controlled_protocol.json": "78de5d2f94430b0625e0c6538d63583d806940d4c909e40e182acb89469a1f2f",
+    "results/whole_change/controlled/evaluation/run.json": "fc3d3ce69d110ab5560d40c1920d8280da28ceb450892fa22b3af48f9c1af878",
+    "results/whole_change/controlled/evaluation/observables.json": "75d93882c6f113e04051a1c6c8789d1ea45e531797e47828fa4ded4c11ce110f",
+    "results/whole_change/controlled/evaluation/failure_reports.json": "2b7ecb32b655bf9300b8117325c252b97ec3f52a45c19149d61c21404dcb5c8a",
+    "results/whole_change/controlled/evaluation/per_clip.json": "f55818d5327c4f58f51a2dfd6a52d460a4f21679f7a7df78c23cb7d0dba5a245",
+    "results/whole_change/controlled/render_manifest.json": "35c7d3d41bd9b23e831dd5900a2c12c9d4e9b6297aaed10adecfc53f28043f5d",
+    "results/whole_change/controlled/evaluation/inputs.json": "ab00943c997fa0c47cfed3dfb32120a579c9d377e00e005004f5e37c00b1dfa3"
+  },
+  "script_sha256": "08ee3490075e1ae8840a9c350f51d1154ab1cea319d38c256f6136f79ed6f29b",
+  "rows_verified": 654,
+  "failure_report_rows_verified": 171,
+  "overall": {
+    "transition_rows": 654,
+    "clips_with_rows": 329,
+    "correct_transition_denominator": 639,
+    "correct_transitions_nonpositive_local": 2,
+    "aba_denominator": 319,
+    "true_excursion_denominator": 312,
+    "true_excursions_nonpositive_whole_run": 0,
+    "true_excursions_negative_absolute_centre": 0,
+    "transition_categories": {
+      "true_matched": 639,
+      "stable_false": 7,
+      "unmatched_nonstable": 8,
+      "outside_reference": 0
+    },
+    "excursion_categories": {
+      "true_excursion": 312,
+      "false_excursion": 0,
+      "other_excursion": 7,
+      "not_aba": 335
+    },
+    "bilateral_candidates": 1,
+    "bilateral_isolated_effects": {
+      "improves": 1,
+      "harms": 0,
+      "neutral": 0
+    },
+    "bilateral_isolated_correct_seconds_delta_sum": 0.015175104141235352,
+    "bilateral_matched_ends_removed": 0,
+    "bilateral_stable_ends_removed": 0
+  },
+  "strata": [
+    {
+      "scope": "overall",
+      "factor": null,
+      "padding_definition": "any_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 654,
+      "clips_with_rows": 329,
+      "correct_transition_denominator": 639,
+      "correct_transitions_nonpositive_local": 2,
+      "aba_denominator": 319,
+      "true_excursion_denominator": 312,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 639,
+        "stable_false": 7,
+        "unmatched_nonstable": 8,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 312,
+        "false_excursion": 0,
+        "other_excursion": 7,
+        "not_aba": 335
+      },
+      "bilateral_candidates": 1,
+      "bilateral_isolated_effects": {
+        "improves": 1,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0.015175104141235352,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "overall",
+      "factor": null,
+      "padding_definition": "any_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 2,
+      "clips_with_rows": 2,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 2,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 2
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "overall",
+      "factor": null,
+      "padding_definition": "any_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 652,
+      "clips_with_rows": 329,
+      "correct_transition_denominator": 639,
+      "correct_transitions_nonpositive_local": 2,
+      "aba_denominator": 319,
+      "true_excursion_denominator": 312,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 639,
+        "stable_false": 7,
+        "unmatched_nonstable": 6,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 312,
+        "false_excursion": 0,
+        "other_excursion": 7,
+        "not_aba": 333
+      },
+      "bilateral_candidates": 1,
+      "bilateral_isolated_effects": {
+        "improves": 1,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0.015175104141235352,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "overall",
+      "factor": null,
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 654,
+      "clips_with_rows": 329,
+      "correct_transition_denominator": 639,
+      "correct_transitions_nonpositive_local": 2,
+      "aba_denominator": 319,
+      "true_excursion_denominator": 312,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 639,
+        "stable_false": 7,
+        "unmatched_nonstable": 8,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 312,
+        "false_excursion": 0,
+        "other_excursion": 7,
+        "not_aba": 335
+      },
+      "bilateral_candidates": 1,
+      "bilateral_isolated_effects": {
+        "improves": 1,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0.015175104141235352,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "overall",
+      "factor": null,
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 523,
+      "clips_with_rows": 329,
+      "correct_transition_denominator": 510,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 319,
+      "true_excursion_denominator": 312,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 510,
+        "stable_false": 7,
+        "unmatched_nonstable": 6,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 312,
+        "false_excursion": 0,
+        "other_excursion": 7,
+        "not_aba": 204
+      },
+      "bilateral_candidates": 1,
+      "bilateral_isolated_effects": {
+        "improves": 1,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0.015175104141235352,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "overall",
+      "factor": null,
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 131,
+      "clips_with_rows": 131,
+      "correct_transition_denominator": 129,
+      "correct_transitions_nonpositive_local": 2,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 129,
+        "stable_false": 0,
+        "unmatched_nonstable": 2,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 131
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        0.5,
+        "none"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        0.5,
+        "none"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        0.5,
+        "none"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        0.5,
+        "none"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        0.5,
+        "none"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        0.5,
+        "none"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        0.5,
+        "every_0.5"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        0.5,
+        "every_0.5"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        0.5,
+        "every_0.5"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        0.5,
+        "every_0.5"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        0.5,
+        "every_0.5"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        0.5,
+        "every_0.5"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        1.5,
+        "none"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        1.5,
+        "none"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        1.5,
+        "none"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        1.5,
+        "none"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        1.5,
+        "none"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        1.5,
+        "none"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        1.5,
+        "every_0.5"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        1.5,
+        "every_0.5"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        1.5,
+        "every_0.5"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        1.5,
+        "every_0.5"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        1.5,
+        "every_0.5"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "AAA",
+        1.5,
+        "every_0.5"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        0.5,
+        "none"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 159,
+      "clips_with_rows": 82,
+      "correct_transition_denominator": 157,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 75,
+      "true_excursion_denominator": 75,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 157,
+        "stable_false": 0,
+        "unmatched_nonstable": 2,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 75,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 84
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        0.5,
+        "none"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        0.5,
+        "none"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 159,
+      "clips_with_rows": 82,
+      "correct_transition_denominator": 157,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 75,
+      "true_excursion_denominator": 75,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 157,
+        "stable_false": 0,
+        "unmatched_nonstable": 2,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 75,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 84
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        0.5,
+        "none"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 159,
+      "clips_with_rows": 82,
+      "correct_transition_denominator": 157,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 75,
+      "true_excursion_denominator": 75,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 157,
+        "stable_false": 0,
+        "unmatched_nonstable": 2,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 75,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 84
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        0.5,
+        "none"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 102,
+      "clips_with_rows": 82,
+      "correct_transition_denominator": 102,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 75,
+      "true_excursion_denominator": 75,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 102,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 75,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 27
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        0.5,
+        "none"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 57,
+      "clips_with_rows": 57,
+      "correct_transition_denominator": 55,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 55,
+        "stable_false": 0,
+        "unmatched_nonstable": 2,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 57
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        0.5,
+        "every_0.5"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 154,
+      "clips_with_rows": 77,
+      "correct_transition_denominator": 149,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 77,
+      "true_excursion_denominator": 74,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 149,
+        "stable_false": 1,
+        "unmatched_nonstable": 4,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 74,
+        "false_excursion": 0,
+        "other_excursion": 3,
+        "not_aba": 77
+      },
+      "bilateral_candidates": 1,
+      "bilateral_isolated_effects": {
+        "improves": 1,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0.015175104141235352,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        0.5,
+        "every_0.5"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        0.5,
+        "every_0.5"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 154,
+      "clips_with_rows": 77,
+      "correct_transition_denominator": 149,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 77,
+      "true_excursion_denominator": 74,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 149,
+        "stable_false": 1,
+        "unmatched_nonstable": 4,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 74,
+        "false_excursion": 0,
+        "other_excursion": 3,
+        "not_aba": 77
+      },
+      "bilateral_candidates": 1,
+      "bilateral_isolated_effects": {
+        "improves": 1,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0.015175104141235352,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        0.5,
+        "every_0.5"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 154,
+      "clips_with_rows": 77,
+      "correct_transition_denominator": 149,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 77,
+      "true_excursion_denominator": 74,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 149,
+        "stable_false": 1,
+        "unmatched_nonstable": 4,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 74,
+        "false_excursion": 0,
+        "other_excursion": 3,
+        "not_aba": 77
+      },
+      "bilateral_candidates": 1,
+      "bilateral_isolated_effects": {
+        "improves": 1,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0.015175104141235352,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        0.5,
+        "every_0.5"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 154,
+      "clips_with_rows": 77,
+      "correct_transition_denominator": 149,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 77,
+      "true_excursion_denominator": 74,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 149,
+        "stable_false": 1,
+        "unmatched_nonstable": 4,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 74,
+        "false_excursion": 0,
+        "other_excursion": 3,
+        "not_aba": 77
+      },
+      "bilateral_candidates": 1,
+      "bilateral_isolated_effects": {
+        "improves": 1,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0.015175104141235352,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        0.5,
+        "every_0.5"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        1.5,
+        "none"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 163,
+      "clips_with_rows": 82,
+      "correct_transition_denominator": 163,
+      "correct_transitions_nonpositive_local": 2,
+      "aba_denominator": 81,
+      "true_excursion_denominator": 81,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 163,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 81,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 82
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        1.5,
+        "none"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        1.5,
+        "none"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 163,
+      "clips_with_rows": 82,
+      "correct_transition_denominator": 163,
+      "correct_transitions_nonpositive_local": 2,
+      "aba_denominator": 81,
+      "true_excursion_denominator": 81,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 163,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 81,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 82
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        1.5,
+        "none"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 163,
+      "clips_with_rows": 82,
+      "correct_transition_denominator": 163,
+      "correct_transitions_nonpositive_local": 2,
+      "aba_denominator": 81,
+      "true_excursion_denominator": 81,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 163,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 81,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 82
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        1.5,
+        "none"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 89,
+      "clips_with_rows": 82,
+      "correct_transition_denominator": 89,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 81,
+      "true_excursion_denominator": 81,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 89,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 81,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 8
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        1.5,
+        "none"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 74,
+      "clips_with_rows": 74,
+      "correct_transition_denominator": 74,
+      "correct_transitions_nonpositive_local": 2,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 74,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 74
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        1.5,
+        "every_0.5"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 178,
+      "clips_with_rows": 88,
+      "correct_transition_denominator": 170,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 86,
+      "true_excursion_denominator": 82,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 170,
+        "stable_false": 6,
+        "unmatched_nonstable": 2,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 82,
+        "false_excursion": 0,
+        "other_excursion": 4,
+        "not_aba": 92
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        1.5,
+        "every_0.5"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 2,
+      "clips_with_rows": 2,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 2,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 2
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        1.5,
+        "every_0.5"
+      ],
+      "padding_definition": "any_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 176,
+      "clips_with_rows": 88,
+      "correct_transition_denominator": 170,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 86,
+      "true_excursion_denominator": 82,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 170,
+        "stable_false": 6,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 82,
+        "false_excursion": 0,
+        "other_excursion": 4,
+        "not_aba": 90
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        1.5,
+        "every_0.5"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": null,
+      "transition_rows": 178,
+      "clips_with_rows": 88,
+      "correct_transition_denominator": 170,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 86,
+      "true_excursion_denominator": 82,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 170,
+        "stable_false": 6,
+        "unmatched_nonstable": 2,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 82,
+        "false_excursion": 0,
+        "other_excursion": 4,
+        "not_aba": 92
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        1.5,
+        "every_0.5"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": false,
+      "transition_rows": 178,
+      "clips_with_rows": 88,
+      "correct_transition_denominator": 170,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 86,
+      "true_excursion_denominator": 82,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 170,
+        "stable_false": 6,
+        "unmatched_nonstable": 2,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 82,
+        "false_excursion": 0,
+        "other_excursion": 4,
+        "not_aba": 92
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    },
+    {
+      "scope": "factor",
+      "factor": [
+        "ABA",
+        1.5,
+        "every_0.5"
+      ],
+      "padding_definition": "audit_direct_local_padding_overlap",
+      "padding_present": true,
+      "transition_rows": 0,
+      "clips_with_rows": 0,
+      "correct_transition_denominator": 0,
+      "correct_transitions_nonpositive_local": 0,
+      "aba_denominator": 0,
+      "true_excursion_denominator": 0,
+      "true_excursions_nonpositive_whole_run": 0,
+      "true_excursions_negative_absolute_centre": 0,
+      "transition_categories": {
+        "true_matched": 0,
+        "stable_false": 0,
+        "unmatched_nonstable": 0,
+        "outside_reference": 0
+      },
+      "excursion_categories": {
+        "true_excursion": 0,
+        "false_excursion": 0,
+        "other_excursion": 0,
+        "not_aba": 0
+      },
+      "bilateral_candidates": 0,
+      "bilateral_isolated_effects": {
+        "improves": 0,
+        "harms": 0,
+        "neutral": 0
+      },
+      "bilateral_isolated_correct_seconds_delta_sum": 0,
+      "bilateral_matched_ends_removed": 0,
+      "bilateral_stable_ends_removed": 0
+    }
+  ],
+  "zero_observable_clip_count": 375,
+  "zero_neural_onset_clips": 0,
+  "local_counterexamples": [
+    {
+      "id": "ibanez_E1_minor_07__ABA__m150__none",
+      "anchor_source": "ibanez_E1_minor_07",
+      "pair_id": "ibanez_E1_07",
+      "cross_instrument_group": "E1_07",
+      "pattern": "ABA",
+      "middle_seconds": 1.5,
+      "reattack": "none",
+      "paired_label_contrast": "ibanez_E1_minor_07__m150__none",
+      "instrument": "Ibanez Power Strat Clean Bridge HU Chords",
+      "fingering": "E1",
+      "quality": "minor",
+      "run_index": 2,
+      "event_start": 4,
+      "event_end_exclusive": 5,
+      "start": 3.512110710144043,
+      "end": 5.5,
+      "before": "B:maj",
+      "after": "B:min",
+      "duration_seconds": 1.987889289855957,
+      "event_count": 1,
+      "local_projection_contrast": -0.014882159695260855,
+      "local_projection_positive": false,
+      "run_projection_contrast": 0.2708150789391969,
+      "run_projection_positive": true,
+      "event_margin_mean": 0.013193299993872643,
+      "event_margin_sum": 0.013193299993872643,
+      "event_top_two_margin_mean": 0.013193299993872643,
+      "frame_margin": 0.0020449107326463794,
+      "frame_positive": true,
+      "frame_first_half_margin": 0.004090201987784886,
+      "frame_second_half_margin": -3.8052249212793613e-07,
+      "frame_both_halves_positive": false,
+      "target_window_margin": 0.08003361523151398,
+      "target_window_positive": true,
+      "is_aba": false,
+      "projection_centre_margin": 0.13411966900467354,
+      "projection_left_margin": -0.13669540993452334,
+      "projection_right_margin": null,
+      "projection_both_flanks_positive": null,
+      "left_start": 2.0037472248077393,
+      "left_end": 3.512110710144043,
+      "centre_start": 3.512110710144043,
+      "centre_end": 5.5,
+      "right_start": null,
+      "right_end": null,
+      "transition_category": "true_matched",
+      "excursion_category": "not_aba",
+      "left_chord_overlap_seconds": 1.5083634853363037,
+      "left_padding_overlap_seconds": 0.0,
+      "centre_chord_overlap_seconds": 1.487889289855957,
+      "centre_padding_overlap_seconds": 0.5,
+      "right_chord_overlap_seconds": null,
+      "right_padding_overlap_seconds": null,
+      "any_padding_overlap": true,
+      "inner_below_left": false,
+      "inner_below_right": null,
+      "inner_below_both": null,
+      "absolute_inner_negative": false,
+      "whole_run_nonpositive": null,
+      "reference_a_seconds": null,
+      "reference_b_seconds": null,
+      "isolated_correct_seconds_delta": null,
+      "isolated_effect": null,
+      "matched_ends_removed": null,
+      "audit_local_cells": [
+        [
+          3.5042724609375,
+          3.512110710144043
+        ],
+        [
+          3.512110710144043,
+          5.5
+        ]
+      ],
+      "audit_local_cell_padding_seconds": [
+        0.0,
+        0.5
+      ],
+      "audit_direct_local_padding_overlap": true,
+      "audit_stable_ends_removed": null,
+      "reference_intervals": [
+        [
+          0.0,
+          0.5,
+          "N"
+        ],
+        [
+          0.5,
+          2.0,
+          "B:min"
+        ],
+        [
+          2.0,
+          3.5,
+          "B:maj"
+        ],
+        [
+          3.5,
+          5.0,
+          "B:min"
+        ],
+        [
+          5.0,
+          5.5,
+          "N"
+        ]
+      ],
+      "feature_path": "results/whole_change/controlled/features/cc82d25ec54f1335959aa395b1a5b951b882f72521d6ec77927e682b330c0a30/features.npz",
+      "feature_sha256": "dfdfc96e7dc83d82a661cc88c4e5ef2cb8c74afbf9f627f5a5ee39b5851ca6d8",
+      "cell_contributions": {
+        "cells": [
+          {
+            "span_seconds": [
+              3.5042724609375,
+              3.512110710144043
+            ],
+            "duration_seconds": 0.007838249206542969,
+            "material_seconds": 0.007838249206542969,
+            "padding_seconds": 0.0,
+            "full_cell_margin": 0.1490018286999414,
+            "material_integral": 0.001167913465580767,
+            "padding_integral": 0.0,
+            "material_contribution_to_full_mean": 0.1490018286999414,
+            "padding_contribution_to_full_mean": 0.0,
+            "material_mean_for_attribution_only": 0.1490018286999414,
+            "padding_mean_for_attribution_only": null
+          },
+          {
+            "span_seconds": [
+              3.512110710144043,
+              5.5
+            ],
+            "duration_seconds": 1.987889289855957,
+            "material_seconds": 1.487889289855957,
+            "padding_seconds": 0.5,
+            "full_cell_margin": 0.13411966900467356,
+            "material_integral": 0.24960748133011673,
+            "padding_integral": 0.017007572243299792,
+            "material_contribution_to_full_mean": 0.1255640757278809,
+            "padding_contribution_to_full_mean": 0.008555593276792676,
+            "material_mean_for_attribution_only": 0.1677594448941032,
+            "padding_mean_for_attribution_only": 0.034015144486599584
+          }
+        ],
+        "recomputed_local_contrast": -0.01488215969526785,
+        "material_mean_difference_for_attribution_only": 0.018757616194161775,
+        "scope": "A partition of the saved original-cell integrals at fixed construction boundaries; no features, prediction paths, or decision rules changed."
+      }
+    },
+    {
+      "id": "fender_A2_minor_09__ABA__m150__none",
+      "anchor_source": "fender_A2_minor_09",
+      "pair_id": "fender_A2_09",
+      "cross_instrument_group": "A2_09",
+      "pattern": "ABA",
+      "middle_seconds": 1.5,
+      "reattack": "none",
+      "paired_label_contrast": "fender_A2_minor_09__m150__none",
+      "instrument": "Fender Strat Clean Neck SC Chords",
+      "fingering": "A2",
+      "quality": "minor",
+      "run_index": 2,
+      "event_start": 3,
+      "event_end_exclusive": 4,
+      "start": 3.5094122886657715,
+      "end": 5.5,
+      "before": "F#:maj",
+      "after": "F#:min",
+      "duration_seconds": 1.9905877113342285,
+      "event_count": 1,
+      "local_projection_contrast": -0.01835659629467179,
+      "local_projection_positive": false,
+      "run_projection_contrast": 0.1003205339443961,
+      "run_projection_positive": true,
+      "event_margin_mean": 0.01476704515516758,
+      "event_margin_sum": 0.01476704515516758,
+      "event_top_two_margin_mean": 0.01476704515516758,
+      "frame_margin": 0.003090142130502455,
+      "frame_positive": true,
+      "frame_first_half_margin": 0.006180621358927135,
+      "frame_second_half_margin": -3.370979222253166e-07,
+      "frame_both_halves_positive": false,
+      "target_window_margin": 0.1030433401465416,
+      "target_window_positive": true,
+      "is_aba": false,
+      "projection_centre_margin": 0.07001770044350608,
+      "projection_left_margin": -0.030302833500890025,
+      "projection_right_margin": null,
+      "projection_both_flanks_positive": null,
+      "left_start": 2.0053935050964355,
+      "left_end": 3.5094122886657715,
+      "centre_start": 3.5094122886657715,
+      "centre_end": 5.5,
+      "right_start": null,
+      "right_end": null,
+      "transition_category": "true_matched",
+      "excursion_category": "not_aba",
+      "left_chord_overlap_seconds": 1.504018783569336,
+      "left_padding_overlap_seconds": 0.0,
+      "centre_chord_overlap_seconds": 1.4905877113342285,
+      "centre_padding_overlap_seconds": 0.5,
+      "right_chord_overlap_seconds": null,
+      "right_padding_overlap_seconds": null,
+      "any_padding_overlap": true,
+      "inner_below_left": false,
+      "inner_below_right": null,
+      "inner_below_both": null,
+      "absolute_inner_negative": false,
+      "whole_run_nonpositive": null,
+      "reference_a_seconds": null,
+      "reference_b_seconds": null,
+      "isolated_correct_seconds_delta": null,
+      "isolated_effect": null,
+      "matched_ends_removed": null,
+      "audit_local_cells": [
+        [
+          3.5047507286071777,
+          3.5094122886657715
+        ],
+        [
+          3.5094122886657715,
+          5.5
+        ]
+      ],
+      "audit_local_cell_padding_seconds": [
+        0.0,
+        0.5
+      ],
+      "audit_direct_local_padding_overlap": true,
+      "audit_stable_ends_removed": null,
+      "reference_intervals": [
+        [
+          0.0,
+          0.5,
+          "N"
+        ],
+        [
+          0.5,
+          2.0,
+          "F#:min"
+        ],
+        [
+          2.0,
+          3.5,
+          "F#:maj"
+        ],
+        [
+          3.5,
+          5.0,
+          "F#:min"
+        ],
+        [
+          5.0,
+          5.5,
+          "N"
+        ]
+      ],
+      "feature_path": "results/whole_change/controlled/features/48686b77cc5828a45d5b585929dccb19878578d7289435cf1bba5aae5bac8a2f/features.npz",
+      "feature_sha256": "6b6b41360f8c80c776a80cbca4671e9cb32ca03f02d578b5951638da4ddd7c08",
+      "cell_contributions": {
+        "cells": [
+          {
+            "span_seconds": [
+              3.5047507286071777,
+              3.5094122886657715
+            ],
+            "duration_seconds": 0.00466156005859375,
+            "material_seconds": 0.00466156005859375,
+            "padding_seconds": 0.0,
+            "full_cell_margin": 0.08837429673817383,
+            "material_integral": 0.00041196209188098306,
+            "padding_integral": 0.0,
+            "material_contribution_to_full_mean": 0.08837429673817383,
+            "padding_contribution_to_full_mean": 0.0,
+            "material_mean_for_attribution_only": 0.08837429673817383,
+            "padding_mean_for_attribution_only": null
+          },
+          {
+            "span_seconds": [
+              3.5094122886657715,
+              5.5
+            ],
+            "duration_seconds": 1.9905877113342285,
+            "material_seconds": 1.4905877113342285,
+            "padding_seconds": 0.5,
+            "full_cell_margin": 0.0700177004435061,
+            "material_integral": 0.13070761360277214,
+            "padding_integral": 0.008668760475952246,
+            "material_contribution_to_full_mean": 0.065662825535662,
+            "padding_contribution_to_full_mean": 0.004354874907844099,
+            "material_mean_for_attribution_only": 0.08768864294860948,
+            "padding_mean_for_attribution_only": 0.01733752095190449
+          }
+        ],
+        "recomputed_local_contrast": -0.018356596294667737,
+        "material_mean_difference_for_attribution_only": -0.0006856537895643527,
+        "scope": "A partition of the saved original-cell integrals at fixed construction boundaries; no features, prediction paths, or decision rules changed."
+      }
+    }
+  ],
+  "bilateral_candidates": [
+    {
+      "id": "fender_A2_major_10__ABA__m50__every_0.5",
+      "anchor_source": "fender_A2_major_10",
+      "pair_id": "fender_A2_10",
+      "cross_instrument_group": "A2_10",
+      "pattern": "ABA",
+      "middle_seconds": 0.5,
+      "reattack": "every_0.5",
+      "paired_label_contrast": "fender_A2_major_10__m50__every_0.5",
+      "instrument": "Fender Strat Clean Neck SC Chords",
+      "fingering": "A2",
+      "quality": "major",
+      "run_index": 1,
+      "event_start": 3,
+      "event_end_exclusive": 4,
+      "start": 2.015748977661133,
+      "end": 2.5151751041412354,
+      "before": "G:maj",
+      "after": "E:min",
+      "duration_seconds": 0.49942612648010254,
+      "event_count": 1,
+      "local_projection_contrast": -0.0071276414363247165,
+      "local_projection_positive": false,
+      "run_projection_contrast": -0.0033789111946416206,
+      "run_projection_positive": false,
+      "event_margin_mean": 0.466509610414505,
+      "event_margin_sum": 0.466509610414505,
+      "event_top_two_margin_mean": 0.12807711958885193,
+      "frame_margin": -0.0041314955957777524,
+      "frame_positive": false,
+      "frame_first_half_margin": 0.04728618545215218,
+      "frame_second_half_margin": -0.055549176643707676,
+      "frame_both_halves_positive": false,
+      "target_window_margin": 0.3684629797935486,
+      "target_window_positive": true,
+      "is_aba": true,
+      "projection_centre_margin": -0.3276959144480177,
+      "projection_left_margin": -0.3243170032533761,
+      "projection_right_margin": -0.2589167538872123,
+      "projection_both_flanks_positive": false,
+      "left_start": 0.5117803812026978,
+      "left_end": 2.015748977661133,
+      "centre_start": 2.015748977661133,
+      "centre_end": 2.5151751041412354,
+      "right_start": 2.5151751041412354,
+      "right_end": 4.5,
+      "transition_category": "unmatched_nonstable",
+      "excursion_category": "other_excursion",
+      "left_chord_overlap_seconds": 1.503968596458435,
+      "left_padding_overlap_seconds": 0.0,
+      "centre_chord_overlap_seconds": 0.49942612648010254,
+      "centre_padding_overlap_seconds": 0.0,
+      "right_chord_overlap_seconds": 1.4848248958587646,
+      "right_padding_overlap_seconds": 0.5,
+      "any_padding_overlap": true,
+      "inner_below_left": true,
+      "inner_below_right": true,
+      "inner_below_both": true,
+      "absolute_inner_negative": true,
+      "whole_run_nonpositive": true,
+      "reference_a_seconds": 0.015175104141235352,
+      "reference_b_seconds": 0,
+      "isolated_correct_seconds_delta": 0.015175104141235352,
+      "isolated_effect": "improves",
+      "matched_ends_removed": 0,
+      "audit_local_cells": [
+        [
+          1.5150102376937866,
+          2.015748977661133
+        ],
+        [
+          2.015748977661133,
+          2.5151751041412354
+        ]
+      ],
+      "audit_local_cell_padding_seconds": [
+        0.0,
+        0.0
+      ],
+      "audit_direct_local_padding_overlap": false,
+      "audit_stable_ends_removed": 0,
+      "reference_intervals": [
+        [
+          0.0,
+          0.5,
+          "N"
+        ],
+        [
+          0.5,
+          2.0,
+          "G:maj"
+        ],
+        [
+          2.0,
+          2.5,
+          "G:min"
+        ],
+        [
+          2.5,
+          4.0,
+          "G:maj"
+        ],
+        [
+          4.0,
+          4.5,
+          "N"
+        ]
+      ]
+    }
+  ],
+  "case_selection": "All cases meeting the prespecified counterexample or bilateral conditions; illustrative inspection follows full-result computation.",
+  "padding_interpretation": "The inherited any_padding_overlap flag covers three complete runs. Direct local overlap covers exactly the two onset cells entering the local contrast. Neither classification is a causal intervention.",
+  "isolated_edit_interpretation": "Duration deltas and removed-edge counts describe each hypothetical edit alone; no edits were composed and no new predictions were produced."
+}

@@ -1,0 +1,33 @@
+{
+  "protocol_sha256": "78de5d2f94430b0625e0c6538d63583d806940d4c909e40e182acb89469a1f2f",
+  "render_manifest_sha256": "35c7d3d41bd9b23e831dd5900a2c12c9d4e9b6297aaed10adecfc53f28043f5d",
+  "execution_freeze_sha256": "c94253b2adc7724f36d56e8f469563ad6a810b130d97439d90330e1d286e7529",
+  "source_sha256": {
+    "docs/research/whole_change_2026-12-06/controlled_evaluate.py": "42a473e3538a379d3c3b86a3bdc4b028d333bf0a8124ba2be7690bb000d7a725",
+    "docs/research/whole_change_2026-12-06/episode_diagnostic.py": "ce83a4137b77d27d306ea2be64879dd9d859d7e0e964b94545adb517f719af19",
+    "docs/research/whole_change_2026-12-06/controlled_design.py": "cefb4f8e0fa76e84ded92a02c858cf75f505b2216419d9fb3b5664ba0a442919"
+  },
+  "clips": 704,
+  "method_rows": 2112,
+  "label_pairs_per_method": 352,
+  "observable_rows": 654,
+  "evaluation_wall_seconds": 30.03183530457318,
+  "neural_model_loading_seconds": 0.9431470576673746,
+  "neural_warmup_seconds": 0.2340811137109995,
+  "neural_wall_seconds_including_output_io": 32.95557715930045,
+  "neural_pre_inference_validation_seconds": 1.3577506318688393,
+  "neural_validated_audio_count": 704,
+  "render_timing": {
+    "interpretation": "Audio construction and verification only; no feature extraction, neural inference or method evaluation.",
+    "render_compute_seconds": 0.1532222367823124,
+    "source_validation_and_read_seconds": 0.07264945283532143,
+    "verification_seconds": 1.2791676595807076,
+    "wall_seconds_before_manifest_write": 1.9038613587617874,
+    "write_seconds": 0.117848364636302
+  },
+  "projection_warmup_performed": false,
+  "cost_scope": "Each shared projection extraction includes file read, resampling and all features. Initial library/JIT costs remain in the first extraction. Cache reads/writes, saved neural stages, rendering and decoding are separate. Extraction totals contain their sub-stages; do not add both. Decoder costs are not end-to-end method runtimes.",
+  "attack_scope": "Detected-attack counts come from the shared neural event detector for every decoder; entry diagnostics use each decoder's intervals.",
+  "inference_scope": "Only frozen baseline decoders. Construction labels and attacks are accessed only during evaluation.",
+  "independence": "All derived conditions and reciprocal directions remain grouped within 44 source pairs; descriptive summaries only."
+}

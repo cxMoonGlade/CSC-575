@@ -1,0 +1,10 @@
+{
+  "status": "development_test_failed",
+  "source_sha256": "fcd534d015b6dcc9aba0339646e74ffb3f5fdc825778e5df6fecbe01fbf3bfa2",
+  "test_sha256": "bfe65b70648a524fe8210bd7231bad8f1566d6950694a7f57f655c2a843beeb1",
+  "passed": 3,
+  "failed": 7,
+  "pytest_seconds": 0.42,
+  "command_wall_seconds": 0.442364981,
+  "cause": "Test functions incorrectly called the already-resolved pytest fixture tuple. No real study execution or audit was attempted."
+}

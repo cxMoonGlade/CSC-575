@@ -1,0 +1,8 @@
+{
+  "audit_peak_rss_kib": 650724,
+  "audit_wall_seconds": 19.900800347328186,
+  "exception": "KeyError",
+  "message": "'load_observe_write_seconds'",
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/overlap_anchor_audit.py\", line 525, in main\n    result = run(args.study)\n  File \"/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/overlap_anchor_audit.py\", line 475, in run\n    per_record_seconds = sum(r[record_field] for r in marker[\"costs\"])\n  File \"/home/cx/Documents/csc475/Proj/docs/research/whole_change_2026-12-08/overlap_anchor_audit.py\", line 475, in <genexpr>\n    per_record_seconds = sum(r[record_field] for r in marker[\"costs\"])\n                             ~^^^^^^^^^^^^^^\nKeyError: 'load_observe_write_seconds'\n"
+}

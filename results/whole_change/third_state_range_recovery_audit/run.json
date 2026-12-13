@@ -1,0 +1,89 @@
+{
+  "acoustic_analysis_performed": false,
+  "all_range_members": 950,
+  "audit_wall_seconds_before_output": 1.7346959747374058,
+  "cache_sha256": "1d81f32c09ba9fce9ce0b31c2a92b0609be34a648476b63c6125724a5ee84e48",
+  "costs": {
+    "all_attempt_network": {
+      "payload_bytes": 205597800,
+      "requests": 4,
+      "retries": 2,
+      "retry_wait_seconds": 3.0002242978662252
+    },
+    "all_attempt_process_wall_seconds": 340.74,
+    "attempts": [
+      {
+        "cache_bytes_read": 0,
+        "cache_slice_requests": 0,
+        "id": "range_01",
+        "network": {
+          "payload_bytes": 0,
+          "requests": 3,
+          "retries": 2,
+          "retry_wait_seconds": 3.0002242978662252
+        },
+        "process_time": {
+          "exit_status": 1.0,
+          "max_rss_kbytes": 158052.0,
+          "system_seconds": 0.06,
+          "user_seconds": 0.11,
+          "wall_seconds": 191.87
+        },
+        "process_time_path": "docs/datasets/whole_change_confirmation/range_recovery/attempts/range_01/process_time.txt",
+        "process_time_sha256": "51a2153c3e740267ab62412bf2ea7b953a3d2eda299a473e052130bcffa61e30",
+        "stage_wall_seconds": {
+          "prevalidation_seconds": 0.11903204582631588
+        },
+        "status": "failed"
+      },
+      {
+        "cache_bytes_read": 205084992,
+        "cache_slice_requests": 256,
+        "id": "range_02_20261208",
+        "network": {
+          "payload_bytes": 205597800,
+          "requests": 1,
+          "retries": 0,
+          "retry_wait_seconds": 0
+        },
+        "process_time": {
+          "exit_status": 0.0,
+          "max_rss_kbytes": 464096.0,
+          "system_seconds": 1.11,
+          "user_seconds": 5.23,
+          "wall_seconds": 148.87
+        },
+        "process_time_path": "docs/datasets/whole_change_confirmation/range_recovery/attempts/range_02_20261208/process_time.txt",
+        "process_time_sha256": "6574721590c6d397eb2f8f25b834f2d5ac0b9875b34e1235e6097aec71d78f3a",
+        "stage_wall_seconds": {
+          "cache_hash_and_publication_seconds": 0.1586750540882349,
+          "download_or_existing_cache_read_seconds": 145.8457381427288,
+          "local_header_validation_seconds": 0.0013178680092096329,
+          "member_materialization_seconds": 2.5422884225845337,
+          "postvalidation_seconds": 0.0949306171387434,
+          "prevalidation_seconds": 0.12310556136071682
+        },
+        "status": "complete"
+      }
+    ],
+    "cache_bytes_read": 205084992,
+    "cache_slice_requests": 256,
+    "freeze_wall_seconds_before_write": 0.16811087168753147,
+    "max_rss_kbytes_across_attempts": 464096.0,
+    "measured_process_wall_seconds": 340.74,
+    "measured_system_seconds": 1.1700000000000002,
+    "measured_user_seconds": 5.340000000000001,
+    "scope": "Recovery attempts only, including failed transfers and cache reuse; original acquisition attempts and later local acceptance remain separate. Cache slices are memory reads, not network requests. Nested stages are not added to process wall."
+  },
+  "eligible_to_local_accept": true,
+  "full_archive_md5_verified": false,
+  "nonselected_metadata_members": 822,
+  "recovery_freeze_path": "docs/datasets/whole_change_confirmation/range_recovery/freeze.json",
+  "recovery_freeze_sha256": "b1021b8df6aa9bdf514e67624d3e39771a4171c3c701f5d07f998ac3d27aefcf",
+  "schema": "third_state_range_recovery_audit_v1",
+  "selected_idmt_records": 128,
+  "selection_freeze_sha256": "e4cc3d846ff857f11c456d906f6211d4548a0b1984ef34a98a8643193d8c5285",
+  "selection_sha256": "cdc39cf249e42f8fd466025ed5a781a2825d5dbda81a13a6de6bb5edfc573945",
+  "status": "passed",
+  "verified_input_hashes": 433
+}

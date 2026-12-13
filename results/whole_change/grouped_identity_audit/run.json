@@ -1,0 +1,310 @@
+{
+  "audit_internal_seconds_before_output": 7.702049179002643,
+  "audit_peak_rss_kib_before_output": 308668,
+  "audit_source_sha256": "e03a81e33231077632caa70c5f1fe9a04b51a8d739f670630e5cf7e539d94f33",
+  "checked": {
+    "array_elements": 4133016,
+    "recursive_values": 3180504
+  },
+  "controls": 704,
+  "diagnostic_process_costs": {
+    "evaluate": {
+      "exit_status": 0.0,
+      "path": "results/whole_change/grouped_identity_evaluate_process_time.txt",
+      "peak_rss_kib": 224104.0,
+      "system_seconds": 0.47,
+      "user_seconds": 8.95,
+      "wall_seconds": 7.19
+    },
+    "fit_predict": {
+      "exit_status": 0.0,
+      "path": "results/whole_change/grouped_identity_fit_predict_process_time.txt",
+      "peak_rss_kib": 224108.0,
+      "system_seconds": 1.77,
+      "user_seconds": 9.6,
+      "wall_seconds": 9.22
+    },
+    "prepare": {
+      "exit_status": 0.0,
+      "path": "results/whole_change/grouped_identity_prepare_process_time.txt",
+      "peak_rss_kib": 134668.0,
+      "system_seconds": 0.17,
+      "user_seconds": 4.5,
+      "wall_seconds": 2.38
+    }
+  },
+  "evaluation_rows": 4488,
+  "event_cells": 43052,
+  "fit_predict_nonoverlapping_costs": {
+    "evidence_read_seconds": 1.0528559181839228,
+    "optimization": 3.979180531576276,
+    "output_hash_seconds": 0.41777658089995384,
+    "output_write_seconds": 1.235158221796155,
+    "prediction_seconds": 0.4472366366535425,
+    "shared_training_load_once_per_fold": 0.9354304429143667,
+    "total_including_validation_and_fit_reports": 8.330996239557862
+  },
+  "fits_checked_without_refitting": [
+    {
+      "fold": 0,
+      "gradient_active": [
+        1.1158279161760376e-11
+      ],
+      "method": "E_only",
+      "objective": 130.9564066424599,
+      "positive_groups": 112,
+      "projected_KKT": 1.1158185486692673e-11,
+      "training_groups": 115
+    },
+    {
+      "fold": 0,
+      "gradient_active": [
+        -1.472379544675828e-10
+      ],
+      "method": "P_only",
+      "objective": 165.9665088728433,
+      "positive_groups": 112,
+      "projected_KKT": 1.4723866570420796e-10,
+      "training_groups": 115
+    },
+    {
+      "fold": 0,
+      "gradient_active": [
+        -1.6272425389096679e-07,
+        -5.5828647829714306e-08
+      ],
+      "method": "E_plus_P",
+      "objective": 121.0763200843194,
+      "positive_groups": 112,
+      "projected_KKT": 1.6272425362728882e-07,
+      "training_groups": 115
+    },
+    {
+      "fold": 1,
+      "gradient_active": [
+        1.2521896713968417e-11
+      ],
+      "method": "E_only",
+      "objective": 133.62679395918786,
+      "positive_groups": 111,
+      "projected_KKT": 1.2521539360932366e-11,
+      "training_groups": 116
+    },
+    {
+      "fold": 1,
+      "gradient_active": [
+        -8.13930407447816e-11
+      ],
+      "method": "P_only",
+      "objective": 169.70785630439724,
+      "positive_groups": 111,
+      "projected_KKT": 8.139267038131948e-11,
+      "training_groups": 116
+    },
+    {
+      "fold": 1,
+      "gradient_active": [
+        -1.1338483364015106e-10,
+        -2.484925043511055e-10
+      ],
+      "method": "E_plus_P",
+      "objective": 124.66508512734737,
+      "positive_groups": 111,
+      "projected_KKT": 2.484923378176518e-10,
+      "training_groups": 116
+    },
+    {
+      "fold": 2,
+      "gradient_active": [
+        6.672697550752504e-12
+      ],
+      "method": "E_only",
+      "objective": 131.7320631930234,
+      "positive_groups": 110,
+      "projected_KKT": 6.672884467207041e-12,
+      "training_groups": 116
+    },
+    {
+      "fold": 2,
+      "gradient_active": [
+        -4.206947377266568e-11
+      ],
+      "method": "P_only",
+      "objective": 171.48867593545995,
+      "positive_groups": 110,
+      "projected_KKT": 4.206945902751613e-11,
+      "training_groups": 116
+    },
+    {
+      "fold": 2,
+      "gradient_active": [
+        -6.441784466265643e-08,
+        -7.485996413210405e-08
+      ],
+      "method": "E_plus_P",
+      "objective": 123.99123283631782,
+      "positive_groups": 110,
+      "projected_KKT": 7.485996400546924e-08,
+      "training_groups": 116
+    },
+    {
+      "fold": 3,
+      "gradient_active": [
+        2.059316866337424e-11
+      ],
+      "method": "E_only",
+      "objective": 125.97760577373224,
+      "positive_groups": 110,
+      "projected_KKT": 2.0593304839167104e-11,
+      "training_groups": 116
+    },
+    {
+      "fold": 3,
+      "gradient_active": [
+        -8.82277185337843e-11
+      ],
+      "method": "P_only",
+      "objective": 166.67555536363514,
+      "positive_groups": 110,
+      "projected_KKT": 8.822809149933164e-11,
+      "training_groups": 116
+    },
+    {
+      "fold": 3,
+      "gradient_active": [
+        -2.298974051857805e-07,
+        -2.576924580718204e-07
+      ],
+      "method": "E_plus_P",
+      "objective": 118.8407768491255,
+      "positive_groups": 110,
+      "projected_KKT": 2.5769245803886065e-07,
+      "training_groups": 116
+    },
+    {
+      "fold": 4,
+      "gradient_active": [
+        5.216663906404406e-12
+      ],
+      "method": "E_only",
+      "objective": 139.43621217521508,
+      "positive_groups": 113,
+      "projected_KKT": 5.2162718588988355e-12,
+      "training_groups": 117
+    },
+    {
+      "fold": 4,
+      "gradient_active": [
+        -9.274265990594222e-11
+      ],
+      "method": "P_only",
+      "objective": 173.81151302349193,
+      "positive_groups": 113,
+      "projected_KKT": 9.274181422824768e-11,
+      "training_groups": 117
+    },
+    {
+      "fold": 4,
+      "gradient_active": [
+        -1.7435811201955975e-07,
+        -6.045902945818471e-08
+      ],
+      "method": "E_plus_P",
+      "objective": 128.8890917074536,
+      "positive_groups": 113,
+      "projected_KKT": 1.743581119484361e-07,
+      "training_groups": 117
+    },
+    {
+      "fold": "all_real",
+      "gradient_active": [
+        4.5853785612254283e-10
+      ],
+      "method": "E_only",
+      "objective": 160.26517257204864,
+      "positive_groups": 139,
+      "projected_KKT": 4.5853809638174425e-10,
+      "training_groups": 145
+    },
+    {
+      "fold": "all_real",
+      "gradient_active": [
+        -2.3502571312727927e-09
+      ],
+      "method": "P_only",
+      "objective": 202.76971803257578,
+      "positive_groups": 139,
+      "projected_KKT": 2.350256878003165e-09,
+      "training_groups": 145
+    },
+    {
+      "fold": "all_real",
+      "gradient_active": [
+        -1.4947342833956934e-08,
+        -3.0704255457592033e-09
+      ],
+      "method": "E_plus_P",
+      "objective": 147.04889985662035,
+      "positive_groups": 139,
+      "projected_KKT": 1.4947342918958384e-08,
+      "training_groups": 145
+    }
+  ],
+  "freeze_sha256": "1346adde4bd660d6a5c479ac1696dc2da4717695bf1c511e9de4029442aa0875",
+  "internal_walls": {
+    "evaluate": 6.772345634177327,
+    "fit_predict": 8.767356049269438,
+    "prepare": 1.9885506555438042
+  },
+  "limits": [
+    "Each model excludes its own held-out groups; this is not a global reference-blind pipeline. Every real group trains other folds.",
+    "The inherited interval matcher is intentionally reused; the audit does not adjudicate disputed references.",
+    "No feature extraction, neural inference, optimizer rerun, alternative learner or parameter choice occurred.",
+    "All data remain exposed; constructions remain dependent and do not constitute fresh confirmation."
+  ],
+  "maximum_absolute_numeric_differences": {
+    "analytic_gradient": 1.514014608128278e-13,
+    "log_probability": 3.552713678800501e-15,
+    "target_overlap": 0.0
+  },
+  "model_predictions": 3366,
+  "original_predictions": 1122,
+  "primary_contrasts_verified": [
+    {
+      "comparison": {
+        "E_only": "lower",
+        "P_only": "lower"
+      },
+      "dataset": "klangio",
+      "dual_better_than_both": true,
+      "dual_minus_single_group_mean_ce": {
+        "E_only": -0.006004371985507129,
+        "P_only": -0.559937511373195
+      },
+      "numerical_comparison_tolerance": 1e-09
+    },
+    {
+      "comparison": {
+        "E_only": "lower",
+        "P_only": "lower"
+      },
+      "dataset": "idmt",
+      "dual_better_than_both": true,
+      "dual_minus_single_group_mean_ce": {
+        "E_only": -0.34548000065522366,
+        "P_only": -0.0664263734718642
+      },
+      "numerical_comparison_tolerance": 1e-09
+    }
+  ],
+  "real_records": 418,
+  "recorded_failed_fit_artifacts": 0,
+  "recorded_primary_stage_exit_failures": 0,
+  "records": 1122,
+  "scope": "All fixed source groups/folds, full-cell soft targets, 18 original fitted objectives/gradients/KKT checks without reoptimization, 3366 model predictions plus 1122 original paths, complete interval metrics/identity traces, all summaries and costs.",
+  "source_groups": 145,
+  "status": "passed",
+  "summary_rows": 716,
+  "unique_input_files": 13614,
+  "zero_full_support_records": 26
+}

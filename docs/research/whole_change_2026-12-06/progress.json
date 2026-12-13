@@ -1,0 +1,2955 @@
+{
+  "date": "2026-12-08",
+  "goal_status": "cancelled_by_user",
+  "objective": "Methodological improvement through observable complementarity, fewer false changes with preserved true-change recall and chord accuracy; no score-driven parameter/postprocessing search.",
+  "best_usable_comparator": "Released joint event recognizer; no new method promoted.",
+  "exposed_klangio_performances": 80,
+  "remaining_eligible_unrun": 0,
+  "additional_constant_chord_unrun": null,
+  "completed": [
+    "Imported the inherited 4 December relative-evidence failure into the persistent hypothesis tree.",
+    "Whole-run diagnostic on 40 exposed performances: 1,498 changes and 397 ABA runs. Bilateral contrast selected 58 isolated edits: 17 improved, 35 harmed and 6 were neutral; 12 original correct matches would be removed.",
+    "Both-anchor agreement held for 10 of the 58 cases: 5 improved, 3 harmed and 2 were neutral. No compound selector was implemented.",
+    "Both-anchor agreement held for 10 of the 58 cases: 5 improved, 3 harmed and 2 were neutral; all original matched changes survived. The conjunction is now implemented as one frozen whole-excursion candidate.",
+    "Audited raw FFT and CQT observations throughout 4013 and 4028 and in harmful-anchor cases. Reference/acoustic consistency remains unresolved; labels were retained.",
+    "Checked the official source and loader: no download, parser or pitch-class encoding discrepancy was found in the inspected files.",
+    "Prepared an offline listening review with reference labels initially hidden; optional independent review remains pending.",
+    "Derived exact original-transition preservation and independently checked its proof. Exhaustive finite checks covered 55,989 paths, including 2,187 admissible paths.",
+    "Completed the frozen 704-clip controlled comparison. Joint and relative decoders both produced 7 stable-interior switches and matched 639 and 641 of 704 changes, respectively.",
+    "Independent audit checked 9,462 hashes, 704 sample-exact constructions, 2,112 predictions and 159 summaries. All 33 implementation tests passed.",
+    "Full path audit found 701 unchanged clips, 2 relocated correct transitions with preserved matches, and 1 corrected wrong-root event. The stable-switch set was unchanged.",
+    "The constructed controls contained no false ABA excursion. All 312 true ABA excursions had positive whole-run evidence. Two correctly matched local transitions had nonpositive evidence; both final cells included trailing padding.",
+    "Audited the exact projection STFT support of 1,191 run instances across 397 ABA triples: no full internal middle window in 5/13 reference-false and 0/259 true excursions; duration and recording composition confound this separation.",
+    "Audited all 13 reference-false excursions with 78 fixed whole-run spectra across both channels: four cases compatible with reference components and nine concrete component/reference conflicts, not nine verified mislabels.",
+    "Implemented the fixed anchored whole-excursion decoder in an isolated local worktree, proved nonadjacent selection centres and exact two-edge deletion, and passed 47 semantic decoder/study tests.",
+    "Froze candidate, all 784 previously exposed outputs, and all 128 exposed IDMT acoustic-microphone recordings before candidate execution.",
+    "Reconstructed all 784 exposed outputs: primary all-40-real gate passed (stable 178 to 161, matches 1156 unchanged, correct duration +3.440636752 s); one constructed edit increased correct duration by 0.015175104 s with no lost matches or stable-switch change.",
+    "Completed all 128 IDMT recordings with 512 four-method outputs: fixed candidate stable switches 921 to 894, labelled matches 242 unchanged, correct duration +6.321719928 s; 15 edits in 12 files/10 pieces.",
+    "Detected the endpoint gap before consuming fresh data: timing-only matches fall 1257 to 1254 on exposed Klangio, 647 to 645 on controls, and 423 to 421 on IDMT. Passing labelled-match gates does not satisfy the broader true-boundary preservation goal.",
+    "Independent audit verified 6257 files and all 912 exposed recordings/clips; frozen labelled gates pass but seven timing-only identities are lost. Fixed deletion candidate n9 is pruned for the broader objective.",
+    "Full 24-state evidence audit of all 26 selected middles found 22 with top class A and four with a third class. The controlled and two IDMT lost-boundary episodes expose a missing third-state hypothesis; the three Klangio losses remain in the A branch.",
+    "Completed and independently audited the third-state mechanism candidate and fixed identical-time veto on all912instances. IDMT stable921 to898, labelled242 to244, timing423unchanged with no lost old identities; veto has the same times andlabel242, isolating identity benefit.",
+    "The constructed mixed-error case gains0.484251022s andtwo labelledmatches while keeping original timing matches. The fourth third-C case remains wrong; three positive instances are only one construction source plus one IDMT piece at two tempi.",
+    "Klangio outputs remain unchanged from anchored deletion and retain the knownthree timing-only losses; no blanket goal success or method promotion is claimed.",
+    "Completed a concise third-state result note and language audit with a fixed preidentified mechanism figure; no method promoted.",
+    "Independently reviewed the prospective protocol, all-material selection, acquisition and six-method execution runner; 26 offline selection/acquisition/execution semantic tests passed.",
+    "Froze the pre-acquisition 210-file selection, protocol and method sources: e4cc3d846ff857f11c456d906f6211d4548a0b1984ef34a98a8643193d8c5285. Public source acquisition started; no fresh inference or scores yet.",
+    "The first partial acquisition audit independently verified all83present source bytes, WAV headers and reference bounds;127files remain missing. Status incomplete and inference is not enabled. Both new independent-audit test modules passed14tests before final cost-review additions.",
+    "Independently audited both failed member attempts, the failed fixed-range attempt and the separate HEAD diagnostic:83/210files remain verified,441input hashes checked,source/method freezes unchanged,no fresh inference. Acquisition process walls sum907.97s; HEAD35.41s is separate and overlaps an earlier attempt.",
+    "Recovered the unchanged official archive range on 8 December; all 210 source files passed independent acquisition audit with 596 input hashes and all 13 zero-support IDMT files retained.",
+    "Froze actual audio and execution sources, then completed 210 neural inferences. GNU time exit 0, wall 76.27 seconds.",
+    "Completed frozen six-method confirmation on210files. IDMT finite gate passes; Klangio loses2originallabelled/timingidentities and4.6420162correctseconds despite4fewerstable switches. All3third-classassignments remainwrong.",
+    "Measured420freshpipelinecalls with exactpredictionagreement, including52.774624sprojectioncost; independently audited5578files and allacquisition/execution costchains. Failed0.78stiminginvocation preserved separately.",
+    "Finished concise confirmation result note, all3Klangioedit figure, index updates and separate language audits; checked local links and unchanged frozen execution inputs.",
+    "Completed the frozen temporal diagnostic on all 1122 exposed audio instances: 1284 grids, 66529 cells and 65245 edges; all observations saved before reference attachment.",
+    "Independent audit checked 14263 unique input/artifact hashes, saved distances and ranks, support geometry, cached projection pooling, reference joins and all prior action outcomes. All 22 semantic tests passed before the freeze.",
+    "Found 535 reference-matched event edges inside constant neural runs, including 501 changes not originally timing-matched. Existing projection also retains temporal separation; internal-window support survives at only 126 of these edges.",
+    "All 37 old actions retain overlapping endpoint ranks across gains and harms: 23 increase correct duration, 6 decrease it and 8 are neutral; three duration gains still lose old timing matches. No new raw-spectrum selector or method is justified.",
+    "Completed exact ideal-template geometry: full template rank12; 552 changes have504 distinct differences. Fixed residual fit removes extra inner-product ties but retains96 structurally ambiguous pairs and24 indistinguishable stays.",
+    "Completed and independently audited one frozen four-score identity-pair diagnostic on all1122files and41930edges. Fixed fit Q selects only18unique correct internal pairs and prefers stays at234/535internal true changes; all nine old matched-change endpoints miss its top set. No decoder or scale adjustment follows.",
+    "Completed n16 original-overlap-context diagnostic on418 natural recordings/38567 original events. All saved baseline outputs reproduced exactly; independent audit checked9664 paths. Extra argmax candidate identities have reference support, but harmful substitutions, group concentration and margin overlap prevent a reliable source-choice rule. No recognizer promoted; concise report and indexes updated.",
+    "Completed n17 cached anchor diagnostic on all418 natural records/1955ABAs plus the one construction needed for37 old actions. Independent audit passed3397 paths on attempt3; two audit-code failures retained. Context flips correlate with non-A anchor duration but also affect correct anchors/middles; harmful old actions can have no anchor flips. No veto or new path justified.",
+    "Completed n18 six-head fixed-cell identity study on418 natural records/145LOGOgroups/870fits after two preserved numerical failures. Full independent audit passed12184hashes; combinedcell CE beats bothsources onlyonKlangio and fulloutputgoal fails both datasets. Original-E accuracy/switch/matched-identity protection is not recovered; no candidate or ablation promoted. Concise resultnote/indexes and fullrecordedcost/storageledger completed.",
+    "Completed n19 frozen-head point/cell crossing onall418naturalrecords. Both olddiagonals exact; all1672predictions and836withinhead comparisons independentlyaudited (8298hashes). Bothheads prefertrainingmatchedinputs; four predeclaredprobability-transfer contrasts failjointly. Newformalprocess+pretestwall47.51913s, no newfit/feature/data/promotion. Concise resultnote/indexes complete.",
+    "Completed n20 full1955naturalABA deletion-target inventory:922old outcomes reused and1033 missing completed; independent all-action audit PASS3580hashes with exact deltas/IDs. Duration gains loseoldidentities28/55K and29/250I; isolated strong cases span8K/38IDMTgroups. This establishes target nonredundancy and group support, not observable predictability or a new method. R1preoutput metadata compatibility failure preserved; nofits/jointedits/freshdata.",
+    "n21 fixed whole-action conditional evidence:444R2fits andfullindependentauditPASS; primaryandstrongsupportcriteriafail, no policy/promote; originalR1failurepreserved.",
+    "n22 fixed runmean-preserving endpoint-order diagnostic negative withfullindependentauditPASS; originalorderworsethanreverseinbothdatasets; no statistic/window/shift rescue or policy.",
+    "n23 fixed P temporal rank versus E change-gap control completednegative; all38149natural edges exactjoined andindependentaudited; no single-cue rankingadvantage or policy.",
+    "Completed exact local reference-pair path feasibility: all418 files retained, 333 conflicting nodes in85 files/38 groups; independent adjacent-pair recount passed, no target repair/model/path.",
+    "Completed n24 fixed sequence comparison: heldoutconditionalPbenefitpassesbothdatasets/allomissions, butcompleteoutputslosecorrectseconds/oldlabelledandtimingIDs. Independentdensekernel/MAPaudit andfullmetric/identityauditPASS; no tuning/promotion/freshdata."
+  ],
+  "in_progress": "None. The methodological objective is cancelled, not achieved. See the replacement course-completion goal.",
+  "controlled_design": {
+    "source_scope": "88alreadyexposed isolated IDMT recordings; mechanism evidence, not new recording generalization",
+    "factors": [
+      "AAA versus same-root opposite-quality ABA",
+      "middle duration0.5/1.5seconds",
+      "additional attacksnone/every0.5seconds inside all3blocks"
+    ],
+    "outer_duration_seconds": 1.5,
+    "padding_seconds": 0.5,
+    "rows_expected": 704,
+    "gain": 1,
+    "fade_seconds": 0.01,
+    "source_crop_seconds": [
+      0.5,
+      2.0
+    ],
+    "baselines": [
+      "joint_model",
+      "projection_viterbi_lambda8",
+      "frozen_relative_constraint"
+    ],
+    "prediction_access": "Audio only; constructed reference and scheduled attacks for scoring/diagnostics only",
+    "protocol_sha256": "78de5d2f94430b0625e0c6538d63583d806940d4c909e40e182acb89469a1f2f",
+    "audio_seconds": 3520,
+    "scoreable_seconds": 2816,
+    "scheduled_attacks": 3872,
+    "true_changes": 704,
+    "execution_freeze_sha256": "c94253b2adc7724f36d56e8f469563ad6a810b130d97439d90330e1d286e7529",
+    "status": "704 clips rendered, evaluated and now exposed; all conditions retained"
+  },
+  "pending_input": "Optional independent listening on4013 (reference_review/index.html); no reference changes pending or authorized by evidence.",
+  "nonnegotiable": [
+    "Do not treat current40performances as fresh confirmation.",
+    "Do not automatically relabel disputed files from model or template predictions.",
+    "Do not tune stimuli after inspecting outputs; a check without target errors is inconclusive.",
+    "Do not synchronize GitHub.",
+    "Preserve all frozen source and prediction hashes."
+  ],
+  "next_steps": [],
+  "hypothesis_tree": "docs/research/whole_change_2026-12-06/.arbor/tree.json",
+  "controlled_result": "docs/research/whole_change_2026-12-06/controlled_result_note.md",
+  "candidate": {
+    "name": "anchored_excursion",
+    "protocol": "docs/research/whole_change_2026-12-06/anchored_excursion_protocol.md",
+    "protocol_sha256": "602febe7f0cbdff9a398b8356af38905cb28db0c908ffca6e9275dcd8dc904e7",
+    "exposed_freeze_sha256": "12ad6c4aeaf22f71fce5223186a3d3b3c7151e75e58db12e53ae117b451bb6cc",
+    "idmt_freeze_sha256": "59733daeece9dd1cbc27c7942112d37cbb6854c510837595d7ad444e8147f6a3",
+    "status": "Passed preregistered labelled development gates, but failed broader timing-boundary preservation; not promoted or confirmed.",
+    "new_method_promoted": false,
+    "fresh_inference_allowed": false
+  },
+  "potentially_exposed_unrun": "recording_1009: upstream notebook includes an executed output; excluded from proposed fresh pool without inspecting its prediction values.",
+  "third_state_candidate": {
+    "node": "n10",
+    "protocol": "docs/research/whole_change_2026-12-06/third_state_protocol.md",
+    "status": "Pruned after fixed prospective confirmation failed the combined criterion; no method promoted.",
+    "action": "Keep the original eligibility rule. Assign the full projection argmax C to the middle, merging only when C=A. The veto-only control retains B for third-C cases.",
+    "known_limit": "Three historical 4013 timing-only losses remain in the deletion branch. Fresh evidence cannot cancel historical failures.",
+    "implementation": "chordrec/whole_relabel.py",
+    "implementation_sha256": "563bccd33e5ec2f22244253aa1d6cb60784329a3d5f2783ba70138e68a19bd09",
+    "protocol_sha256": "7a9df5c9e3023727008016726dac8f973f3be58cfb0d601e84757e147b1cdd93",
+    "r1_freeze_sha256": "a9da231eb9ff58129369c6536d5a2045e6dab20c98f139cbc02f1b28a0d24efe",
+    "r1_failure": "results/whole_change/third_state_exposed/execution_failure.json",
+    "semantic_tests_passed": 72,
+    "r2_freeze_sha256": "f40c8f5fc107c28f6d97a1a46bf19061f5a32e2d1c1ded4ab47ffee77b80b3df",
+    "r2_result": "results/whole_change/third_state_exposed_r2/evaluation",
+    "independent_audit": "results/whole_change/third_state_independent_audit_r2",
+    "verified_hashes": 17498,
+    "semantic_recovery_tests_passed": 74,
+    "confirmation_result": "results/whole_change/third_state_confirmation/evaluation",
+    "confirmation_audit": "results/whole_change/third_state_confirmation_independent_audit",
+    "confirmation_verified_files": 5578
+  },
+  "prospective": {
+    "protocol": "docs/research/whole_change_2026-12-06/third_state_confirmation_protocol.md",
+    "selection": "docs/datasets/whole_change_confirmation/selection.json",
+    "selection_freeze_sha256": "e4cc3d846ff857f11c456d906f6211d4548a0b1984ef34a98a8643193d8c5285",
+    "cohorts": {
+      "klangio_primary": 80,
+      "klangio_constant_control": 2,
+      "idmt_ibanez": 128
+    },
+    "status": "complete, audited; combined criterion failed",
+    "new_method_promoted": false,
+    "complete_audio_files": 210,
+    "missing_audio_files": 0,
+    "acquisition_attempt": "20261206T095126_dd336040",
+    "failure": null,
+    "acquisition_process_wall_seconds": 1058.44,
+    "network_payload_bytes": 649353903,
+    "network_requests": 111,
+    "failed_network_requests": 23,
+    "availability_obstacle": {
+      "condition": "resolved: frozen same-source acquisition succeeded",
+      "goal_status": "active",
+      "consecutive_goal_turns_with_condition": 0,
+      "resumed_run": true,
+      "note": "No source-availability blocker remains. Success does not complete scientific validation."
+    },
+    "current_acquisition_attempt": null,
+    "partial_audit": "results/whole_change/third_state_acquisition_audit_partial_r2/run.json",
+    "partial_audit_input_hashes": 417,
+    "acquisition_attempts": [
+      "20261206T095126_dd336040",
+      "20261206T100108_e6f20ae3"
+    ],
+    "transport_recovery": {
+      "status": "complete and independently audited; network-denied local acceptance passed",
+      "fixed_range_start": 1123267656,
+      "fixed_range_end_inclusive": 1328865455,
+      "range_bytes": 205597800,
+      "selected_idmt_members": 128,
+      "all_range_members": 950,
+      "unselected_audio_members": 0,
+      "extra_bytes_beyond_selected_compressed_audio": 526515,
+      "scope": "Acquisition recovery only; old selection, freezes and scientific method are unchanged.",
+      "freeze": "docs/datasets/whole_change_confirmation/range_recovery/freeze.json",
+      "freeze_sha256": "b1021b8df6aa9bdf514e67624d3e39771a4171c3c701f5d07f998ac3d27aefcf",
+      "attempt": "range_02_20261208",
+      "process_wall_seconds": 148.87,
+      "network_requests": 1,
+      "network_payload_bytes": 205597800,
+      "retries": 0,
+      "independent_audit": "results/whole_change/third_state_range_recovery_audit/run.json",
+      "range_attempt_process_wall_seconds_sum": 340.74
+    },
+    "prepared_programs": {
+      "local_acceptance": "docs/research/whole_change_2026-12-06/third_state_local_acceptance.py",
+      "range_audit": "docs/research/whole_change_2026-12-06/third_state_range_recovery_audit.py",
+      "acquisition_audit": "docs/research/whole_change_2026-12-06/third_state_acquisition_audit_r2.py",
+      "confirmation_runner": "docs/research/whole_change_2026-12-06/third_state_confirmation.py",
+      "confirmation_timing": "docs/research/whole_change_2026-12-06/third_state_timing.py",
+      "confirmation_audit": "docs/research/whole_change_2026-12-06/third_state_confirmation_audit_r2.py"
+    },
+    "availability_audit": "results/whole_change/source_availability_2026-12-06/run.json",
+    "availability_audit_verified_hashes": 441,
+    "network_retries": 17,
+    "head_diagnostic_process_wall_seconds": 35.41,
+    "availability_rechecks": [
+      {
+        "goal_turn_with_obstacle": 2,
+        "path": "docs/research/whole_change_2026-12-06/source_evidence/third_state_transport_head_20261206_turn02",
+        "process_time": {
+          "user_seconds": 0.06,
+          "system_seconds": 0.01,
+          "wall_seconds": 35.41,
+          "max_rss_kbytes": 26808,
+          "exit_status": 0
+        },
+        "requests": 3,
+        "body_bytes_read": 0,
+        "outcome": "three HEAD timeouts",
+        "artifact_hashes_sha256": "485730e03215463fe92507c35fc00fb3d22cf5f57ea60f246bd538df9c660c73"
+      },
+      {
+        "goal_turn_with_obstacle": 3,
+        "path": "docs/research/whole_change_2026-12-06/source_evidence/third_state_transport_head_20261206_turn03",
+        "process_time": {
+          "user_seconds": 0.07,
+          "system_seconds": 0.0,
+          "wall_seconds": 35.41,
+          "max_rss_kbytes": 26348,
+          "exit_status": 0
+        },
+        "requests": 3,
+        "body_bytes_read": 0,
+        "outcome": "three HEAD timeouts",
+        "artifact_hashes_sha256": "4f193dc8d45293c2dd1d63655300749690ed14e7a989c4dfecf05b8e64fbb5a7"
+      }
+    ],
+    "all_head_diagnostic_process_wall_seconds": 106.22999999999999,
+    "blocked_audit": "results/whole_change/source_blocked_2026-12-06/run.json",
+    "execution_freeze_sha256": "9fa4602fec8fef1676feb78465fe81d456ddb05111d0d14b75cd921b9c871295",
+    "acquisition_audit": "results/whole_change/third_state_acquisition_audit/run.json",
+    "inference_process_wall_seconds": 76.27,
+    "scientific_outcome": {
+      "klangio_primary": "failed",
+      "idmt_ibanez": "finite descriptive criterion passed",
+      "klangio_constant_control": "unchanged; no eligible edit or true changes",
+      "third_identity_mechanism": "three scoreable assignments remained wrong; no benefit over same-time veto"
+    },
+    "independent_audit": "results/whole_change/third_state_confirmation_independent_audit/run.json",
+    "verified_files": 5578,
+    "evaluation_process_wall_seconds": 61.63,
+    "timing_process_wall_seconds": 196.9,
+    "timing_failed_invocation_wall_seconds": 0.78,
+    "full_timing_calls": 420,
+    "all_timing_predictions_exact": true,
+    "full_pipeline_seconds": {
+      "joint_model": 68.47028368897736,
+      "full_state_relabel": 121.60071291215718
+    },
+    "result_note": "docs/research/whole_change_2026-12-06/third_state_confirmation_result_note.md",
+    "timing_failed_invocation_audit": "results/whole_change/third_state_confirmation_timing_invocation_cost_audit.json",
+    "independent_audit_process_wall_seconds": 6.12,
+    "figure": "results/whole_change/third_state_confirmation_figure/all_klangio_edits.png",
+    "acquisition_audit_verified_files": 596
+  },
+  "previous_blocked_runs": [
+    {
+      "date": "2026-12-06",
+      "availability_obstacle": {
+        "condition": "Official IDMT archive range requests repeatedly return HTTP 504; three official-path HEAD diagnostics each timed out after 35 seconds.",
+        "goal_status": "blocked",
+        "consecutive_goal_turns_with_condition": 3,
+        "note": "Blocked status confirmed by goal tool after the same source condition recurred across3consecutive goal turns. This is not scientific completion.",
+        "first_observed_date_utc": "2026-12-06",
+        "previous_goal_turn_classification": {
+          "classification": "no progress",
+          "basis": "No missing material was recovered; the completed bounded source recheck reconfirmed the same prerequisite failure. No live process remained to wait on."
+        },
+        "latest_recheck": "docs/research/whole_change_2026-12-06/source_evidence/third_state_transport_head_20261206_turn03",
+        "latest_recheck_outcome": "All3official HEAD routes again timed out after35seconds;0body bytes.",
+        "blocked_audit_passed": true
+      },
+      "blocked_audit": "results/whole_change/source_blocked_2026-12-06/run.json"
+    }
+  ],
+  "resumed_utc": "2026-12-08T14:47:59.299263+00:00",
+  "exposed_constant_chord_performances": 1,
+  "previous_goal_turn_classification": "progress: exact local target-feasibility found333conflicts; n24coherent conditional sequence test establishes P increment but full outputs lose truechanges/duration; allstages andtwoindependent audits completedfirstpass.",
+  "temporal_diagnostic": {
+    "node": "n11",
+    "protocol": "docs/research/whole_change_2026-12-08/anchor_temporal_protocol.md",
+    "protocol_sha256": "d1cedb6857fba0ddecd82c907a1802d78d404ac318d670d33b894dd4c5cd3fea",
+    "status": "complete, independently audited; temporal information exists, added raw-spectrum decision value unestablished",
+    "records": 1122,
+    "own_events": 43052,
+    "own_edges": 41930,
+    "original_runs": 9264,
+    "original_aba": 2274,
+    "paired_klangio_performances": 81,
+    "all_grid_cells": 66529,
+    "all_grid_edges": 65245,
+    "audio_seconds": 21315.987619,
+    "input_scope": "all exposed; no fresh confirmation material",
+    "question": "Can raw spectral changes on the existing event grid reveal content changes within predicted anchor runs that run means conceal?",
+    "stop_condition": "No new method if apparent separation repeats template evidence, is confined to one recording/support geometry, or cannot distinguish briefly correct middles from false middles.",
+    "source_sync": "Equal saved duration/reference for81pairs; acoustic delay/drift precision unknown. Paired results are descriptive on file clocks.",
+    "summary_grid_scope": "Own grids only; counterpart grids retained separately for paired trajectories.",
+    "freeze_sha256": "41c1069aa3af0a307f62e4d63f8c2ce512a40c68c8b6b4902506ff32b9832401",
+    "result": "results/whole_change/anchor_temporal",
+    "prepare_process_wall_seconds": 3.65,
+    "observe_process_wall_seconds": 54.13,
+    "projection_reconstruction_exact_records": 1122,
+    "semantic_tests_passed": 22,
+    "annotate_process_wall_seconds": 14.04,
+    "audit_process_wall_seconds": 20.52,
+    "independent_audit": "results/whole_change/anchor_temporal_audit/run.json",
+    "verified_files": 14263,
+    "result_note": "docs/research/whole_change_2026-12-08/anchor_temporal_result_note.md",
+    "new_method_promoted": false,
+    "findings": {
+      "internal_reference_matched_edges": 535,
+      "internal_matches_without_old_timing_match": 501,
+      "finite_internal_window_edges": 10830,
+      "finite_internal_window_reference_matches": 126,
+      "all_prior_actions": 37,
+      "correct_duration_effects": {
+        "increase": 23,
+        "decrease": 6,
+        "unchanged": 8
+      },
+      "duration_gains_losing_original_timing_match": 3,
+      "raw_full_endpoint_rank_medians": {
+        "duration_increase": 0.428987,
+        "duration_decrease": 0.433562
+      },
+      "interpretation": "Temporal changes in constant neural runs are visible in existing projected chroma. Low measured changes also occur around briefly correct middles; neither continuity nor anchor agreement identifies a reliable replacement chord."
+    }
+  },
+  "identity_pair_diagnostic": {
+    "node": "n12",
+    "protocol": "docs/research/whole_change_2026-12-08/identity_pair_protocol.md",
+    "status": "complete, independently audited; fixed template-fit scores do not supply a reliable identity or change decision",
+    "records": 1122,
+    "own_edges": 41930,
+    "input_scope": "all already exposed; original saved neural and projection evidence",
+    "question": "Does accounting for the complete template difference improve ordered identity-pair discrimination beyond the old directional inner product, without mistaking stable repetitions for changes?",
+    "scores": [
+      "neural endpoint sum N",
+      "projection endpoint sum S",
+      "old directional inner product R",
+      "fixed unit-template residual comparison Q = 2R - squared template-difference norm"
+    ],
+    "prediction_changes_permitted": false,
+    "tuning_permitted": false,
+    "geometry_result": "results/whole_change/template_difference_geometry/result.json",
+    "geometry_result_sha256": "727aa6d55ebb31059abf1a5d80c549e96b224978ac6eaf6bf6aa13cf6ce2545a",
+    "ideal_nonzero_pairs": 552,
+    "distinct_nonzero_template_differences": 504,
+    "ideal_unique_inner_product_pairs": 264,
+    "ideal_unique_residual_fit_pairs": 456,
+    "ideal_ambiguity_limit": "96 ordered pairs share their difference with one other pair; all 24 stay identities have zero difference. This is an ideal-geometry result, not real-data effectiveness.",
+    "fixed_scale_limit": "Unit-template scale implies a geometry-dependent change penalty; event means can be attenuated, mixed or unequal in norm. No scale search is permitted.",
+    "freeze_sha256": "65f7b124c4f812bee5a3ef70d9343a1727fdfb398c229a315f77f88ff88f3a1f",
+    "protocol_sha256": "e35329c48a1a153c16da0405f4a7580d73aed915d6feaa8db279a6ad69cc8d8c",
+    "result": "results/whole_change/identity_pair",
+    "implementation": "docs/research/whole_change_2026-12-08/identity_pair_diagnostic.py",
+    "semantic_tests_passed": 12,
+    "independent_pre_execution_review": "passed on the same final source and test hashes",
+    "prepare_process_wall_seconds": 0.81,
+    "observe_process_wall_seconds": 6.82,
+    "annotate_process_wall_seconds": 17.07,
+    "audit_process_wall_seconds": 33.43,
+    "independent_audit": "results/whole_change/identity_pair_audit/run.json",
+    "verified_files": 7989,
+    "target_known": 37590,
+    "target_missing": 4340,
+    "zero_support_records": 26,
+    "old_action_cases": 37,
+    "summary_rows": 11072,
+    "result_note": "docs/research/whole_change_2026-12-08/identity_pair_result_note.md",
+    "new_method_promoted": false,
+    "findings": {
+      "internal_reference_matched_edges": 535,
+      "internal_unique_correct": {
+        "N": 0,
+        "S": 157,
+        "R": 16,
+        "Q": 18
+      },
+      "internal_Q_top_set_contains_target": 51,
+      "internal_Q_prefers_stay": 234,
+      "all_matched_reference_edges": 4675,
+      "all_matched_top_set_contains_target": {
+        "N": 3616,
+        "S": 2832,
+        "R": 623,
+        "Q": 712
+      },
+      "all_matched_unique_correct": {
+        "N": 3616,
+        "S": 2832,
+        "R": 623,
+        "Q": 284
+      },
+      "all_matched_Q_prefers_stay": 1353,
+      "stable_reference_edges": 32915,
+      "stable_strict_change_preferences": {
+        "N": 2325,
+        "S": 4891,
+        "R": 32915,
+        "Q": 2813
+      },
+      "internal_Q_unique_source_concentration": "All 18 in IDMT, five pieces; 11 instances share piece pop_7 across streams/tempi.",
+      "internal_S_unique_old_timing_unmatched": 151,
+      "all_old_action_matched_endpoints": 9,
+      "old_action_matched_endpoint_Q_top_set_contains_target": 0,
+      "old_action_matched_endpoint_Q_stay": 7,
+      "scope": "Ranks and local preferences on the independently matched all-event grid, not newly decoded predictions or changes in complete-output recall."
+    }
+  },
+  "next_diagnostic": {
+    "status": "read_only_review_no_new_computation_or_method",
+    "question": "Where do original matched change identities go in the two frozen sequence outputs?",
+    "first_check": "Complete native-edge status and old labelled/timing reference-ID accounting on all418records, including preserved IDs and alloriginalchanges/unchangededges ascontrols; cross-checksavedmatchingtraces.",
+    "separate": "Removed original change time; retained time withchangedorderedlabels; unchanged time-and-pair witha different one-to-one reference assignment. Include newly inserted changes and allnull/zerosupportrecords.",
+    "claim_boundary": "This can locate output losses, not prove a causal source. Supported-block/gap geometry is an exposure flag, not proofthat resets causeharm. MAP/task-loss mismatch is mathematical but needsanactualmediatinganalysis; do not testalternate decoders orparameter values forbettermetrics.",
+    "read_only_review": "creative-thinking-for-research F2/F4: distinguish sequence probability prediction from preserving successful original changes. Correct duration also falls, so failure cannot be solely a one-to-one matching artifact. Full edge/identity accounting localizes loss manifestation; it cannot causally distinguish objective, cell weighting, product-q sampling, model capacity, MAP choice or training reset effects.",
+    "controls": "Both frozen sequence outputs, every original change edge and original internal edge; retain successful changes, stable-region false switches, other unmatched cases, N-prefix context and zero-support files/groups. Cross saved labelled/timing ID traces with exact time/ordered-pair outcomes. Original edge removal does not itself imply ID loss; original edge preservation does not guarantee matching-ID preservation.",
+    "support_boundary": "Attach inherited positive-support block IDs without a new distance window. Losses near unknown regions do not prove reset-induced harm; effects can propagate. Records with no fully unknown cells can test whether crossing unknown cells is necessary, not whether training parameters were affected."
+  },
+  "future_material_metadata": {
+    "status": "catalog only; no confirmation sample selected or new audio acquired/read",
+    "source": "docs/datasets/IDMT-SMT-Guitar/archive_members.json",
+    "source_sha256": "820a0163b6601dd89f31333656297c86f2dea2608fc224f9a1a11f5249a4af78",
+    "dataset4_streams": {
+      "acoustic_mic": {
+        "wav_members": 128,
+        "compressed_payload_bytes": 230817924
+      },
+      "acoustic_pickup": {
+        "wav_members": 128,
+        "compressed_payload_bytes": 235956552
+      },
+      "Career SG": {
+        "wav_members": 123,
+        "compressed_payload_bytes": 200469206
+      },
+      "Ibanez 2820": {
+        "wav_members": 128,
+        "compressed_payload_bytes": 205071285
+      }
+    },
+    "limits": [
+      "Career SG exposure and annotation suitability have not yet been audited.",
+      "Acoustic pickup may share performances with the exposed microphone stream; a new channel is not an independent performance.",
+      "Known-piece or known-instrument reuse must remain explicit in any future confirmation."
+    ],
+    "network_requests": 0,
+    "prior_inventory_recovered": {
+      "path": "docs/research/whole_change_2026-12-06/idmt_continuous_inventory.md",
+      "sha256": "86649d2b9c9ed8710730afa88016f45885bf2f8f5275278284113745e6489838",
+      "date_scope": "6 December inventory, before the completed Ibanez acquisition/confirmation",
+      "career_catalog_pairing": {
+        "slow_wavs": 63,
+        "fast_wavs": 60,
+        "exact_slow_wav_csv_names": 63,
+        "exact_fast_wav_csv_names": 59
+      },
+      "unresolved": "Career fast rock_1_120BPM.wav has only rock_1_100BPM.csv name; no mapping/repair assumed. Five piece/tempo WAV versions absent. Other streams reuse the same64 pieces. Prior inventory did not analyze these CSV contents or establish acoustic annotation precision.",
+      "exposure_scope": "At that inventory time, other streams had no identified inference outputs and no WAVs in the two inspected local roots. Ibanez has since been acquired and fully exposed; Career/pickup current suitability still requires a prospective audit."
+    }
+  },
+  "grouped_identity_diagnostic": {
+    "node": "n13",
+    "protocol": "docs/research/whole_change_2026-12-08/grouped_identity_protocol.md",
+    "status": "completed and independently audited; proper-loss complementarity supported, real-data sequence criterion failed",
+    "real_records": 418,
+    "constructed_mechanism_records": 704,
+    "klangio_groups": 81,
+    "idmt_piece_groups": 64,
+    "folds": 5,
+    "models": [
+      "E_only",
+      "P_only",
+      "E_plus_P"
+    ],
+    "fit_count": 18,
+    "model": "class-shared nonnegative beta_E and beta_P; softmax(beta_E E + beta_P P), no intercept or class/source bias",
+    "loss": "Sum of training-group event-supported cross-entropies plus 0.5 times the square of the sum of active nonnegative coefficients; no regularization search.",
+    "labels": "Development labels may train coefficients. Each out-of-fold model excludes its held-out source groups; prediction uses E/P and frozen coefficients only.",
+    "input_scope": "All exposed development material; this is not fresh confirmation.",
+    "source_continuity": "Original strumming plan lines21,40,42-44 permits development choices and requires usable score-based single/dual-source comparison; previous work did not perform group-held-out supervised fusion.",
+    "regularization_pre_execution_review": "Before any real-data fit, replaced separate coefficient squares by the square of total scale. Exact duplicate sources then have the same objective and prediction family as one source, avoiding a spurious advantage from splitting the penalty.",
+    "coefficient_identifiability": "Convex objective; coefficient decomposition need not be unique for equivalent training features. Fixed initialization and optimizer remain part of the learning procedure.",
+    "numerical_acceptance": {
+      "optimizer_success_required": true,
+      "projected_gradient_residual_max": 1e-06,
+      "solver_gtol": 1e-08,
+      "solver_ftol": 1e-12,
+      "maxiter": 1000,
+      "heldout_loss_numeric_tie": 1e-09
+    },
+    "fold_group": "dataset + colon + source_group; dataset-stratified sorting by SHA256 UTF8(20261208|canonical_group), then round-robin into five folds",
+    "primary_summary": "Mean held-out cross-entropy across groups with nonzero event-supported reference duration; Klangio and IDMT reported separately. Duration-pooled loss and full sequence metrics remain separate.",
+    "freeze_sha256": "1346adde4bd660d6a5c479ac1696dc2da4717695bf1c511e9de4029442aa0875",
+    "protocol_sha256": "df95869cd5fa8fc12c32ede4c894c866816228b0c8bd227d90758825dd239108",
+    "implementation_sha256": "98d1d85b375a8829df3b23d637bce807b064dce0300c43aa4302dcacd4b339a2",
+    "semantic_tests_passed": 15,
+    "independent_pre_execution_review": "passed on final source and tests; no real fits used in review",
+    "result": "results/whole_change/grouped_identity",
+    "primary_ce_contrasts": [
+      {
+        "comparison": {
+          "E_only": "lower",
+          "P_only": "lower"
+        },
+        "dataset": "klangio",
+        "dual_better_than_both": true,
+        "dual_minus_single_group_mean_ce": {
+          "E_only": -0.006004371985507129,
+          "P_only": -0.559937511373195
+        },
+        "numerical_comparison_tolerance": 1e-09
+      },
+      {
+        "comparison": {
+          "E_only": "lower",
+          "P_only": "lower"
+        },
+        "dataset": "idmt",
+        "dual_better_than_both": true,
+        "dual_minus_single_group_mean_ce": {
+          "E_only": -0.34548000065522366,
+          "P_only": -0.0664263734718642
+        },
+        "numerical_comparison_tolerance": 1e-09
+      }
+    ],
+    "complete_output_summary": [
+      {
+        "level": "constructed",
+        "name": "all",
+        "method": "E_only",
+        "records": 704,
+        "groups": 22,
+        "defined_ce_groups": 22,
+        "group_mean_ce": 0.6368758599753773,
+        "duration_ce": 0.6368308792093377,
+        "duration_accuracy": 0.9841253997927363,
+        "correct_seconds_delta": 0.0,
+        "stable_switches": 7,
+        "stable_switches_delta": 0,
+        "change_matches": 639,
+        "boundary_matches": 647,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 0,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 0,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "constructed",
+        "name": "all",
+        "method": "E_plus_P",
+        "records": 704,
+        "groups": 22,
+        "defined_ce_groups": 22,
+        "group_mean_ce": 0.32633384189217657,
+        "duration_ce": 0.32631479599577035,
+        "duration_accuracy": 0.9939513412642885,
+        "correct_seconds_delta": 27.669851183891296,
+        "stable_switches": 2,
+        "stable_switches_delta": -5,
+        "change_matches": 686,
+        "boundary_matches": 686,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 47,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 39,
+        "strong_output_criterion": true
+      },
+      {
+        "level": "constructed",
+        "name": "all",
+        "method": "P_only",
+        "records": 704,
+        "groups": 22,
+        "defined_ce_groups": 22,
+        "group_mean_ce": 0.42077095402714515,
+        "duration_ce": 0.4207627832982792,
+        "duration_accuracy": 0.9955030354586515,
+        "correct_seconds_delta": 32.039422035217285,
+        "stable_switches": 0,
+        "stable_switches_delta": -7,
+        "change_matches": 703,
+        "boundary_matches": 703,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 64,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 56,
+        "strong_output_criterion": true
+      },
+      {
+        "level": "constructed",
+        "name": "all",
+        "method": "joint_model",
+        "records": 704,
+        "groups": 22,
+        "defined_ce_groups": 0,
+        "group_mean_ce": null,
+        "duration_ce": null,
+        "duration_accuracy": 0.9841253997927363,
+        "correct_seconds_delta": 0.0,
+        "stable_switches": 7,
+        "stable_switches_delta": 0,
+        "change_matches": 639,
+        "boundary_matches": 647,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 0,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 0,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "idmt",
+        "method": "E_only",
+        "records": 256,
+        "groups": 64,
+        "defined_ce_groups": 58,
+        "group_mean_ce": 1.7290428110222051,
+        "duration_ce": 1.7444380087080662,
+        "duration_accuracy": 0.6510387343055173,
+        "correct_seconds_delta": 0.0,
+        "stable_switches": 2103,
+        "stable_switches_delta": 0,
+        "change_matches": 467,
+        "boundary_matches": 816,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 0,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 0,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "idmt",
+        "method": "E_plus_P",
+        "records": 256,
+        "groups": 64,
+        "defined_ce_groups": 58,
+        "group_mean_ce": 1.3835628103669815,
+        "duration_ce": 1.392733173279234,
+        "duration_accuracy": 0.7020413787534233,
+        "correct_seconds_delta": 210.67269008677386,
+        "stable_switches": 2247,
+        "stable_switches_delta": 144,
+        "change_matches": 523,
+        "boundary_matches": 912,
+        "labelled_identity_lost": 20,
+        "labelled_identity_new": 76,
+        "timing_identity_lost": 26,
+        "timing_identity_new": 122,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "idmt",
+        "method": "P_only",
+        "records": 256,
+        "groups": 64,
+        "defined_ce_groups": 58,
+        "group_mean_ce": 1.4499891838388457,
+        "duration_ce": 1.4728502126397207,
+        "duration_accuracy": 0.7048854056577631,
+        "correct_seconds_delta": 222.42029268860415,
+        "stable_switches": 3355,
+        "stable_switches_delta": 1252,
+        "change_matches": 469,
+        "boundary_matches": 993,
+        "labelled_identity_lost": 168,
+        "labelled_identity_new": 170,
+        "timing_identity_lost": 61,
+        "timing_identity_new": 238,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "idmt",
+        "method": "joint_model",
+        "records": 256,
+        "groups": 64,
+        "defined_ce_groups": 0,
+        "group_mean_ce": null,
+        "duration_ce": null,
+        "duration_accuracy": 0.6510387343055173,
+        "correct_seconds_delta": 0.0,
+        "stable_switches": 2103,
+        "stable_switches_delta": 0,
+        "change_matches": 467,
+        "boundary_matches": 816,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 0,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 0,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "klangio",
+        "method": "E_only",
+        "records": 162,
+        "groups": 81,
+        "defined_ce_groups": 81,
+        "group_mean_ce": 0.4944659012308755,
+        "duration_ce": 0.49997407552785444,
+        "duration_accuracy": 0.9302128257613069,
+        "correct_seconds_delta": 0.0,
+        "stable_switches": 233,
+        "stable_switches_delta": 0,
+        "change_matches": 2536,
+        "boundary_matches": 2711,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 0,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 0,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "klangio",
+        "method": "E_plus_P",
+        "records": 162,
+        "groups": 81,
+        "defined_ce_groups": 81,
+        "group_mean_ce": 0.4884615292453684,
+        "duration_ce": 0.4941257188103388,
+        "duration_accuracy": 0.9211013413562187,
+        "correct_seconds_delta": -87.1559656465397,
+        "stable_switches": 234,
+        "stable_switches_delta": 1,
+        "change_matches": 2509,
+        "boundary_matches": 2721,
+        "labelled_identity_lost": 34,
+        "labelled_identity_new": 7,
+        "timing_identity_lost": 31,
+        "timing_identity_new": 41,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "klangio",
+        "method": "P_only",
+        "records": 162,
+        "groups": 81,
+        "defined_ce_groups": 81,
+        "group_mean_ce": 1.0483990406185635,
+        "duration_ce": 1.0522330434130223,
+        "duration_accuracy": 0.8714563664439269,
+        "correct_seconds_delta": -562.0353086395116,
+        "stable_switches": 1554,
+        "stable_switches_delta": 1321,
+        "change_matches": 1679,
+        "boundary_matches": 2513,
+        "labelled_identity_lost": 868,
+        "labelled_identity_new": 11,
+        "timing_identity_lost": 265,
+        "timing_identity_new": 67,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "klangio",
+        "method": "joint_model",
+        "records": 162,
+        "groups": 81,
+        "defined_ce_groups": 0,
+        "group_mean_ce": null,
+        "duration_ce": null,
+        "duration_accuracy": 0.9302128257613069,
+        "correct_seconds_delta": 0.0,
+        "stable_switches": 233,
+        "stable_switches_delta": 0,
+        "change_matches": 2536,
+        "boundary_matches": 2711,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 0,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 0,
+        "strong_output_criterion": false
+      }
+    ],
+    "independent_audit": {
+      "path": "results/whole_change/grouped_identity_audit/run.json",
+      "sha256": "36e57b5a3d6f2c3b3fd82499ccfb51c4034aa595bdd5b9fe0ebb9eec61aa9f53",
+      "status": "passed",
+      "files": 13614,
+      "fit_count": 18,
+      "method_rows": 4488,
+      "summary_rows": 716
+    },
+    "cost_wall_seconds": {
+      "prepare": 2.38,
+      "fit_predict": 9.22,
+      "evaluate": 7.19,
+      "independent_audit": 8.1
+    },
+    "cost_scope": "Cached evidence only; acoustic extraction and original neural inference excluded. Shared training input load counted once per fold, not once per ablation.",
+    "promotion": "none; all input material exposed and neither real dataset met the complete-output criterion",
+    "posthoc_explanation": {
+      "result": "results/whole_change/grouped_identity/interpretation",
+      "audit": "results/whole_change/grouped_identity_interpretation_audit.json",
+      "audit_sha256": "42a006edb381edbf3da6bf3a93d135566ac633e6b572960985d978a0dc930e21",
+      "scope": "418 real records,38567 cells; three fixed readout categories, complete mixed targets and additive group/pooled loss decomposition.",
+      "klangio_correct_seconds_delta_by_choice": {
+        "unchanged": 0,
+        "projection_top": -88.7847359550026,
+        "third_class": 1.62877030846213
+      },
+      "klangio_group_ce_delta_by_choice": {
+        "unchanged": -0.014277085673671685,
+        "projection_top": 0.008376268973249189,
+        "third_class": -0.00010355528508460873
+      },
+      "wall_seconds": {
+        "explanation": 2.22,
+        "formal_independent_audit": 15.46
+      },
+      "audit_recovery": "Two temporary read-only audit key errors (emissions/path) preceded the formal completed audit; producer unchanged. Individual temporary-attempt process costs unknown and retained as such."
+    },
+    "pooling_check": {
+      "status": "no real-data pooling experiment run",
+      "review": "docs/research/whole_change_2026-12-08/grouped_identity_pooling_review.md",
+      "finding": "All133 n13 dual events of4027_line choose C:maj. Nonnegative weighted averaging preserves a common first-index argmax in exact arithmetic, so this fixed-score pooling cannot recover its F intervals even with reference boundaries. Reference-segment CE improvement also follows Jensen convexity and is not independent success evidence.",
+      "unexecuted_sketch": "docs/research/whole_change_2026-12-08/reference_pooling.py",
+      "synthetic_tests": 7,
+      "scope": "Specific fixed-score pooling family, not an impossibility claim for temporal inference or a general accuracy upper bound."
+    }
+  },
+  "disagreement_choice_diagnostic": {
+    "status": "Completed R2 execution and independent audit; the fixed primary selector failed both real-data full-output criteria. Original R1 remains a separate unevaluated numerical failure.",
+    "question": "Can a fixed learner of relative candidate correctness use observable disagreement margins to choose a better source while meeting the unchanged complete-output goal?",
+    "node": "n14",
+    "main_candidate": "both margins with one shared intercept and nonnegative evidence weights",
+    "controls": [
+      "intercept-only",
+      "E margin",
+      "P margin",
+      "always E",
+      "always P",
+      "original n13 full readout",
+      "fixed n13 coefficients restricted to the E/P top candidates"
+    ],
+    "planned_fits": 24,
+    "training_target": "When original E/P top classes disagree, their separate reference-covered seconds define a conditional binary target; full group reference support remains the training normalization.",
+    "new_evidence_claim": "No new acoustic signal. This tests a different supervised decision problem using the existing scores. Observed unchanged-cell held-out CE gains do not establish that training gradients were dominated by source agreement.",
+    "scope": "All existing exposed groups and constructions; no fresh confirmation and no ablation-based replacement of the predeclared main candidate.",
+    "protocol": "docs/research/whole_change_2026-12-08/disagreement_choice_protocol.md",
+    "protocol_sha256": "69e8b1af96c746616c69755d7e45796dabbac246a849b075f48e6b97ca65b116",
+    "protocol_status": "Frozen before first real fit",
+    "pre_execution_core_review": {
+      "synthetic_tests": 16,
+      "status": "independent core review passed; complete staged workflow not yet reviewed",
+      "scope": "analytic gradients, raw score margins, mixed targets, full-support normalization, free-intercept KKT, infeasible support, candidate/tie rules and class permutation"
+    },
+    "result": "results/whole_change/disagreement_choice",
+    "freeze_sha256": "aecb832d7991639d8dd3d03ceb0f16e0e0a39e17983661530a050136ca36478f",
+    "implementation_sha256": "395ac67eccd895135b01b2998e3d0704dbd355de98112283098cbb0f903206bc",
+    "tests_sha256": "9b8e3a0050e2e64dd9a4771bf1f612b93fe8910c7f31fc5bd3addbb3a908554e",
+    "semantic_tests_passed": 22,
+    "independent_pre_execution_review": "Passed on complete staged code, targets/fold exclusion, complete output barrier, three denominator cases, previous-control reproduction and source/failure/cost handling.",
+    "source_files": 61,
+    "input_files": 11243,
+    "expected_prediction_rows": 8976,
+    "failed_fit": "results/whole_change/disagreement_choice/fits/2_P_margin.json",
+    "failure": {
+      "optimizer_success": true,
+      "termination": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 5,
+      "projected_gradient": 1.061170440019854e-06,
+      "fixed_acceptance_max": 1e-06,
+      "fit_reports": 11,
+      "partial_predictions": 848,
+      "prediction_complete": false,
+      "evaluation_complete": false,
+      "failure_marker_sha256": "43b73f4593f1214d54cb461d63803556cc4fd6d6e37c86974f632e132ec5466d",
+      "process_costs": {
+        "prepare": [
+          "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.58",
+          "Maximum resident set size (kbytes): 132080",
+          "Exit status: 0"
+        ],
+        "fit_predict": [
+          "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.00",
+          "Maximum resident set size (kbytes): 165004",
+          "Exit status: 1"
+        ]
+      },
+      "independent_audit": {
+        "path": "results/whole_change/disagreement_choice_failure_audit/run.json",
+        "sha256": "df3872a4c17a02fa07cdfa5177cb3bb5a1b082a2cefc251a11412cfc1a9fe8c2",
+        "status": "passed",
+        "files": 13081,
+        "gradient_max_absolute_difference": 3.873e-16,
+        "recomputed_KKT": 1.0611704399340937e-06,
+        "wall_seconds": 1.4,
+        "peak_rss_kib": 131208,
+        "scope": "Failed training objective/gradient, excluded groups, preserved partial files and absent completion/evaluation only; no optimization or held-out outcome calculation.",
+        "cost_limit": "The incomplete fitting stage has no final phase marker; shared-load/write phase breakdown remains unknown. Whole-process wall and exit are preserved."
+      }
+    },
+    "recovery_status": "Independent numerical-failure audit and mathematical solver-repair design only. Original frozen execution will not be retried or accepted with a relaxed tolerance. No held-out outcomes will be computed from partial predictions.",
+    "numerical_revision": {
+      "status": "completed and independently audited",
+      "model_and_objective": "Unchanged. Same sources, targets, normalization, penalty, folds, primary candidate, controls, ties and scientific criteria.",
+      "solver": "Fixed cyclic coordinate minimization using monotone derivative roots; original initialization for every fit, no warmstart. Check the original full projected gradient at initialization and after each cycle.",
+      "stopping": "Success only at rho<=1e-8, maximum1000cycles; independent acceptance stillrho<=1e-6. No function-decrease success condition, fallback, retry or tolerance relaxation.",
+      "scope": "A new frozen fitting procedure; potential nonunique parameter decompositions mean returned coefficients/predictions need not match the incomplete R1. All24 fits and all outputs must be regenerated together.",
+      "protocol": "docs/research/whole_change_2026-12-08/disagreement_choice_r2_protocol.md",
+      "protocol_sha256": "59ac5d049b427893262edd18ca5bf514651235ce3212a2f20e78dd1fdcfa3bcc",
+      "protocol_status": "Finalized and mathematically reviewed before any real R2 fit.",
+      "solver_success_tolerance": 1e-08,
+      "independent_acceptance_tolerance": 1e-06,
+      "initial_stationarity_check": true,
+      "maximum_cycles": 1000,
+      "root_options": {
+        "xtol": 1e-12,
+        "rtol": "8*float64_epsilon",
+        "maxiter": 256
+      },
+      "result": "results/whole_change/disagreement_choice_r2",
+      "freeze_sha256": "30ec5675940355ce244ca7a6e5432f0c4480b5117366782895aeb76b8ad77a68",
+      "implementation_sha256": "d2569d384a68247294882de0f927f7918499c0f5968f090ff7182d79ad5e645d",
+      "tests_sha256": "a55b4af02d260e7a1afa17a262ab19c3d595f5344030c5afe20dbebfcf89d387",
+      "semantic_tests_passed": 35,
+      "independent_pre_execution_review": "Passed final source/tests/protocol, isolated base pipeline, strict solver convergence at initialization/full cycles, root brackets and failure traces, independent R2 completion gate, full24-fit synthetic flow and preserved R1 failure.",
+      "source_files": 64,
+      "input_files": 13087,
+      "independent_audit": {
+        "path": "results/whole_change/disagreement_choice_r2_audit/run.json",
+        "sha256": "2670c1e432b5406780d1d63ccfa8ef1308fabef2d375e78c2cb51d1f56451be0",
+        "status": "passed",
+        "files": 32262,
+        "fits": 24,
+        "predictions_and_metric_rows": 8976,
+        "summaries": 1432,
+        "root_calls": 600,
+        "full_gradient_history_checks": 320
+      },
+      "cost_wall_seconds": {
+        "prepare": 1.83,
+        "fit_predict": 9.06,
+        "evaluate": 14.34,
+        "independent_audit": 14.06
+      },
+      "max_verified_KKT": 8.976195488286098e-09
+    },
+    "complete_output_summary": [
+      {
+        "level": "constructed",
+        "name": "all",
+        "method": "E_margin",
+        "duration_accuracy": 0.9948154114271429,
+        "correct_seconds_delta": 30.10307276248932,
+        "stable_switches": 1,
+        "stable_switches_delta": -6,
+        "change_matches": 695,
+        "boundary_matches": 695,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 56,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 48,
+        "group_mean_full_support_choice_risk": 0.007985545238935552,
+        "group_mean_conditional_binary_ce": 0.6321163496474413,
+        "pooled_conditional_binary_ce": 0.6329764172534357,
+        "strong_output_criterion": true
+      },
+      {
+        "level": "constructed",
+        "name": "all",
+        "method": "P_margin",
+        "duration_accuracy": 0.9843015262687748,
+        "correct_seconds_delta": 0.4959721565246582,
+        "stable_switches": 6,
+        "stable_switches_delta": -1,
+        "change_matches": 640,
+        "boundary_matches": 647,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 1,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 0,
+        "group_mean_full_support_choice_risk": 0.00956046667623778,
+        "group_mean_conditional_binary_ce": 0.7626683448629155,
+        "pooled_conditional_binary_ce": 0.757829242799966,
+        "strong_output_criterion": true
+      },
+      {
+        "level": "constructed",
+        "name": "all",
+        "method": "both",
+        "duration_accuracy": 0.9948154114271429,
+        "correct_seconds_delta": 30.10307276248932,
+        "stable_switches": 1,
+        "stable_switches_delta": -6,
+        "change_matches": 695,
+        "boundary_matches": 695,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 56,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 48,
+        "group_mean_full_support_choice_risk": 0.00798554523477754,
+        "group_mean_conditional_binary_ce": 0.6321163493340992,
+        "pooled_conditional_binary_ce": 0.6329764169238188,
+        "strong_output_criterion": true
+      },
+      {
+        "level": "constructed",
+        "name": "all",
+        "method": "intercept_only",
+        "duration_accuracy": 0.9841253997927363,
+        "correct_seconds_delta": 0.0,
+        "stable_switches": 7,
+        "stable_switches_delta": 0,
+        "change_matches": 639,
+        "boundary_matches": 647,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 0,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 0,
+        "group_mean_full_support_choice_risk": 0.009589346698417572,
+        "group_mean_conditional_binary_ce": 0.7558689382808875,
+        "pooled_conditional_binary_ce": 0.7601101721294679,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "constructed",
+        "name": "all",
+        "method": "n13_full",
+        "duration_accuracy": 0.9939513412642885,
+        "correct_seconds_delta": 27.669851183891296,
+        "stable_switches": 2,
+        "stable_switches_delta": -5,
+        "change_matches": 686,
+        "boundary_matches": 686,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 47,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 39,
+        "group_mean_full_support_choice_risk": null,
+        "group_mean_conditional_binary_ce": null,
+        "pooled_conditional_binary_ce": null,
+        "strong_output_criterion": true
+      },
+      {
+        "level": "constructed",
+        "name": "all",
+        "method": "n13_restricted",
+        "duration_accuracy": 0.9939513412642885,
+        "correct_seconds_delta": 27.669851183891296,
+        "stable_switches": 2,
+        "stable_switches_delta": -5,
+        "change_matches": 686,
+        "boundary_matches": 686,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 47,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 39,
+        "group_mean_full_support_choice_risk": 0.007078227131205744,
+        "group_mean_conditional_binary_ce": 0.6231181784582698,
+        "pooled_conditional_binary_ce": 0.5611013759631382,
+        "strong_output_criterion": true
+      },
+      {
+        "level": "constructed",
+        "name": "all",
+        "method": "raw_E",
+        "duration_accuracy": 0.9841253997927363,
+        "correct_seconds_delta": 0.0,
+        "stable_switches": 7,
+        "stable_switches_delta": 0,
+        "change_matches": 639,
+        "boundary_matches": 647,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 0,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 0,
+        "group_mean_full_support_choice_risk": null,
+        "group_mean_conditional_binary_ce": null,
+        "pooled_conditional_binary_ce": null,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "constructed",
+        "name": "all",
+        "method": "raw_P",
+        "duration_accuracy": 0.9955030354586515,
+        "correct_seconds_delta": 32.039422035217285,
+        "stable_switches": 0,
+        "stable_switches_delta": -7,
+        "change_matches": 703,
+        "boundary_matches": 703,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 64,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 56,
+        "group_mean_full_support_choice_risk": null,
+        "group_mean_conditional_binary_ce": null,
+        "pooled_conditional_binary_ce": null,
+        "strong_output_criterion": true
+      },
+      {
+        "level": "dataset",
+        "name": "idmt",
+        "method": "E_margin",
+        "duration_accuracy": 0.6890185251496891,
+        "correct_seconds_delta": 156.88019303091642,
+        "stable_switches": 2475,
+        "stable_switches_delta": 372,
+        "change_matches": 478,
+        "boundary_matches": 882,
+        "labelled_identity_lost": 50,
+        "labelled_identity_new": 61,
+        "timing_identity_lost": 29,
+        "timing_identity_new": 95,
+        "group_mean_full_support_choice_risk": 0.1865987989148431,
+        "group_mean_conditional_binary_ce": 0.6833906553484161,
+        "pooled_conditional_binary_ce": 0.6994912908841919,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "idmt",
+        "method": "P_margin",
+        "duration_accuracy": 0.6648935001429032,
+        "correct_seconds_delta": 57.22881276216367,
+        "stable_switches": 2338,
+        "stable_switches_delta": 235,
+        "change_matches": 488,
+        "boundary_matches": 885,
+        "labelled_identity_lost": 12,
+        "labelled_identity_new": 33,
+        "timing_identity_lost": 3,
+        "timing_identity_new": 72,
+        "group_mean_full_support_choice_risk": 0.19098255457436278,
+        "group_mean_conditional_binary_ce": 0.7052368545980605,
+        "pooled_conditional_binary_ce": 0.7118525450143371,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "idmt",
+        "method": "both",
+        "duration_accuracy": 0.6890185251496891,
+        "correct_seconds_delta": 156.88019303091642,
+        "stable_switches": 2475,
+        "stable_switches_delta": 372,
+        "change_matches": 478,
+        "boundary_matches": 882,
+        "labelled_identity_lost": 50,
+        "labelled_identity_new": 61,
+        "timing_identity_lost": 29,
+        "timing_identity_new": 95,
+        "group_mean_full_support_choice_risk": 0.1865987988965468,
+        "group_mean_conditional_binary_ce": 0.683390655300313,
+        "pooled_conditional_binary_ce": 0.6994912908592724,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "idmt",
+        "method": "intercept_only",
+        "duration_accuracy": 0.6590029073931638,
+        "correct_seconds_delta": 32.89699557451195,
+        "stable_switches": 2288,
+        "stable_switches_delta": 185,
+        "change_matches": 435,
+        "boundary_matches": 842,
+        "labelled_identity_lost": 49,
+        "labelled_identity_new": 17,
+        "timing_identity_lost": 7,
+        "timing_identity_new": 33,
+        "group_mean_full_support_choice_risk": 0.19520570238938867,
+        "group_mean_conditional_binary_ce": 0.7205258613116785,
+        "pooled_conditional_binary_ce": 0.7234665957805599,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "idmt",
+        "method": "n13_full",
+        "duration_accuracy": 0.7020413787534233,
+        "correct_seconds_delta": 210.67269008677386,
+        "stable_switches": 2247,
+        "stable_switches_delta": 144,
+        "change_matches": 523,
+        "boundary_matches": 912,
+        "labelled_identity_lost": 20,
+        "labelled_identity_new": 76,
+        "timing_identity_lost": 26,
+        "timing_identity_new": 122,
+        "group_mean_full_support_choice_risk": null,
+        "group_mean_conditional_binary_ce": null,
+        "pooled_conditional_binary_ce": null,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "idmt",
+        "method": "n13_restricted",
+        "duration_accuracy": 0.7034928355049388,
+        "correct_seconds_delta": 216.66811055362268,
+        "stable_switches": 2300,
+        "stable_switches_delta": 197,
+        "change_matches": 524,
+        "boundary_matches": 913,
+        "labelled_identity_lost": 20,
+        "labelled_identity_new": 77,
+        "timing_identity_lost": 24,
+        "timing_identity_new": 121,
+        "group_mean_full_support_choice_risk": 0.2222204744597547,
+        "group_mean_conditional_binary_ce": 0.756926517472529,
+        "pooled_conditional_binary_ce": 0.8493741274560975,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "idmt",
+        "method": "raw_E",
+        "duration_accuracy": 0.6510387343055173,
+        "correct_seconds_delta": 0.0,
+        "stable_switches": 2103,
+        "stable_switches_delta": 0,
+        "change_matches": 467,
+        "boundary_matches": 816,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 0,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 0,
+        "group_mean_full_support_choice_risk": null,
+        "group_mean_conditional_binary_ce": null,
+        "pooled_conditional_binary_ce": null,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "idmt",
+        "method": "raw_P",
+        "duration_accuracy": 0.7048854056577631,
+        "correct_seconds_delta": 222.42029268860415,
+        "stable_switches": 3355,
+        "stable_switches_delta": 1252,
+        "change_matches": 469,
+        "boundary_matches": 993,
+        "labelled_identity_lost": 168,
+        "labelled_identity_new": 170,
+        "timing_identity_lost": 61,
+        "timing_identity_new": 238,
+        "group_mean_full_support_choice_risk": null,
+        "group_mean_conditional_binary_ce": null,
+        "pooled_conditional_binary_ce": null,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "klangio",
+        "method": "E_margin",
+        "duration_accuracy": 0.9222225150447342,
+        "correct_seconds_delta": -76.43137115285936,
+        "stable_switches": 316,
+        "stable_switches_delta": 83,
+        "change_matches": 2496,
+        "boundary_matches": 2707,
+        "labelled_identity_lost": 49,
+        "labelled_identity_new": 9,
+        "timing_identity_lost": 30,
+        "timing_identity_new": 26,
+        "group_mean_full_support_choice_risk": 0.04533047731024653,
+        "group_mean_conditional_binary_ce": 0.5896878047900577,
+        "pooled_conditional_binary_ce": 0.608594761863371,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "klangio",
+        "method": "P_margin",
+        "duration_accuracy": 0.9185247584708357,
+        "correct_seconds_delta": -111.80228664759306,
+        "stable_switches": 334,
+        "stable_switches_delta": 101,
+        "change_matches": 2467,
+        "boundary_matches": 2706,
+        "labelled_identity_lost": 73,
+        "labelled_identity_new": 4,
+        "timing_identity_lost": 30,
+        "timing_identity_new": 25,
+        "group_mean_full_support_choice_risk": 0.04833716054965171,
+        "group_mean_conditional_binary_ce": 0.6223379502836246,
+        "pooled_conditional_binary_ce": 0.648696412856129,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "klangio",
+        "method": "both",
+        "duration_accuracy": 0.9222225150447342,
+        "correct_seconds_delta": -76.43137115285936,
+        "stable_switches": 316,
+        "stable_switches_delta": 83,
+        "change_matches": 2496,
+        "boundary_matches": 2707,
+        "labelled_identity_lost": 49,
+        "labelled_identity_new": 9,
+        "timing_identity_lost": 30,
+        "timing_identity_new": 26,
+        "group_mean_full_support_choice_risk": 0.04533047731386319,
+        "group_mean_conditional_binary_ce": 0.5896878048389448,
+        "pooled_conditional_binary_ce": 0.6085947619125426,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "klangio",
+        "method": "intercept_only",
+        "duration_accuracy": 0.9180312605589043,
+        "correct_seconds_delta": -116.5228442589214,
+        "stable_switches": 411,
+        "stable_switches_delta": 178,
+        "change_matches": 2389,
+        "boundary_matches": 2671,
+        "labelled_identity_lost": 151,
+        "labelled_identity_new": 4,
+        "timing_identity_lost": 54,
+        "timing_identity_new": 14,
+        "group_mean_full_support_choice_risk": 0.04820792659509252,
+        "group_mean_conditional_binary_ce": 0.63464007515976,
+        "pooled_conditional_binary_ce": 0.6466481624619919,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "klangio",
+        "method": "n13_full",
+        "duration_accuracy": 0.9211013413562187,
+        "correct_seconds_delta": -87.1559656465397,
+        "stable_switches": 234,
+        "stable_switches_delta": 1,
+        "change_matches": 2509,
+        "boundary_matches": 2721,
+        "labelled_identity_lost": 34,
+        "labelled_identity_new": 7,
+        "timing_identity_lost": 31,
+        "timing_identity_new": 41,
+        "group_mean_full_support_choice_risk": null,
+        "group_mean_conditional_binary_ce": null,
+        "pooled_conditional_binary_ce": null,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "klangio",
+        "method": "n13_restricted",
+        "duration_accuracy": 0.9208728240806647,
+        "correct_seconds_delta": -89.34184919002655,
+        "stable_switches": 237,
+        "stable_switches_delta": 4,
+        "change_matches": 2509,
+        "boundary_matches": 2723,
+        "labelled_identity_lost": 33,
+        "labelled_identity_new": 6,
+        "timing_identity_lost": 29,
+        "timing_identity_new": 41,
+        "group_mean_full_support_choice_risk": 0.030550371333270786,
+        "group_mean_conditional_binary_ce": 0.35294773346532593,
+        "pooled_conditional_binary_ce": 0.4136072367375126,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "klangio",
+        "method": "raw_E",
+        "duration_accuracy": 0.9302128257613069,
+        "correct_seconds_delta": 0.0,
+        "stable_switches": 233,
+        "stable_switches_delta": 0,
+        "change_matches": 2536,
+        "boundary_matches": 2711,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 0,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 0,
+        "group_mean_full_support_choice_risk": null,
+        "group_mean_conditional_binary_ce": null,
+        "pooled_conditional_binary_ce": null,
+        "strong_output_criterion": false
+      },
+      {
+        "level": "dataset",
+        "name": "klangio",
+        "method": "raw_P",
+        "duration_accuracy": 0.8714563664439269,
+        "correct_seconds_delta": -562.0353086395116,
+        "stable_switches": 1554,
+        "stable_switches_delta": 1321,
+        "change_matches": 1679,
+        "boundary_matches": 2513,
+        "labelled_identity_lost": 868,
+        "labelled_identity_new": 11,
+        "timing_identity_lost": 265,
+        "timing_identity_new": 67,
+        "group_mean_full_support_choice_risk": null,
+        "group_mean_conditional_binary_ce": null,
+        "pooled_conditional_binary_ce": null,
+        "strong_output_criterion": false
+      }
+    ],
+    "interpretation": {
+      "all_six_primary_projection_margin_weights": 0.0,
+      "primary_vs_E_margin_paths": "Identical on all1122 files/43052 events; minute binary-loss differences are numerical.",
+      "scope": "Under the fixed objective/penalty, projection margin adds no observed choice improvement beyond E margin. Projection still supplies the alternative chord identity; this is not a claim of no information or no possible learned use.",
+      "promotion": "none; no substitute ablation promoted and no fresh confirmation run",
+      "group_correct_duration_changes": {
+        "klangio": {
+          "improved": 3,
+          "worsened": 20,
+          "unchanged": 58
+        },
+        "idmt": {
+          "improved": 39,
+          "worsened": 13,
+          "unchanged": 12
+        }
+      },
+      "unpenalized_projection_direction": "All six P-direction data-loss gradients were negative (-0.50608 to -0.33605); the zero fitted coefficient is specific to the fixed penalized objective, not proof of absent information.",
+      "case_limits": "4013 retained all old identities with +0.293334 seconds pooled gain;4027 still lost all4 old labelled and6 timing identities.4028 had one changed phone event but unchanged full metrics. No case removed or used for a rule exception."
+    },
+    "report": "docs/research/whole_change_2026-12-08/disagreement_choice_result_note.md"
+  },
+  "continued_source_diagnostic": {
+    "status": "Complete and independently audited; mechanism sensitivity observed, no deployable source-choice evidence or promoted method.",
+    "question": "Does continuation/removal of a known old source change neural/projection identity evidence when the new waveform is fixed?",
+    "design": "256 directed metadata pairs (88 repeat,88 quality change,80 root+5) times3 removal conditions;768 clips from88 exposed sources.",
+    "inference": "Frozen joint recognizer, raw projection on native neural events, and fixed projection Viterbi; all complete predictions before evaluation. No new learner.",
+    "interpretation": {
+      "path": "results/whole_change/continued_source/interpretation/run.json",
+      "sha256": "6a5a2694b5b412f870013b1b71da29f17c8273cd28bf35920e6be7dbec1a6d38"
+    },
+    "protocol": "docs/research/whole_change_2026-12-08/continued_source_protocol.md",
+    "manifest": "results/whole_change/continued_source/design.json",
+    "freeze_sha256": "da9d8b7fc60c6ed802dfaed9208c64c97d8767cb3d61896937632e32b7570139",
+    "arbor_node": "n15",
+    "audit": {
+      "path": "results/whole_change/continued_source_audit/run.json",
+      "sha256": "36a752ebce9380e6ae57521fe169b9c138065eb48a9cf95a3f876b9ca2356a72",
+      "verified_hashes": 8770,
+      "clips": 768,
+      "metric_rows": 2304,
+      "neural_or_fft_rerun": false
+    },
+    "results": {
+      "matched_new_events": 743,
+      "matched_new_projection_correct": 743,
+      "common_projection_probes": 768,
+      "common_projection_new_source": 768,
+      "missed_new_events": 25,
+      "zero_event_clips": 0,
+      "missing_common_projection_support": 0,
+      "native_retain_to_at": {
+        "common_matches": 246,
+        "E_corrections": 3,
+        "E_new_errors": 0,
+        "P_identity_changes": 0
+      },
+      "native_at_to_early": {
+        "common_matches": 245,
+        "E_corrections": 2,
+        "E_new_errors": 1,
+        "P_identity_changes": 0
+      },
+      "limitation": "P has no wrong new-event candidate in this construction; complete P predictions still have duration/timing errors. No E-only-correct or both-wrong source-choice negatives are supplied.",
+      "old_label_counterexample": "The two early-removal E errors share new ibanez_A2_minor_01(A#:min) and outputF:min, including an A#:min self-repeat where oldF was absent."
+    },
+    "costs": {
+      "prepare_wrong_environment_seconds": 0.02,
+      "prepare_seconds": 0.49,
+      "render_seconds": 12.52,
+      "infer_seconds": 36.61,
+      "observe_seconds": 28.92,
+      "evaluate_seconds": 1.86,
+      "audit_seconds": 7.68,
+      "recorded_core_and_audit_seconds": 88.1,
+      "interpretation_process_seconds": 0.07,
+      "prior_inline_regrouping_seconds": 0.049884,
+      "scope": "Recorded core workflow, audit and stated regrouping only; not all historical research or development costs."
+    },
+    "report": "docs/research/whole_change_2026-12-08/continued_source_result_note.md",
+    "report_sha256": "c0e46b0bc15de7bcf3895a9e7ba96c3581da75c0a7f816b92422dffbc86d3a6d"
+  },
+  "overlap_context_diagnostic": {
+    "status": "Complete, independently audited and reported; additional argmax candidate support observed, no reliable selector or method promoted",
+    "arbor_node": "n16",
+    "protocol": "docs/research/whole_change_2026-12-08/overlap_context_protocol.md",
+    "manifest": "results/whole_change/overlap_context/manifest.json",
+    "freeze_sha256": "793637a99aa6d0cd598738b609452fdb136902e8a11ce1b9550932d61dcdcbce",
+    "records": 418,
+    "events": 38567,
+    "pre_execution_tests": 51,
+    "new_confirmation": false,
+    "source_groups": {
+      "klangio": 81,
+      "idmt": 64
+    },
+    "events_by_dataset": {
+      "klangio": 23477,
+      "idmt": 15090
+    },
+    "replay_all_exact": true,
+    "new_prediction_paths": false,
+    "learner_fitted": false,
+    "audit": {
+      "path": "results/whole_change/overlap_context_audit/run.json",
+      "sha256": "732190fdef081c17b40fc127d98d606562b9e1d55a7c46e2cd09cbabbea6fa71",
+      "first_pass": true,
+      "verified_paths": 9664,
+      "counts": {
+        "coverage_rows": 10,
+        "events": 38567,
+        "geometry": {
+          "context_padding": 4993,
+          "core": 28462,
+          "local_edge": 1877,
+          "no_alternate": 3235
+        },
+        "mixed_cells": 4437,
+        "records": 418,
+        "segments": 3480,
+        "source_group_rows": 1165,
+        "source_groups": 145,
+        "summary_rows": 288,
+        "zero_cells": 2857,
+        "zero_records": 26
+      },
+      "independent_waveform_or_network_rerun": false
+    },
+    "costs": {
+      "prepare_seconds": 2.97,
+      "replay_seconds": 157.6,
+      "observe_seconds": 5.84,
+      "annotate_seconds": 2.37,
+      "audit_seconds": 10.85,
+      "storage_supplement_seconds": 0.04,
+      "recorded_core_and_audits_seconds": 179.67,
+      "pre_execution_test_wrapper_seconds_separate": 0.23444876447319984,
+      "saved_stage_artifact_bytes": 871153733,
+      "scope": "Recorded core stages and independent audits only; development tests and interpretation separately recorded; not total historical research cost or storage.",
+      "formal_interpretation_seconds_separate": 0.39,
+      "read_only_interpretation_review_seconds_separate": 0.537656
+    },
+    "report": "docs/research/whole_change_2026-12-08/overlap_context_result_note.md",
+    "report_sha256": "120f3d8407799cbcdfbb69828ee8df5339ea3ebd51777259b287526bd2c37f57",
+    "interpretation": {
+      "path": "results/whole_change/overlap_context/interpretation/run.json",
+      "sha256": "9b4b171a0db0401cb8dd4e82a1f16221a4f97178de453e4dd77707546de963a7",
+      "third_table_review": "results/whole_change/overlap_context_audit/interpretation_review.json"
+    },
+    "results": {
+      "core_support_P": {
+        "klangio": {
+          "beneficial": 38,
+          "harmful": 151,
+          "both_wrong": 24,
+          "unsupported": 0
+        },
+        "idmt": {
+          "beneficial": 81,
+          "harmful": 23,
+          "both_wrong": 40,
+          "unsupported": 28
+        }
+      },
+      "core_agreement_third": {
+        "klangio": {
+          "events": 94,
+          "new_reference_supported_argmax_identity": 47,
+          "positive_cells": 51,
+          "negative_cells": 20,
+          "new_support_in_five_known_groups": 43
+        },
+        "idmt": {
+          "events": 168,
+          "new_reference_supported_argmax_identity": 13,
+          "positive_cells": 14,
+          "negative_cells": 93
+        }
+      },
+      "limits": "Additional reference support outside a/b argmax is not whole-cell correctness, information independent of full24 scores, or a path/true-boundary preservation result."
+    },
+    "pre_execution_review": {
+      "review": "docs/research/whole_change_2026-12-08/overlap_context_review.md",
+      "review_sha256": "dd6fad67137d29c35fe50fe080d1f940955313b29ec08e776c5073888510d424",
+      "source_audit": "docs/research/whole_change_2026-12-08/overlap_context_source_audit.json",
+      "source_audit_sha256": "9115131a5b4c2423aad661bf64537f8c3ebaf292ee3cffeda0d24c6aea8b4e8c",
+      "code_facts": {
+        "sample_rate": 16000,
+        "frames_per_second": 100,
+        "segment_seconds": 10,
+        "segment_hop_seconds": 5,
+        "multi_segment_last_frame_dropped": 1000,
+        "nominal_frontend_half_support_samples": 2304,
+        "complete_local_frame_range_inclusive": [
+          15,
+          985
+        ],
+        "raw_cached_segment_dimension_retained": false
+      }
+    }
+  },
+  "context_stage_review": {
+    "status": "Read-only source review complete; proposed branch substitution not executed because it cannot identify the required pulse-position versus identity distinction. No approval is needed to continue authorized research.",
+    "machine_record": "docs/research/whole_change_2026-12-08/overlap_context_stage_review.json",
+    "machine_record_sha256": "4d27e2bac01ff240bc7aed0df788712d7b49e269659b7fd3557f7623aa644dc8",
+    "note": "docs/research/whole_change_2026-12-08/overlap_context_stage_review.md",
+    "note_sha256": "a6737791513e929bdd01da85be355b1dcb7d88af0aca4eed55055987373abe38",
+    "scientific_limits": [
+      "The current training code gives no direct chord loss to the intermediate24-channel tensor; its channel count alone does not establish class semantics.",
+      "Both branches already contain bidirectional recurrence; strum conditioning also receives final chord-loss gradients.",
+      "A shared-time strum-tensor substitution changes several properties and nonlinear interactions, so it identifies only a conditional computational dependence.",
+      "Historical checkpoint training beyond the inspected pinned implementation is unknown."
+    ]
+  },
+  "overlap_anchor_diagnostic": {
+    "status": "Complete and independently audited; anchor-context contradiction does not establish safe whole-run actions. No selector, veto or new method promoted.",
+    "arbor_node": "n17",
+    "protocol": "docs/research/whole_change_2026-12-08/overlap_anchor_protocol.md",
+    "manifest": "results/whole_change/overlap_anchor/manifest.json",
+    "freeze_sha256": "8463013771a3a637c7a4d3d4559267b38340ec7ded36c541bcb2d2d9e5425c73",
+    "pre_execution_tests": 69,
+    "new_inference": false,
+    "new_prediction_paths": false,
+    "records": 419,
+    "natural_records": 418,
+    "natural_events": 38567,
+    "natural_ABAs": 1955,
+    "old_action_cases": 37,
+    "new_confirmation": false,
+    "learner_fitted": false,
+    "audit": {
+      "path": "results/whole_change/overlap_anchor_audit_r3/run.json",
+      "sha256": "0244585636ff02d14c53b0f2121f090cc10e530ec37c4c242a7bb8885e919d4d",
+      "status": "passed",
+      "attempts": 3,
+      "failed_audit_only_attempts_retained": 2,
+      "verified_paths": 3397,
+      "counts": {
+        "ABA_role_rows": 11730,
+        "abas": 1956,
+        "eligible_abas": 37,
+        "events": 38574,
+        "groups": 145,
+        "natural_records": 418,
+        "old_action_cases": 37,
+        "primary_rows": 64,
+        "records": 419,
+        "runs": 7909,
+        "source_group_rows": 580,
+        "zero_reference_records": 26
+      }
+    },
+    "interpretation": {
+      "path": "results/whole_change/overlap_anchor/interpretation/run.json",
+      "sha256": "3b4f115d6b9e1ac05f95c2ae32030414b1954d0243b2fac26da916a608ba7e80"
+    },
+    "report": "docs/research/whole_change_2026-12-08/overlap_anchor_result_note.md",
+    "costs": {
+      "core_stages_seconds": 18.419999999999998,
+      "all_audit_attempts_seconds": 41.309999999999995,
+      "formal_interpretation_seconds": 0.34,
+      "cost_supplement_seconds": 0.02,
+      "recorded_total_seconds": 60.09,
+      "pre_execution_tests_seconds_separate": 0.7589091993868351,
+      "observation_annotation_artifact_bytes": 559687444,
+      "scope": "GNU wall times are added once. Nested phases are explanatory only. Failed audit attempts are included; no experiment stage failed. Developer validation is separate. Audit repair/read-only diagnostic previews were not timed; this is not total research cost. User/system CPU times were not recorded.",
+      "ledger": "results/whole_change/overlap_anchor_audit_r3/costs_supplement.json",
+      "ledger_sha256": "7e8793da0f7dd7d7bfaf5c563e26d0a5ba9b18638c70952aa130564fef21654e"
+    },
+    "decision": {
+      "context_anchor_veto": "Unsupported by complete fixed evidence; close simple branch without fitting a veto or choosing thresholds.",
+      "counterexamples": [
+        "Correct anchors may flip during a useful old action.",
+        "Both fully observed wrong anchors may remain unchanged while deleting a correct middle."
+      ],
+      "remaining_limits": [
+        "E margin ambiguity and source concentration confound the anchor association.",
+        "Correct anchors do not guarantee safe edits, and reference-incorrect anchors do not prove harmful edits.",
+        "All sources are exposed; original 4013 reference concerns remain unresolved."
+      ]
+    },
+    "report_sha256": "f4cd3fadea878bd214776dfbd8dba169db199699b892466f525050f78f14b63d"
+  },
+  "cell_identity_study": {
+    "status": "completed and independently audited; fixed cell_FC replacement fails complete output goal in both datasets",
+    "arbor_node": "n18",
+    "freeze_sha256": "c8fd12804d13b0132a76b3d1e8f13cbcebd2d835f95ceb15fd345e95ce509051",
+    "protocol_sha256": "350a2cc382b1be2dd396034ebc5fd3d08f7dc7728650d17d91c471660e0c4409",
+    "pre_execution_tests": 72,
+    "pre_execution_test_wrapper_seconds": 7.252137219533324,
+    "records": 418,
+    "groups": 145,
+    "events": 38567,
+    "expected_fits": 870,
+    "candidate": "cell_FC",
+    "new_confirmation": false,
+    "model_promoted": false,
+    "extraction": {
+      "marker_sha256": "1f4bdfa0e7e4dec7b2ebc0ff0d5fb28f9a7356614ba93f9fcc96412101d44da0",
+      "records": 418,
+      "all_original_outputs_exact": true,
+      "parameters_and_buffers_unchanged": true,
+      "additional_forward_calls": 0,
+      "feature_output_bytes": 17114978731,
+      "process_seconds": 193.21
+    },
+    "observations": {
+      "events": 38567,
+      "zero_width_cells": 0,
+      "old_P_max_abs_delta": 0.0,
+      "process_seconds": 38.71
+    },
+    "target_attachment": {
+      "process_seconds": 4.31
+    },
+    "observation_audit": {
+      "path": "results/whole_change/cell_identity_observation_audit/run.json",
+      "sha256": "05d826722d0bce309878672348bf9be2e75f14a4ed930a06105f608898ab9c36",
+      "first_pass": true,
+      "verified_hashes": 10219,
+      "process_seconds": 21.63
+    },
+    "r1_fit_failure": {
+      "fit": "group_000/point_F",
+      "heldout_group": "idmt:classical_1",
+      "accepted_fits": 0,
+      "candidate_predictions": 0,
+      "heldout_metrics_evaluated": false,
+      "optimizer_success": true,
+      "termination": "relative objective reduction",
+      "iterations": 40,
+      "evaluations": 44,
+      "CPU_gradient_inf": 4.086367383963896e-06,
+      "required_gradient_inf": 1e-06,
+      "process_seconds": 10.4,
+      "failure_audit": "results/whole_change/cell_identity_failure_audit/run.json",
+      "failure_audit_sha256": "2f8ad68897b593fb1b38363ece63b72b9da5254954b4c0db4dec9edd7e433e14",
+      "failure_audit_seconds": 6.78
+    },
+    "r2_proposed": {
+      "change": "Only ftol1e-12 to0; zero initialization,gtol,maxiter,penalty,features,targets,groups and CPU acceptance gate unchanged",
+      "status": "Separately frozen after102 joint tests and one fixed full-size synthetic fit; real870 fits next",
+      "protocol": "docs/research/whole_change_2026-12-08/cell_identity_r2_protocol.md",
+      "freeze": "results/whole_change/cell_identity_r2/freeze.json",
+      "freeze_sha256": "c0bc7b4fc5cb11a289f9d7d326f83bd63c41b147028f3ef268a0bd8be13d8bef",
+      "source_files": 73,
+      "bindings": 861,
+      "pre_execution_tests": 102,
+      "pre_execution_test_wrapper_seconds": 8.818955458700657,
+      "prepare_seconds": 2.07,
+      "synthetic_fit_seconds": 3.98,
+      "synthetic_run_sha256": "ba81a5c1ac07dd843289b457b47c15d8ec737e692d42ae33de216accf8a857e8"
+    },
+    "r2_failure": {
+      "path": "results/whole_change/cell_identity_r2/fit_failure.json",
+      "sha256": "ce4d5c17be83a097f7469bac660551b08871732463eb4dfefe0dbffbd0f6d6e4",
+      "current": {
+        "fit_id": "group_001/point_FC",
+        "heldout_group": "idmt:classical_2",
+        "method": "point_FC"
+      },
+      "completed_fits": 8,
+      "partial_record_predictions": 32,
+      "heldout_metrics_evaluated": false,
+      "optimizer_success": false,
+      "optimizer_status": 2,
+      "message": "ABNORMAL: ",
+      "grad_inf": 5.8908821182201976e-08,
+      "accept_grad_inf": 1e-06,
+      "objective": 91.5434026936804,
+      "iterations": 49,
+      "evaluations": 98,
+      "stage_wall_seconds": 17.54,
+      "failure_audit": {
+        "path": "results/whole_change/cell_identity_r2_failure_audit/run.json",
+        "sha256": "a86e43bd1decf5bcb526b9cfb712a1a258038fad45963b2010cdbbc4a6074667",
+        "status": "passed",
+        "verified_hashes": 7821,
+        "gradient_max_abs_difference": 0.0,
+        "process_wall_seconds": 7.33
+      }
+    },
+    "r3_proposed": {
+      "status": "frozen and real LOGO fitting started; no held-out metrics",
+      "only_change_from_r2": "gtol1e-8 becomes existingacceptance1e-6; internalprecisionrelaxed100x; finite+SciPysuccess+CPUgradient<=1e-6 unchanged",
+      "synthetic": "results/whole_change/cell_identity_r3_synthetic_fit/run.json",
+      "synthetic_process_wall_seconds": 3.89,
+      "real_fitting_started": true,
+      "warm_start": false,
+      "heldout_metrics_evaluated": false,
+      "freeze_sha256": "b8d97b2a623eed8a7dbd6cd515bcc7957d80da928984b4dad6299824a9a9b70c",
+      "protocol_sha256": "7e4457984eec428cd8b8de1c4abf84a2cdeb26059d2b3931f6a17f2c2bc4b0ec",
+      "pre_execution_tests": 148,
+      "pre_execution_test_wall_seconds": 10.495597632601857,
+      "source_count": 80,
+      "binding_count": 866,
+      "prepare_process_wall_seconds": 2.36,
+      "last_reported_fit_progress": {
+        "completed_fits": 599,
+        "expected_fits": 870,
+        "heldout_group": "klangio:recording_2010",
+        "method": "cell_C",
+        "elapsed_seconds": 571.158709436655
+      }
+    },
+    "r3_full_audit_ready": {
+      "source": "docs/research/whole_change_2026-12-08/cell_identity_fit_audit_r3.py",
+      "sha256": "132b38f0181e251604fc0a10e6a48dad6e9e75a12bcf242e5b6bf3d44456262f",
+      "cpu_tests": 20,
+      "independent_review_passed": true,
+      "real_audit_executed": true,
+      "status": "passed",
+      "run": "results/whole_change/cell_identity_fit_audit_r3/run.json",
+      "run_sha256": "8fa3dfb7817c296c69825b7c7afb317cd11cba7a157c4d692df32a476a82d47f",
+      "process_wall_seconds": 296.63,
+      "verified_hashes": 12184
+    },
+    "r3_prediction_completion": {
+      "marker": "results/whole_change/cell_identity_r3/prediction_complete.json",
+      "sha256": "84c03fab8fc5e13e83f91e1b34dba0e616c8d125ebc93826a93ccd34ff60739e",
+      "fits": 870,
+      "records": 418,
+      "learned_prediction_paths": 2508,
+      "baseline_paths": 836,
+      "artifacts": 7594,
+      "process_wall_seconds": 830.06,
+      "heldout_metrics_evaluated_at_completion": false
+    },
+    "predeclared_candidate_contrasts": [
+      {
+        "candidate": "cell_FC",
+        "candidate_minus_control_group_mean_ce": {
+          "cell_C": -0.01173873112080015,
+          "cell_F": -0.016371959149041215,
+          "point_FC": -0.05881010757408345
+        },
+        "cell_better_than_combined_point": true,
+        "combined_better_than_both_cell_sources": true,
+        "complete_output_criterion": false,
+        "dataset": "klangio",
+        "numerical_comparison_tolerance": 1e-09
+      },
+      {
+        "candidate": "cell_FC",
+        "candidate_minus_control_group_mean_ce": {
+          "cell_C": 0.009839394325631856,
+          "cell_F": -0.20742956900756027,
+          "point_FC": -0.27537242662521777
+        },
+        "cell_better_than_combined_point": true,
+        "combined_better_than_both_cell_sources": false,
+        "complete_output_criterion": false,
+        "dataset": "idmt",
+        "numerical_comparison_tolerance": 1e-09
+      }
+    ],
+    "dataset_scalar_results": [
+      {
+        "name": "idmt",
+        "method": "cell_C",
+        "group_mean_ce": 1.4726318175673323,
+        "duration_accuracy": 0.5915688271327298,
+        "stable_switches": 3442,
+        "correct_seconds_delta": -245.64775922743866,
+        "labelled_identity_lost": 216,
+        "labelled_identity_new": 108,
+        "timing_identity_lost": 93,
+        "timing_identity_new": 220
+      },
+      {
+        "name": "idmt",
+        "method": "cell_F",
+        "group_mean_ce": 1.6899007809005244,
+        "duration_accuracy": 0.5730168780368255,
+        "stable_switches": 4891,
+        "correct_seconds_delta": -322.27886462784727,
+        "labelled_identity_lost": 229,
+        "labelled_identity_new": 83,
+        "timing_identity_lost": 57,
+        "timing_identity_new": 232
+      },
+      {
+        "name": "idmt",
+        "method": "cell_FC",
+        "group_mean_ce": 1.4824712118929642,
+        "duration_accuracy": 0.62034227734662,
+        "stable_switches": 4263,
+        "correct_seconds_delta": -126.79548744318663,
+        "labelled_identity_lost": 204,
+        "labelled_identity_new": 102,
+        "timing_identity_lost": 73,
+        "timing_identity_new": 221
+      },
+      {
+        "name": "idmt",
+        "method": "joint_model",
+        "group_mean_ce": null,
+        "duration_accuracy": 0.6510387343055173,
+        "stable_switches": 2103,
+        "correct_seconds_delta": 0.0,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 0,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 0
+      },
+      {
+        "name": "idmt",
+        "method": "point_C",
+        "group_mean_ce": 1.4570648615771697,
+        "duration_accuracy": 0.59570974607114,
+        "stable_switches": 3016,
+        "correct_seconds_delta": -228.54318471704846,
+        "labelled_identity_lost": 194,
+        "labelled_identity_new": 113,
+        "timing_identity_lost": 77,
+        "timing_identity_new": 221
+      },
+      {
+        "name": "idmt",
+        "method": "point_F",
+        "group_mean_ce": 2.8391645735711335,
+        "duration_accuracy": 0.2888426861571125,
+        "stable_switches": 7042,
+        "correct_seconds_delta": -1496.095283454581,
+        "labelled_identity_lost": 412,
+        "labelled_identity_new": 19,
+        "timing_identity_lost": 76,
+        "timing_identity_new": 278
+      },
+      {
+        "name": "idmt",
+        "method": "point_FC",
+        "group_mean_ce": 1.757843638518182,
+        "duration_accuracy": 0.5481532579669544,
+        "stable_switches": 4303,
+        "correct_seconds_delta": -424.98110256308655,
+        "labelled_identity_lost": 247,
+        "labelled_identity_new": 89,
+        "timing_identity_lost": 74,
+        "timing_identity_new": 245
+      },
+      {
+        "name": "idmt",
+        "method": "raw_projection",
+        "group_mean_ce": null,
+        "duration_accuracy": 0.7048854056577631,
+        "stable_switches": 3355,
+        "correct_seconds_delta": 222.42029268860415,
+        "labelled_identity_lost": 168,
+        "labelled_identity_new": 170,
+        "timing_identity_lost": 61,
+        "timing_identity_new": 238
+      },
+      {
+        "name": "klangio",
+        "method": "cell_C",
+        "group_mean_ce": 0.6494020357965057,
+        "duration_accuracy": 0.8818265901818516,
+        "stable_switches": 1292,
+        "correct_seconds_delta": -462.838863398958,
+        "labelled_identity_lost": 769,
+        "labelled_identity_new": 30,
+        "timing_identity_lost": 412,
+        "timing_identity_new": 62
+      },
+      {
+        "name": "klangio",
+        "method": "cell_F",
+        "group_mean_ce": 0.6540352638247467,
+        "duration_accuracy": 0.8769167728579002,
+        "stable_switches": 1952,
+        "correct_seconds_delta": -509.80375418866606,
+        "labelled_identity_lost": 681,
+        "labelled_identity_new": 25,
+        "timing_identity_lost": 217,
+        "timing_identity_new": 65
+      },
+      {
+        "name": "klangio",
+        "method": "cell_FC",
+        "group_mean_ce": 0.6376633046757055,
+        "duration_accuracy": 0.8798665353900543,
+        "stable_switches": 1766,
+        "correct_seconds_delta": -481.58778075470946,
+        "labelled_identity_lost": 644,
+        "labelled_identity_new": 34,
+        "timing_identity_lost": 254,
+        "timing_identity_new": 67
+      },
+      {
+        "name": "klangio",
+        "method": "joint_model",
+        "group_mean_ce": null,
+        "duration_accuracy": 0.9302128257613069,
+        "stable_switches": 233,
+        "correct_seconds_delta": 0.0,
+        "labelled_identity_lost": 0,
+        "labelled_identity_new": 0,
+        "timing_identity_lost": 0,
+        "timing_identity_new": 0
+      },
+      {
+        "name": "klangio",
+        "method": "point_C",
+        "group_mean_ce": 0.6751604176204523,
+        "duration_accuracy": 0.8812366562200371,
+        "stable_switches": 1008,
+        "correct_seconds_delta": -468.48188069709613,
+        "labelled_identity_lost": 471,
+        "labelled_identity_new": 63,
+        "timing_identity_lost": 171,
+        "timing_identity_new": 73
+      },
+      {
+        "name": "klangio",
+        "method": "point_F",
+        "group_mean_ce": 1.0365315307974772,
+        "duration_accuracy": 0.7637718203765556,
+        "stable_switches": 4878,
+        "correct_seconds_delta": -1592.0925617112316,
+        "labelled_identity_lost": 1159,
+        "labelled_identity_new": 29,
+        "timing_identity_lost": 240,
+        "timing_identity_new": 73
+      },
+      {
+        "name": "klangio",
+        "method": "point_FC",
+        "group_mean_ce": 0.696473412249789,
+        "duration_accuracy": 0.8655737259026466,
+        "stable_switches": 1716,
+        "correct_seconds_delta": -618.3057464883041,
+        "labelled_identity_lost": 562,
+        "labelled_identity_new": 45,
+        "timing_identity_lost": 184,
+        "timing_identity_new": 74
+      },
+      {
+        "name": "klangio",
+        "method": "raw_projection",
+        "group_mean_ce": null,
+        "duration_accuracy": 0.8714563664439269,
+        "stable_switches": 1554,
+        "correct_seconds_delta": -562.0353086395116,
+        "labelled_identity_lost": 868,
+        "labelled_identity_new": 11,
+        "timing_identity_lost": 265,
+        "timing_identity_new": 67
+      }
+    ],
+    "cost_storage_supplement": "results/whole_change/cell_identity_cost_storage/run.json",
+    "scientific_interpretation": "Cell-mean inputs with their own fitted maps improve F/FC probabilities over point counterparts, but these diagonal comparisons also change whitening/readout. Combined-cell beats both single sources only in Klangio. No safe complete-output replacement is supported; no causal conclusion about pulse supervision, context harm or information absence.",
+    "result_note": "docs/research/whole_change_2026-12-08/cell_identity_result_note.md",
+    "costs": {
+      "recorded_process_and_test_wall_sum_seconds": 1515.966690310836,
+      "bookkeeping_process_wall_seconds": 0.62,
+      "unique_study_file_bytes": 26199761031,
+      "not_elapsed_or_deployment_or_historical_total": true
+    }
+  },
+  "cross_readout_diagnostic": {
+    "status": "complete and independently audited; four-contrast transfer criterion false; no output promoted",
+    "arbor_node": "n19",
+    "parent": "n18",
+    "heads": [
+      "point_FC",
+      "cell_FC"
+    ],
+    "inputs": [
+      "point",
+      "cell"
+    ],
+    "no_new_fit": true,
+    "candidate_promoted": false,
+    "fresh_data": false,
+    "primary_mechanism_criterion": "Four predeclared fixed-head dataset groupCE(cell)-groupCE(point) differences < -1e-9",
+    "hard_outputs": "All original E identities and within-head point-to-cell identities tracked independently of CE",
+    "off_distribution_counterfactual": true,
+    "freeze_sha256": "f143986275337b45f0cbb006d9438397d6eaa10d23394bc1ea92662899199fe2",
+    "protocol_sha256": "0078d0140ca3f65506cb502920d5998b1f26d69ac0ac0bd34b15dfa0e50b0398",
+    "source_count": 83,
+    "pre_execution_tests": 20,
+    "pre_execution_test_wrapper_seconds": 1.1191309317946434,
+    "prepare_wall_seconds": 6.14,
+    "predict_wall_seconds": 10.85,
+    "prediction_marker_sha256": "2acaaa83fcb141bdcc221c816c83a74abfc1d527fef3581f3ae8d632b6a0e460",
+    "new_fits": 0,
+    "evaluation_wall_seconds": 6.45,
+    "audit_wall_seconds": 22.96,
+    "audit_run": "results/whole_change/cell_identity_cross_readout_audit/run.json",
+    "audit_sha256": "63b0567e9cee99e1fbca3182eac86246e0f41d9d8b803a89a0aa150db11182e9",
+    "primary_contrasts": [
+      {
+        "cell_method": "pc",
+        "cell_minus_point_group_mean_ce": 0.8270203327629769,
+        "dataset": "klangio",
+        "fixed_head": "point_FC",
+        "point_method": "pp",
+        "strictly_lower": false
+      },
+      {
+        "cell_method": "cc",
+        "cell_minus_point_group_mean_ce": -2.4502892072513296,
+        "dataset": "klangio",
+        "fixed_head": "cell_FC",
+        "point_method": "cp",
+        "strictly_lower": true
+      },
+      {
+        "cell_method": "pc",
+        "cell_minus_point_group_mean_ce": 0.6827685609881715,
+        "dataset": "idmt",
+        "fixed_head": "point_FC",
+        "point_method": "pp",
+        "strictly_lower": false
+      },
+      {
+        "cell_method": "cc",
+        "cell_minus_point_group_mean_ce": -3.396308314933189,
+        "dataset": "idmt",
+        "fixed_head": "cell_FC",
+        "point_method": "cp",
+        "strictly_lower": true
+      }
+    ],
+    "all_four_probability_transfer_criterion": false,
+    "recorded_new_process_and_pretest_wall_sum_seconds": 47.51913093179464,
+    "result_note": "docs/research/whole_change_2026-12-08/cross_readout_result_note.md",
+    "conclusion": "Each head performs better with its training-matched input in both datasets. The n18 diagonal gain cannot be attributed to inference averaging alone. This cross-distribution result does not show absence of acoustic information or physical causation; all four outputs fail the original E sequence criterion."
+  },
+  "whole_action_target_review": {
+    "status": "coverage_completed_and_independently_audited",
+    "all_natural_abas": 1955,
+    "klangio_abas": 860,
+    "idmt_abas": 1095,
+    "old_complete_independent_deletions": 922,
+    "old_klangio": 397,
+    "old_idmt": 525,
+    "remaining_same_definition_deletions": 1033,
+    "old_full_state_actions": 37,
+    "old_natural_full_state_actions": 36,
+    "adjacent_center_pairs": 498,
+    "precedent": "anchored_result_audit.py:213-227 evaluates every aba_row; anchored_independent_audit_v2/exposed.json and idmt.json save complete correct/stable/labelled/timing outcomes.",
+    "distinction": "n14 event candidate target ignores agreement/both-wrong seconds and does not model complete-action reference-identity loss. Existing complete-action outcomes are not themselves prediction-time evidence.",
+    "next_question": "Complete same-definition target coverage, then check independent-action safety/harm source-group support and disagreement with duration-only targets before any learner is specified.",
+    "no_new_real_counterfactuals_yet": false,
+    "no_new_fits": true,
+    "no_new_data": true,
+    "combination_boundary": "Isolated action safety cannot establish safety of concurrent edits; adjacent-centre conflict inventory only.",
+    "conditional_composition_observation": {
+      "status": "read_only_mathematical_review; not a current decoder or protocol",
+      "prediction_only_candidate_structure": "Connect original predicted boundary times separated by at most2*(matching_tolerance+1e-12). Nonadjacent ABA centers plus disjoint touched components ensure pure edge deletion and separate possible reference-neighborhood competition.",
+      "conditional_result": "Under exact arithmetic and deterministic component-local matching, individually identity-preserving deletions touching disjoint components compose.",
+      "not_established_for_current_code": "Central matcher uses global float cost accumulation and skip-reference/skip-prediction ties; exact identity locality has not been proved. Do not replace the matcher to claim preservation.",
+      "duration_caveat": "Per-action delta>=-1e-9 is not additive as a joint gate: two -0.75e-9 actions each pass but sum fails. Exact nonnegative assumption or full final evaluation required.",
+      "prediction_boundary": "No action-safety predictor or feasible joint policy follows from this conditional observation."
+    }
+  },
+  "whole_action_targets_r1": {
+    "status": "technical_failure_before_new_action_outputs",
+    "freeze_sha256": "9c129e73fff4a234f245dcfefdb5643c7a706aab344884552aeb4a54c450fd47",
+    "protocol_sha256": "95f2fbaa568b913dec489ef403410b8f7701f5a29dbf00f677e01c89850580e5",
+    "prepare_wall_seconds": 1.75,
+    "complete_failed_wall_seconds": 0.81,
+    "formal_tests_passed": 13,
+    "formal_test_wall_seconds": 0.5398936029523611,
+    "written_record_files": 0,
+    "new_action_outcomes": 0,
+    "error": "Baseline metric schema",
+    "cause": "Inherited old_joint_metrics includes19record/action metadata fields beyond central metric fields; all shared first-record central metrics exactly equal. Source comparison erroneously required identical field sets.",
+    "independent_failure_check": "confirmation_review verified failure marker, zero record files and absent target/evaluation completion markers; no new score computed in review.",
+    "repair_scope": "New R2 source/protocol only: require and compare all central metric fields within inherited record, preserving exact ID/time checks and rtol0/atol1e-9 seconds. R1 frozen sources/failure retained."
+  },
+  "whole_action_targets_r2": {
+    "status": "complete_independently_audited; target_feasibility_only",
+    "freeze_sha256": "a7ad5f6bb9d6f2e4835023f97981053752757607187d744dcc1223af0d83077d",
+    "source_sha256": "6da5b67ecfaa751a3f9c0804642c748ac74d48bf4679654b723079e86b95bf95",
+    "counts": {
+      "abas": 1955,
+      "adjacent_center_conflicts": 498,
+      "events": 38567,
+      "newly_evaluated_actions": 1033,
+      "no_ABA_records": 122,
+      "records": 418,
+      "reused_actions": 922,
+      "source_groups": 145,
+      "zero_support_records": 26
+    },
+    "dataset_summaries": [
+      {
+        "actions": 1095,
+        "adjacent_center_conflicts": 407,
+        "by_old_gate": [
+          {
+            "actions": 1072,
+            "eligible": false,
+            "isolated_strong": 318,
+            "preservation_failure": 542,
+            "remaining_neutral": 212
+          },
+          {
+            "actions": 23,
+            "eligible": true,
+            "isolated_strong": 19,
+            "preservation_failure": 2,
+            "remaining_neutral": 2
+          }
+        ],
+        "duration_effects": {
+          "gain": 250,
+          "loss": 480,
+          "numerically_equal": 365
+        },
+        "duration_gain_but_identity_lost": 29,
+        "isolated_strong": 337,
+        "level": "dataset",
+        "name": "idmt",
+        "no_ABA_records": 54,
+        "nonloss_duration_and_stable_reduction_but_identity_lost": 46,
+        "preservation_failure": 544,
+        "records": 256,
+        "remaining_neutral": 214,
+        "zero_middle_support_actions": 181,
+        "zero_support_records": 26
+      },
+      {
+        "actions": 860,
+        "adjacent_center_conflicts": 91,
+        "by_old_gate": [
+          {
+            "actions": 847,
+            "eligible": false,
+            "isolated_strong": 30,
+            "preservation_failure": 817,
+            "remaining_neutral": 0
+          },
+          {
+            "actions": 13,
+            "eligible": true,
+            "isolated_strong": 4,
+            "preservation_failure": 9,
+            "remaining_neutral": 0
+          }
+        ],
+        "duration_effects": {
+          "gain": 55,
+          "loss": 796,
+          "numerically_equal": 9
+        },
+        "duration_gain_but_identity_lost": 28,
+        "isolated_strong": 34,
+        "level": "dataset",
+        "name": "klangio",
+        "no_ABA_records": 68,
+        "nonloss_duration_and_stable_reduction_but_identity_lost": 24,
+        "preservation_failure": 826,
+        "records": 162,
+        "remaining_neutral": 0,
+        "zero_middle_support_actions": 0,
+        "zero_support_records": 0
+      }
+    ],
+    "support_groups": {
+      "klangio": {
+        "isolated_strong": 8,
+        "preservation_failure": 48,
+        "remaining_neutral": 0
+      },
+      "idmt": {
+        "isolated_strong": 38,
+        "preservation_failure": 49,
+        "remaining_neutral": 39
+      }
+    },
+    "leaveouts_missing_strong_or_failure": 0,
+    "audit": "results/whole_change/whole_action_targets_audit/run.json",
+    "audit_sha256": "e79d9df12b4a00eb67ef23f6795f4d6826d4a1d686dccbaff3536bd8f8bb41bf",
+    "audit_hashes": 3580,
+    "audit_all1955_recomputed": true,
+    "audit_max_correct_delta_difference": 0.0,
+    "audit_max_target_difference": 0.0,
+    "audit_process_binding": "results/whole_change/whole_action_targets_audit_process_binding.json",
+    "new_producer_walls_including_failed_R1": 8.45,
+    "audit_wall_seconds": 4.78,
+    "formal_test_walls": [
+      0.5398936029523611,
+      0.548219695687294,
+      0.5469113774597645
+    ],
+    "recorded_stage_and_test_wall_seconds": 14.86502467609942,
+    "cost_scope": "Recorded n20 process/test walls only; not elapsed workflow, prior extraction/scoring or historical total; postexit bookkeeping not timed.",
+    "measured_stage_payload_bytes": {
+      "evaluation": 185792,
+      "prepare_manifest_and_snapshots": 1621018,
+      "records": 9702207
+    },
+    "no_new_fits": true,
+    "no_joint_action": true,
+    "fresh_confirmation": false,
+    "candidate_promoted": false,
+    "cost_storage_supplement": "results/whole_change/whole_action_targets_audit_cost_supplement.json",
+    "result_note": "docs/research/whole_change_2026-12-08/whole_action_targets_result_note.md",
+    "language_audit": "docs/research/whole_change_2026-12-08/whole_action_targets_result_language_audit.md",
+    "indexes_updated": true,
+    "root_final_review": "Concise note reviewed; restored explicit unresolved4013 validity, failure numeric tolerance and one construction among legacy37 actions. Frozen protocols, sources and outputs unchanged."
+  },
+  "action_predictability_read_only_review": {
+    "status": "two independent reviews complete; no new protocol, representation or learner frozen",
+    "creative_frameworks": [
+      "F2: change the supervised decision unit from event identity to an entire original ABA deletion",
+      "F4: hold existing original E/P evidence, native event geometry and complete action definition fixed"
+    ],
+    "question": "On the same original E-defined ABA opportunities, do fixed ordered three-run E/P observations provide held-out-source-group evidence about complete independent-action preservation beyond geometry and either source?",
+    "nonduplicate_scope": "n14 learns conditional E/P event-candidate correctness from two margins. n17 associates context contradictions with anchors and selected old actions. Neither tested this full-action target with matched grouped source comparisons.",
+    "target_caution": "The214neutral actions, including181zero-middle-reference-support cases, must not be treated as demonstrated safe or harmful examples. Primary conditional strong-versus-preservation-failure discrimination is a defensible bounded question, with all1955 scores retained and neutral outcomes separately reported; its conditional score is not a deployment safety probability.",
+    "controls_required": [
+      "common native geometry",
+      "E evidence plus same geometry",
+      "P evidence plus same geometry",
+      "joint E/P plus same geometry"
+    ],
+    "source_semantics": "P evidence control still borrows E-defined actions and clock; it is not a standalone P recognizer.",
+    "capacity_caution": "Do not feed a new unrestricted high-dimensional classifier and call any gain complementarity. Fix an action-relative observation representation and fair readout constraints before fitting; distinguish extra input information from regularization or capacity changes.",
+    "reject_if": [
+      "joint does not improve beyond both fixed single-source controls and geometry across source-group heldout comparisons in both datasets",
+      "apparent gain depends on zero-reference coverage, only IDMT, or a few Klangio positive groups",
+      "conditional discrimination is presented as a safe selector or joint-output improvement"
+    ],
+    "composition_boundary": "498adjacent-center conflicts plus reference-matching competition remain; no joint action policy follows from independent target prediction.",
+    "no_model_chosen": true,
+    "no_new_fits": true,
+    "no_new_data": true
+  },
+  "action_evidence_design": {
+    "status": "complete_negative; fixed primary and positive-support criteria both failed",
+    "node": "n21",
+    "population": "all1955naturalABA from418exposedfiles/145groups; 111groups haveABA,34groups retainedwithemptyoutputs",
+    "feature_definition": "G=(log(runseconds),log(eventcount)) forL/M/R; eachS=EorP firstduration-weightedmeanofnativeeventscorevectorsperoriginalrun, then d=S(B)-S(A), c=max22outsideAB S-max(S(A),S(B)), ordered(d,c)L/M/R. Source6coords each,geometry6,combined18.",
+    "representation_boundary": "Relative to original A/B; does not retain identity of third class or A-B musical interval. E runmean preserves original argmax. No absolute chord identities, dataset/group IDs or reference mask become features.",
+    "controls": [
+      "g",
+      "g+E",
+      "g+P",
+      "g+E+P"
+    ],
+    "prediction_target": "class0preservation_failure/class1isolated_strong conditionalondecisive; neutral[0,0] no CE but scored everywhere",
+    "numerics": "unchangedcell_identity_head_r3.py,2-columnsoftmax .5||Theta||F²includingbias, NumPyCPU, zero-init,L-BFGS-B ftol0gtol1e-6maxiter1000,actualsuccess+CPUgradinf<=1e-6;nofallback/retry/search",
+    "whitening_weights": "training-only; equal totalweight pertraininggroup withABA, equal actionweight within thatgroup, neutral/allneutral actiongroups included; noABA groups not zero featurevectors",
+    "target_weights": "sumofper-groupmeanCE acrossdecisive-supportedtraininggroups, each decisivecaseequalwithinitsgroup, neutralzero; no classbalancing",
+    "folds": "145assignments;111prediction-bearingheldoutfolds×4=444fits; eachmodeldeclaredother144groups, actualrepresentedtraininggroups excludeemptygroups; noall-realfit",
+    "primary": "combined groupmeanconditionalCE betterthanall3controls by>1e-9 foreachdataset",
+    "positive_support_check": "foreachcontrol/dataset, eachstrongsourcegroup meanCE advantagecontrol-joint; omit eachone stronggroup inturn and requireeveryremaininggroupmeanadvantage>1e-9. No refit orchoiceofomission; excludes single-group dominance only, not statisticaladequacy.",
+    "secondary": "allgroup/classCE, perstronggroupsigneddifferences and fractions; neutral distributions and allundefined denominators separately",
+    "barriers": "freeze beforefeatures; saveobservationsbeforetargets; predictall1955×4beforeheldoutloss evaluation;fitloads traininggroups targets only",
+    "not_a_method_success": "No cutoff/editpolicy/newdecodedpath; conditional discrimination cannot certify independent orjoint safety. Freshconfirmationstillrequiredforfinalgoal."
+  },
+  "action_evidence_r1": {
+    "status": "numerical_failure_before_any_heldout_loss",
+    "freeze_sha256": "0c1d75bb76002687185b6f68e04048100c9adc2402f7f3dbb9d5c749929386c4",
+    "protocol_sha256": "d5d76ef172c42661752ea64cae2cc629c798df0e49ab4e01f6ad7e241a262c31",
+    "source_sha256": "fd17baa385bfd9f4183b5a138d3ea5d69b6b177848207a26062d9cdcc48efb52",
+    "formal_tests_passed": 21,
+    "formal_test_wall_seconds": 0.9460733197629452,
+    "prepare_wall_seconds": 2.14,
+    "fit_failed_wall_seconds": 4.33,
+    "completed_accepted_fits": 282,
+    "partial_predictions": 282,
+    "failed": {
+      "fold_index": 76,
+      "heldout_group": "klangio:recording_1014",
+      "method": "p"
+    },
+    "failure_kind": "gradient_gate",
+    "actual_optimizer_success": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "iterations": 14,
+    "evaluations": 27,
+    "objective": 29.375190305162434,
+    "gradient_infinity_norm": 1.1046295207289836e-06,
+    "strict_gate": 1e-06,
+    "objective_gap_bound": 2.3352127855311955e-12,
+    "backend_gradient_difference": 0.0,
+    "heldout_loss_computed": false,
+    "partial_prediction_contents_inspected": false,
+    "failure_audit": "in progress; training reconstruction only",
+    "repair_scope": "One analytically damped centered binary Newton solver for the SAME objective, with original full-matrix CPU gradient gate, no objective-difference stopping. NewR2 all444 fits fromzero after proof/toytests/freeze; reuse original observations/targets byte-exact, oldpartialmodel/score files hash-only. No data/model/criterion/penalty/threshold changes.",
+    "independent_failure_audit": {
+      "status": "passed",
+      "run": "results/whole_change/action_evidence_failure_audit/run.json",
+      "run_sha256": "87592e3e87d72e37bae9af55d7aab124ad938e61a08c8f50a860e7db604288a7",
+      "wall_seconds": 0.96,
+      "input_hashes": 2820,
+      "reconstructed_gradient_inf": 1.1046295213951174e-06,
+      "recomputed_all_282_accepted_gradients": false,
+      "partial_score_contents_read": false,
+      "heldout_metrics_computed": false,
+      "scope": "Reconstructed failed candidate training-only objective and gradient; accepted prefix reports, ownership, and hashes checked."
+    }
+  },
+  "action_evidence_numerical_amendment": {
+    "status": "complete; all444fits accepted under unchanged original matrix gate",
+    "protocol": "docs/research/whole_change_2026-12-08/action_evidence_r2_protocol.md",
+    "protocol_sha256": "559910db487d45f8de8462460ba3910a0c531c8c37ec77876d3467119b51610d",
+    "equivalence": "Eliminate common logit component at its penalty optimum zero: Theta=(-w/2,w/2), original penalty becomes .25||w||^2. Analytically damped Newton with alpha=log1p(R)/R, R=max|h d|, alpha=1 at R=0. Exact arithmetic descent; no floating-point completion guarantee.",
+    "unchanged": [
+      "observations",
+      "targets",
+      "whitening",
+      "penalty",
+      "folds",
+      "criteria",
+      "original_full_matrix_gradient_gate_1e-6",
+      "zero_initialization",
+      "maximum_1000_updates"
+    ],
+    "fresh_fits": 444,
+    "reuse_old_models_or_scores": false
+  },
+  "action_evidence_r2": {
+    "status": "complete_negative_independently_audited",
+    "study": "results/whole_change/action_evidence_r2",
+    "freeze_sha256": "6446e12d0806a98b73a1f9868219e3760025af7153b0e00c21f63c41af8d9639",
+    "prediction_complete_sha256": "8a541b7a41cc696aa2b441fdd888421692842254c8aa29daf0725bf143cb0565",
+    "evaluation_complete_sha256": "ef880e1f9e4474b9fa4eb47a200b1355f7ec83b87ac6b2276db2c091bbd6d5e1",
+    "audit_run": "results/whole_change/action_evidence_audit_r2/run.json",
+    "audit_run_sha256": "ea84f3bf10944885f82693d29ed05e2499f8d399b1722685229662d287881268",
+    "fits": 444,
+    "cases": 1955,
+    "score_rows": 7820,
+    "primary_all_six": false,
+    "positive_check_all_six": false,
+    "group_CE": {
+      "klangio": {
+        "g": 0.12928037346179236,
+        "e": 0.11860177276934608,
+        "p": 0.13577350710477398,
+        "ep": 0.136639696909609
+      },
+      "idmt": {
+        "g": 0.5545103702364583,
+        "e": 0.5391523191553851,
+        "p": 0.4424985065047005,
+        "ep": 0.4494765055144696
+      }
+    },
+    "defined_CE_groups": {
+      "klangio": 48,
+      "idmt": 53
+    },
+    "strong_support_groups": {
+      "klangio": 8,
+      "idmt": 38
+    },
+    "max_independent_gradient_inf": 9.9806580667e-07,
+    "fit_iterations_range": [
+      9,
+      10
+    ],
+    "process_wall_seconds": {
+      "prepare": 1.26,
+      "fit_predict": 6.93,
+      "evaluate": 1.68,
+      "independent_audit": 6.09
+    },
+    "formal_producer_tests": {
+      "passed": 42,
+      "seconds": 1.7858645245432854
+    },
+    "no_action_policy": true,
+    "promoted": false,
+    "result": "All444 freshzero-start R2 fits accepted; independent audit firstPASS4252hashes, all1955actions/7820scores. Both fixed criteria failed. GroupCE(g,e,p,ep): Klangio(.1292803735,.1186017728,.1357735071,.1366396969); IDMT(.5545103702,.5391523192,.4424985065,.4494765055). Positive-case delete-one-group check failsKagainstg/e andIagainstp. R1numericfailure remains unevaluated; no actionpolicy or promotion.",
+    "insight": "Whole-action supervision and original ordered runmeans did not establish conditional E/P complementarity for the fixed linear family. The better single source differs across datasets; this does not identify a prediction-time reliability selector. Do not tune weights/penalties or substitute an ablation. Any next method needs additional observable reliability evidence or a specifically justified missing relation.",
+    "cost_supplement": "results/whole_change/action_evidence_audit_r2_cost_supplement.json",
+    "cost_supplement_sha256": "2bfa67d4579d764d9a5723435ebe8f5cf58da51e611784965b561a42aae32032",
+    "recorded_producer_including_R1_failure_and_two_audits_seconds": 23.39,
+    "four_formal_test_wrappers_seconds": 3.9125035219,
+    "unique_stage_payload_bytes": 46148550,
+    "four_directories_and_completed_logs_physical_bytes": 55901123,
+    "result_note": "docs/research/whole_change_2026-12-08/action_evidence_result_note.md",
+    "writing_audit": "docs/research/whole_change_2026-12-08/action_evidence_result_language_audit.md"
+  },
+  "action_order_read_only_review": {
+    "status": "complete; one fixed cached diagnostic justified",
+    "basis": [
+      "n21 fixed runmean family failed",
+      "n11 unsigned continuity did not select the correct replacement",
+      "Dec4 relative gate already used the proposed signed endpoint contrasts",
+      "Dec6 episode diagnostic examined single-edge contrast and runmean both-flank relations"
+    ],
+    "candidate": "One paired run-order diagnostic on the same 1955 original ABA: native two-endpoint P contrasts vs fixed reversal of complete width/E/P tuples within each original run, preserving run duration/counts/weighted means and E argmax path. This is a score-representation control, not a physical/audio intervention.",
+    "no_novelty_claim": "Signed endpoint contrasts are inherited; proposed question is whether their paired order adds action-target discrimination over identical runmean marginals.",
+    "restrictions": [
+      "No next head, threshold, window, or policy search",
+      "Whole actions are units; endpoints are dependent",
+      "E both-sided positivity follows the argmax construction",
+      "Positive P contrast does not prove B is top or correct",
+      "Nonpositive contrast never authorizes deletion",
+      "Neutral, unchanged-by-reversal, and all failure types retained",
+      "Need independent conceptual review before freeze/execution"
+    ]
+  },
+  "action_order_diagnostic": {
+    "node": "n22",
+    "status": "complete_negative_independently_audited",
+    "protocol": "docs/research/whole_change_2026-12-08/action_order_protocol.md",
+    "metric": "Withinmixedgroup AUC failurepositive againststrong; exactscoreties half. PrimaryP equalgroup nativeAUC>.5+1e-9 and native-reverse>1e-9 inbothdatasets, includingeachsinglemixedgroupomission.",
+    "fixed_denominators": {
+      "klangio": {
+        "mixed_groups": 8,
+        "mixed_group_decisive_actions": 155
+      },
+      "idmt": {
+        "mixed_groups": 34,
+        "mixed_group_decisive_actions": 683
+      }
+    },
+    "source_features": "entry=d(firstB)-d(lastleftA), exit=d(lastB)-d(firstrightA), d=S(B)-S(A); T=min(entry,exit), S=E/P.",
+    "control": "Reverse complete cell(duration,E,P) tuples within every original run; keep original actions/reference scoring unchanged. Validate durationweighted means and n21features atol1e-12 rtol0.",
+    "descriptive_sign_tolerance": 1e-12,
+    "scope": "all1955naturalactions,418records,145groups; neutral and oneclass/emptygroups havecomplete descriptive/nulloutputs. No newaudio/inference/model/path.",
+    "stop": "Ifcriterionfails, closefixedendpointorderexplanation; noothermin/sign/window/shift variants.",
+    "limits": "Originalsignedcontrasts alreadyusedbyrelativegate. Epositivity followsargmax; Ppositivitynotidentityproof. Cacheordercounterfactualnotphysicalintervention; no evidencebeyondE/Gor safety claim fromAUCalone.",
+    "protocol_sha256": "928234d8e8a41d0236cb47a23ab37ecbea6af244d87195efaa2ed0b1ffaf887c",
+    "freeze_sha256": "a5a18fa509467e6ea72f36b2d75c0262acf3b7f787c6818f3b7d644838451cb6",
+    "observations_complete_sha256": "f9e10cd9f1abc91b4e52ecd472b75004b2992113954c45ddd5704195a583061a",
+    "annotation_complete_sha256": "0745f288f4ff6900daec1628b802adaec7c7487d27833c89e8573de03094a8b7",
+    "audit_run": "results/whole_change/action_order_audit/run.json",
+    "audit_run_sha256": "d4c39727b23ea377bfb4cb09d5f6f523e469752697835802d730640f3d588f9f",
+    "primary_passes": false,
+    "result": "Fixed endpoint-order diagnostic completed and first independent auditPASS2268hashes. P native/reversed groupAUC: Klangio .4164590882/.4585047429 (8mixedgroups/155decisiveactions), IDMT .5994436491/.6193481642 (34/683). Native-minus-reverse negative inbothdatasets; both full/omission criteria fail. All1955actions/418files/145groups retained; P_T unchanged15K/175I, whole-tuples unchanged5K/108I (all-singleton). No new model/path or promotion.",
+    "insight": "Original endpoint alignment did not improve the fixed two-sided signed-projection score over its runmean-preserving reversed control. Do not invert its sign, change the minimum statistic, or scan windows/shifts to rescue this negative result. It does not rule out all timing evidence or prove conditional redundancy; safe deletion remains unsupported.",
+    "process_wall_seconds": {
+      "prepare": 0.68,
+      "observe": 2.23,
+      "annotate": 0.93,
+      "independent_audit": 2.77
+    },
+    "formal_producer_tests": {
+      "passed": 15,
+      "seconds": 0.5347895845770836
+    },
+    "group_AUC": {
+      "klangio": {
+        "native": 0.4164590881642512,
+        "native_minus_reversed": -0.0420456546900161
+      },
+      "idmt": {
+        "native": 0.5994436491351165,
+        "native_minus_reversed": -0.01990451508728903
+      }
+    },
+    "result_note": "docs/research/whole_change_2026-12-08/action_order_result_note.md",
+    "writing_audit": "docs/research/whole_change_2026-12-08/action_order_result_language_audit.md",
+    "cost_supplement": "results/whole_change/action_order_audit_cost_supplement.json",
+    "cost_supplement_sha256": "9698df66283ad7d1c78ef1ee63959a61f281adfd5c08f9776184bd3181c777ec",
+    "process_binding_sha256": "300c9636716835461f1f0e9303d9bc7119a9ee93b2039441aa30735ed1b0ab37",
+    "recorded_producer_and_audit_seconds": 6.61,
+    "formal_test_wrapper_seconds": 1.081246553,
+    "unique_stage_payload_bytes": 11804162,
+    "individual_omission_pass_counts": {
+      "klangio": [
+        0,
+        8
+      ],
+      "idmt": [
+        2,
+        34
+      ]
+    }
+  },
+  "timing_identity_colocation_review": {
+    "status": "complete; mere joint-availability counting rejected as already covered by n12, replaced by fixed cue-reliability comparison",
+    "skill": "creative-thinking-for-research: reformulate separate timing/identity observations as same-edge joint availability; do not assume an E-run candidate restriction explains all past failures.",
+    "reviewed": [
+      "original strumming comparison plan",
+      "onset mechanisms and root diagnostic results",
+      "relative full24-state decoder",
+      "n11 temporal diagnostic",
+      "n12 pair identity diagnostic",
+      "n13/n14/n18 full native-grid reclassification",
+      "n20-n22 whole-action results"
+    ],
+    "corrected_inferences": [
+      "n11 535 internal matched edges/501 original timing misses already have native event candidates; they do not demonstrate missing event times.",
+      "Those n11 counts include constructed materials and must not be reported as counts for the418natural recordings.",
+      "Earlier relative24-state DP and n13/n14/n18 could create changes within constant E runs; recentABA scopes do not describe all earlier methods.",
+      "Independent simple/learned onset segmentation and fixedshift/nearest-onset localization have already been tested.",
+      "No direct true-chord-change versus repeated-strum localization supervision was found; that absence alone does not justify another head."
+    ],
+    "one_remaining_question": "Are projection change evidence and correct ordered chord candidates simultaneously available at the same native event edge, particularly where original E stayed constant?",
+    "proposed_minimum_analysis": "Join existing n11/n12/native caches on verified ID/time/edge ownership, restricted to all418natural files with allnativeedges retained. References only classify availability, originalchange misses, repeatedstrums/stableinteriors and remainingunsupported/nearboundary cases. Jointly report existing Pdistance ranks and correctness/availability of absoluteorderedcandidatepairs bysourcegroup. First verify exactcachepooling/alignment; no new score/threshold/head/path/freshdata.",
+    "boundary": "This establishes joint availability at most, not a deployable selector or preservation of complete outputs. Wrong candidate identity at high-change edges could defeat the proposed combination.",
+    "not_yet_decided": [
+      "exact cache/source compatibility",
+      "fixed primary contrast and grouping",
+      "whether absoluteP pair or existingE/P nomination inventory is the correct inherited candidate definition"
+    ]
+  },
+  "edge_reliability_diagnostic": {
+    "node": "n23",
+    "status": "complete_negative_independently_audited",
+    "protocol": "docs/research/whole_change_2026-12-08/edge_reliability_protocol.md",
+    "feasibility": {
+      "records": 418,
+      "events": 38567,
+      "edges": 38149,
+      "groups": 145,
+      "klangio_files": 162,
+      "klangio_groups": 81,
+      "idmt_files": 256,
+      "idmt_groups": 64,
+      "zero_reference_support_files": 26,
+      "empty_event_files": 0
+    },
+    "feasibility_scope": "Manifests/sourcebindings/schema verified; no new score-target AUC join before freeze. Exact same id/edge_index/time; same raw evidence path/SHA/duration/eventcounts/audioSHA/population/group across n11,n12,n13 natural inventory.",
+    "primary_candidates": "E changed at nativeedge and inherited N topset is a unique change pair. N/S top sets retain1e-12 numerical ties; not newly defined exact argmax.",
+    "primary_outcome": "Correct ordered N pair for inherited n12 target; all wrong targeted N pairs are negatives, including wrong labels at genuine matched changes. Unmatched_nonstable/outside_reference have null targets.",
+    "cue_and_control": "Existing n11 projected_full own-grid distance rank versus existing n12 N.change_minus_stay on exactly same finite targeted candidate edges. No combinedscore.",
+    "aggregation": "AUC within each recording, exact score ties half; definedrecordAUCs averaged equally within sourcegroup, then validgroups equally bydataset. Undefined records/groups null and retained.",
+    "criterion": "P AUC>.5+1e-9 and pairedPminusN_AUC>1e-9 inbothdatasets andaftereveryonevalidgroup omission; at least2validgroups.",
+    "secondary": "Einternal+uniqueSchange: descriptivecandidatecorrectness/rank/support only, notrescuefailedprimary. Alltargetededges N-only/S-only/both/neither correctness byEtype/referencecategory; A Nonlypositive versusboth-positive decomposition.",
+    "support": "FullP distance uses normalized pooled12D chroma; N/S originallinear24-template eventP doesnotrenormalize pooledmeans. Internal-support view changesframepopulationandmissingness; descriptiveonly, neverreplacementprimary.",
+    "reference_boundary": "Inherit existing all-native-grid matching and stable targets; preserve original-output labelled/timing identity flags separately, plus all referencechanges/unmatchedreferences. Unmatchedunderone-to-oneassignment doesnotmean no geometriccandidate.",
+    "stop": "If primary fails, close this cue-ranking advantage hypothesis; do not change score, direction, window, candidatefilter or choose secondary asmethod.",
+    "claim_boundary": "Sufficient fixed ranking-advantage test, not necessarycondition forallcomplementarity. Passing doesnotestablishconditionalinformation beyond full E or complete output preservation; effect solelywhereSalsocorrect is notproofcross-source synergy.",
+    "protocol_sha256": "8d6d7ae85734f95de09014b3a8f8e6cd7874d604aa1997ae74725effef934117",
+    "freeze_sha256": "bfd0b67004222db3a9007d88e94bf894a9b88dc7ac72d96f3eadf06bce8ea487",
+    "observation_complete_sha256": "e5523e8bfa7f3dcc9e3abb0aae82dbefeca4ce558d9b206557b2970cb20430b1",
+    "annotation_complete_sha256": "e05e27041b7021893aed2ae351f7ea3e8ed3b5a56b73acb3fb9c1fc9132d98bd",
+    "primary_passes": false,
+    "result": "All418natural files/145groups/38149edges retained; independent audit firstPASS3037hashes. PrimaryPnovelty versusNchange-gap AUC failed: K P=.7182390056,N=.7438328641,delta=-.02559385853 (26groups/42definedrecordAUCs/832pairededges); I P=.7333792620,N=.7436353063,delta=-.01025604426 (32groups/93records/1636edges). All-targetedA edges2927/2889; unknown148/1524; nofullPmissing. SecondaryinternaluniquePchanges: K7correct/1527wrong/5unknown,I89/2346/1012. No policy or model generated.",
+    "insight": "Projected change magnitude ranks correct neural boundary candidates above chance but did not outperform neural change/stay confidence under the fixed paired hierarchy. This closes its marginal-ranking advantage hypothesis, not all conditional complementarity. Correct identity/timing co-location alone was already known and cannot justify boundary deletion; rejecting both wrong A-B and B-A pairs may erase a correct B between wrong A anchors.",
+    "audit_run": "results/whole_change/edge_reliability_audit/run.json",
+    "audit_run_sha256": "75031ea50322e139ff33106db0ed22f9bdbcc7bff49655e2a50589a3ff341e08",
+    "process_binding_sha256": "6b09bde86e2ae9b71f6a927ee4d432f8e4b20ff03e95801f647c9152b991df38",
+    "cost_supplement": "results/whole_change/edge_reliability_audit_cost_supplement.json",
+    "cost_supplement_sha256": "4c398bff09045142e5162e2357a3f8b1b9d495b1c1a21f6288ea0a0df9af08bb",
+    "process_wall_seconds": {
+      "prepare": 1.27,
+      "observe": 3.53,
+      "annotate": 7.73,
+      "audit": 10.68
+    },
+    "producer_plus_audit_seconds": 23.21,
+    "formal_test_wrappers_seconds": 1.064345328,
+    "unique_stage_payload_bytes": 460268884,
+    "omission_individual_pass_counts": {
+      "klangio": [
+        0,
+        26
+      ],
+      "idmt": [
+        3,
+        32
+      ]
+    }
+  },
+  "structured_evidence_read_only_review": {
+    "status": "conceptual gap identified; no model or training protocol yet",
+    "skill": "creative-thinking-for-research F2/F4: use one latent chord path consistently for identity and both incident transitions; remove the unproved hard-local-permission requirement.",
+    "not_previously_tested": "Joint whole-sequence training of E identity evidence and P temporal transition evidence. Earlier projectionViterbi had uniform continuity cost; relativeDP had hardPpermissions; n13/n14/n18 locally trained identity/choice; n21 isolated action consequences.",
+    "not_a_success_claim": "Soft transition terms remove hard-forbidden-edge bypass pressure but can still choose wrong third states, swallow briefcorrectchords, and createfalsechanges. Pconditional value has not been established.",
+    "necessary_control": "One fixed E identity + same sequence-structure continuity baseline against adding P transition evidence; conditional held-out proper scoring before output claims. No chosen transition forms or weights fromdecodedmetrics.",
+    "target_problem": "E sigmoid scores are not automatically likelihoods; cell coverage seconds, all-grid matched edgepairs and entire reference chordorder are different targets. Gaps, unsupported regions, initialN and disputedlabels cannot silently define or eliminate a legal path.",
+    "next_prerequisite": "Existing local evaluation targets have conflicts; define coherent supervision directly from original reference time intervals, explicitly handle unsupported/gap times, and test conditional P information against the identical E-only sequence model before any decoded-outcome claim."
+  },
+  "reference_path_feasibility": {
+    "status": "complete_independently_recounted",
+    "population": "all418naturalrecordings,145sourcegroups,38567eventnodes,38149edges",
+    "definition": "Known edgei target(a,b) constrains nodei=a,nodei+1=b. Unknown edges impose no constraints. A path exists iff no node receives contradictory incident labels. Preserve all conflicts, nulls and zero-reference records; no repair/exclusion.",
+    "boundary": "Feasible local assignments need not be a unique/full reference path or physically correct timing; unrepresented reference changes remain unrepresented. No optimization/model/prediction scoring.",
+    "counts": {
+      "records": 418,
+      "groups": 145,
+      "nodes": 38567,
+      "edges": 38149,
+      "known_edges": 34094,
+      "unknown_edges": 4055,
+      "constrained_nodes": 35102,
+      "free_nodes": 3465,
+      "conflicting_nodes": 333,
+      "conflicting_records": 85,
+      "conflicting_groups": 38,
+      "zero_reference_files_retained": 26
+    },
+    "by_dataset": {
+      "klangio": {
+        "conflicting_nodes": 12,
+        "conflicting_records": 8,
+        "conflicting_groups": 7
+      },
+      "idmt": {
+        "conflicting_nodes": 321,
+        "conflicting_records": 77,
+        "conflicting_groups": 31
+      }
+    },
+    "conflict_categories": {
+      "stable_to_stable": 321,
+      "matched_to_stable": 8,
+      "stable_to_matched": 3,
+      "matched_to_matched": 1
+    },
+    "conclusion": "Local evaluation pair targets cannot all be exact supervision for a single path. This is not an inconsistency claim about the original interval references and does not rule out sequence models.",
+    "producer_seconds": 1.11,
+    "review_seconds": 0.77,
+    "producer_and_review_seconds": 1.88,
+    "artifacts": {
+      "results/whole_change/reference_path_feasibility/run.json": "c5c4276242233a0cc2c0bd25b4bd215d75286bd699e4087dc69892669ec2aad5",
+      "results/whole_change/reference_path_feasibility/report.json": "c0af24ace3c0bcfd6b713717b040d070ca06ac136e0707958b886d8055bd11ee",
+      "results/whole_change/reference_path_feasibility_process_binding.json": "6ab8233e607c481fde98ab433ecbcf2baa6562546d159cbc0ba710ec4a10d973",
+      "results/whole_change/reference_path_feasibility_review/run.json": "16d2f4ac6451ed93f65939bc9f5e13c2d343279754e526b113aa294aa780f7b3",
+      "results/whole_change/reference_path_feasibility_review_process_binding.json": "669c4f6de64fe681ce23417a68f7a92685c9d86e883e61330809c119cdd1b924"
+    }
+  },
+  "structured_sequence_study": {
+    "node": "n24",
+    "status": "complete_conditional_positive_output_negative_independently_audited",
+    "protocol": "docs/research/whole_change_2026-12-08/structured_sequence_protocol.md",
+    "protocol_sha256": "6bce69c118ee84259bb551446e68667b24100c7c41d5631b2b94233307a6be20",
+    "motivation": "n23 closed a marginal ranking advantage, not conditional information. Existing local evaluation pair targets conflict. Use one shared path for identity and transitions and test extra P information against the identical E-only continuity model.",
+    "target": "Existing audited supported seconds t_ic on native event cells; q=t/sum supported seconds where positive. Maximal adjacent positive-support cells define training blocks. Product q is the distribution of independent known-reference-time probes in disjoint cells, hence chronological; it does not assume that true chords are independent. It can skip short chords. Partial unknown time is conditioned away, fully unsupported cells reset training blocks, not prediction.",
+    "model": "alpha sum E_i(y_i) + sum [beta+gamma*x_edge]*1(change), all24^2 transitions legal; alpha,gamma>=0,beta free. E raw scores interpreted only as affine energy. Candidate gamma learned, identical baseline gamma fixed0.",
+    "centering": "Only finite ranks on training-block internal edges, weighted1/positivecellcount for their group, define mu; x=rank-mu, missingx0; no finite edges mu=.5. This pre-outcome regularization-coordinate choice removes constant-P sharing of beta penalty. No scale/feature search.",
+    "objective": "sum training-group mean expected product-q block NLL per positive cell +.5||theta||^2. Fixed blocks/q make affine-chain loss convex; ridge strongly convex. Zero groups contribute0 training and null evaluation; tiny-supported cells still carry onecell weight.",
+    "fits": "Original n13 five source-group folds, ten fits across both datasets. Initial(1,0,0), L-BFGS-B max1000,ftol1e-12,gtol1e-8; finite success+projectedgradient<=1e-6. No multi-start or parameter sweep.",
+    "criterion": "Joint-minus-base expectedblockNLL/cell averaged equally over valid groups must be <-1e-9 in both datasets and after each single validgroup omission; at least2validgroups. Coefficients and complete target-free paths saved first.",
+    "output_gate": "Only after conditional criterion passes, evaluate complete outputs: stable switches must decrease, correct duration cannot fall, and no original labelled/timing matched identities may be lost in either dataset before freshconfirmation. Loss improvement itself does not establish output success.",
+    "data_boundary": "All418 exposed files/145sourcegroups retained. Not newconfirmation; no newaudio. Original4013reference unchanged.",
+    "earlier_scope_correction": "Arbitrary node marginals do not define unique cross-cell correlations. However product occupancies from disjoint timecells can legitimately define independent reference-time sampling and preserve chronological order; this is a sampling construction, not a false independence claim about real harmony.",
+    "formal_tests": {
+      "passed": 55,
+      "seconds": 3.611872721463442,
+      "record": "docs/research/whole_change_2026-12-08/structured_sequence_pre_execution_tests.json"
+    },
+    "freeze_sha256": "685c05f58740f6768210aa62086bb3fd5e31fc5b9e98be1a07f7321fd4d08f3c",
+    "environment_supplement": "results/whole_change/structured_sequence_environment_binding.json",
+    "observation": "All418 own-grid observations complete,38149 finite P ranks; no missing edges.",
+    "target_inventory": {
+      "positive_cells": 35710,
+      "blocks": 707,
+      "zero_groups": 6,
+      "all_records": 418
+    },
+    "completed_stage_seconds": {
+      "prepare": 0.61,
+      "observe": 1.18,
+      "attach": 0.95
+    },
+    "primary_result": {
+      "klangio": {
+        "delta": -0.010660506260926591,
+        "loss": {
+          "E_P_sequence": 0.18375206038367647,
+          "E_sequence": 0.19441256664460307
+        },
+        "passes": true,
+        "valid_groups": 81
+      },
+      "idmt": {
+        "delta": -0.021578038143629893,
+        "loss": {
+          "E_P_sequence": 0.7987128142778006,
+          "E_sequence": 0.8202908524214306
+        },
+        "passes": true,
+        "valid_groups": 58
+      }
+    },
+    "producer_GNU_seconds": 17.25,
+    "formal_test_seconds": 3.611872721463442,
+    "maximum_fit_projected_gradient_inf": 6.154237635058735e-07,
+    "producer_process_binding": "results/whole_change/structured_sequence_producer_process_binding.json",
+    "producer_process_binding_sha256": "543a510265df42064d80893ba350d6a09db92d93887e71b7632395c0333fdb10",
+    "conditional_audit": {
+      "run": "results/whole_change/structured_sequence_audit/run.json",
+      "run_sha256": "5705db8deadc1477e3b81502747a76792067f42c12493a1dc3b476ecd4350d2f",
+      "process_binding_sha256": "d485a79b0a7552c74bfcf5fc3b5db6db7db381905114b03af10ff782ff1b300e",
+      "verified_files": 3461,
+      "GNU_seconds": 8.76,
+      "formal_tests": 19,
+      "formal_test_seconds": 1.974342005327344,
+      "max_objective_difference": 7.815970093361102e-14,
+      "max_gradient_difference": 2.08305594995295e-14
+    },
+    "full_output_producer_seconds": 2.6,
+    "full_output_summary": "results/whole_change/structured_sequence/full_output/summary.json",
+    "full_output_summary_sha256": "494f438af4e00a2e9e6b5e716ea55f83da7bcaf5e81e22aa88188604f97434f2",
+    "complete_goal_by_method": {
+      "E_P_sequence": false,
+      "E_sequence": false
+    },
+    "complete_output_by_dataset_method": [
+      {
+        "name": "idmt",
+        "method": "E_P_sequence",
+        "duration_accuracy": 0.5501330919781463,
+        "correct_seconds_delta": -416.80315489825307,
+        "stable_switches": 220,
+        "stable_switches_delta": -1883,
+        "change_matches": 232,
+        "boundary_matches": 319,
+        "labelled_identity_lost": 257,
+        "timing_identity_lost": 517,
+        "strong_output_criterion": false
+      },
+      {
+        "name": "idmt",
+        "method": "E_sequence",
+        "duration_accuracy": 0.548133365540461,
+        "correct_seconds_delta": -425.0632706750948,
+        "stable_switches": 252,
+        "stable_switches_delta": -1851,
+        "change_matches": 217,
+        "boundary_matches": 286,
+        "labelled_identity_lost": 259,
+        "timing_identity_lost": 532,
+        "strong_output_criterion": false
+      },
+      {
+        "name": "idmt",
+        "method": "joint_model",
+        "duration_accuracy": 0.6510387343055173,
+        "correct_seconds_delta": 0.0,
+        "stable_switches": 2103,
+        "stable_switches_delta": 0,
+        "change_matches": 467,
+        "boundary_matches": 816,
+        "labelled_identity_lost": 0,
+        "timing_identity_lost": 0,
+        "strong_output_criterion": false
+      },
+      {
+        "name": "klangio",
+        "method": "E_P_sequence",
+        "duration_accuracy": 0.9211321425272747,
+        "correct_seconds_delta": -86.86133683666776,
+        "stable_switches": 63,
+        "stable_switches_delta": -170,
+        "change_matches": 2520,
+        "boundary_matches": 2656,
+        "labelled_identity_lost": 37,
+        "timing_identity_lost": 58,
+        "strong_output_criterion": false
+      },
+      {
+        "name": "klangio",
+        "method": "E_sequence",
+        "duration_accuracy": 0.9198950982944986,
+        "correct_seconds_delta": -98.69429180445331,
+        "stable_switches": 65,
+        "stable_switches_delta": -168,
+        "change_matches": 2512,
+        "boundary_matches": 2646,
+        "labelled_identity_lost": 43,
+        "timing_identity_lost": 66,
+        "strong_output_criterion": false
+      },
+      {
+        "name": "klangio",
+        "method": "joint_model",
+        "duration_accuracy": 0.9302128257613069,
+        "correct_seconds_delta": 0.0,
+        "stable_switches": 233,
+        "stable_switches_delta": 0,
+        "change_matches": 2536,
+        "boundary_matches": 2711,
+        "labelled_identity_lost": 0,
+        "timing_identity_lost": 0,
+        "strong_output_criterion": false
+      }
+    ],
+    "bounded_insight": "P improves conditional probe-sequence loss and the measured full-output accuracy/switch/match quantities relative to the identical learned E sequence control in both datasets. Both learned sequence models nevertheless lose correct duration and original labelled/timing matches relative to the original E path. Conditional complementarity exists for this model/target, while complete-output preservation fails. No penalty/transition/decoder sweep or fresh confirmation follows.",
+    "full_output_audit": {
+      "run": "results/whole_change/structured_sequence_output_audit/run.json",
+      "run_sha256": "f44554984a529e5e2846d0bb5fd63a00360bd65c79ac10283b3da705db6ce2ae",
+      "process_binding_sha256": "d25b42ecd07fbd3ac3a5c9facbef0d9df5a892f51edb6d259c4b0b1bccee0e1f",
+      "verified_files": 3891,
+      "GNU_seconds": 4.94,
+      "formal_tests": 11,
+      "formal_test_seconds": 0.5572243481874466,
+      "exact_baseline_assignments": true,
+      "maximum_metric_difference": 0
+    },
+    "all_new_process_GNU_seconds": 33.55,
+    "formal_test_wrappers_seconds_separate": 6.143439074978232,
+    "cost_supplement": "results/whole_change/structured_sequence_output_audit_cost_supplement.json",
+    "cost_supplement_sha256": "5ddeb31f1a16a718d5c0ddf61ef4c8d0afb19eb137fc829a0b89c3e3503344c1",
+    "unique_stage_payload_bytes": 27572885,
+    "result_note": "docs/research/whole_change_2026-12-08/structured_sequence_result_note.md",
+    "result_note_sha256": "289230b9fab18c9fe9e26594e937bbb938bed768cd38894ed26b34697795aee0",
+    "writing_status": "final345words; separate nature-writing plan and academic-language-audit, two existing indexes updated, local links checked"
+  },
+  "latest_status_checkpoint": {
+    "date": "2026-12-08",
+    "reason": "Status request; get_goal reports usageLimited. No new research experiment launched in this status turn.",
+    "edge_destination": {
+      "status": "producer_and_independent_audit_passed",
+      "audit": {
+        "path": "results/whole_change/edge_destination_audit/run.json",
+        "sha256": "16e5a7a13eca60999ac8debd10cecbbf9cd45b7e87d4988037d089707eda8b53"
+      },
+      "counts": {
+        "records": 418,
+        "groups": 145,
+        "cells": 38567,
+        "native_edges": 38149
+      },
+      "remaining": "Post-exit process/cost binding and concise result note remain to be completed."
+    },
+    "sequence_resolution_certificate": {
+      "status": "passed",
+      "run": {
+        "path": "results/whole_change/sequence_resolution_certificate/run.json",
+        "sha256": "113c45fd4a47aafe66fa0abd29d1a2ae74ae287275213213de56678c59f1f37a"
+      },
+      "tests": 15,
+      "process_seconds": 0.99,
+      "fits": 10,
+      "paths": 836,
+      "finding": "Every fitted model strictly excludes single-cell maximal runs with a neighbor and two-cell returning excursions in exact-energy MAP; all frozen outputs satisfy these exclusions. Length means native event count. This is a property of the fitted coefficients and bounded emissions, not a restriction of the chain family; exclusion does not itself prove reference-ID loss.",
+      "remaining": "Post-exit process/cost binding and concise result note remain to be completed."
+    },
+    "goal_achieved": false,
+    "new_method_selected": false,
+    "fresh_confirmation_run": false,
+    "github_synced": false
+  },
+  "pause_reason": "User explicitly requested pausing research to review goals, compared methods, attempts, results and conclusions. No new experiment in the review turn.",
+  "cancelled_goal_handoff": {
+    "date": "2026-12-09",
+    "reason": "User cancelled the methodological objective and replaced it with course-project completion.",
+    "objective_achieved": false,
+    "replacement": "docs/course_completion_2026-12-09/goal.json",
+    "previous_goal_status": "paused",
+    "previous_in_progress": "n24 and exact reference-target feasibility fully completed, independently audited and concisely written. Continue with a complete original-edge/reference-ID destination ledger from the two fixed sequence paths; no new method, fit, decoder, parameter choice or fresh data authorized by these results.",
+    "previous_next_steps": [
+      "Finish post-exit process/cost bindings and concise result notes for the already completed edge-destination audit and sequence-resolution certificate.",
+      "Relate audited original-change destinations to the fitted short-run exclusions without equating run removal with reference-ID loss; keep all-record controls.",
+      "Select a prospective methodological change only after this interpretation; retain conditional projection information and preservation requirements. Do not scan penalties or decoders for a higher metric.",
+      "New frozen confirmation is still required after a supported candidate is fixed."
+    ],
+    "platform_status": "paused; tool cannot represent cancellation or replace this unfinished goal."
+  },
+  "current_goal_path": "docs/course_completion_2026-12-09/goal.json"
+}

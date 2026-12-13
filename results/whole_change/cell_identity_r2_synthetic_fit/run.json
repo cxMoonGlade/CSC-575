@@ -1,0 +1,50 @@
+{
+  "N": 38567,
+  "actual_data_read": false,
+  "backend_gradient_max_abs_difference": 2.0816681711721685e-16,
+  "candidate_predictions_evaluated": false,
+  "classes": 24,
+  "d": 780,
+  "environment": {
+    "cpu_threads": 1,
+    "device": "NVIDIA GeForce RTX 5090",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torch": "2.11.0+cu128"
+  },
+  "evaluations": 17,
+  "fit_arrays_sha256": "87c9e210e47cd7348b89ad2f5683a6ea3f46d356d1d12bbe96ae2f1bdaba4e54",
+  "fit_report_sha256": "c45b4555a65b1a4dfa8dd41af25588e8f9295d283602c3e44f259ea3b86a6457",
+  "generated_inputs_sha256": "23e913848042d19d5ed3a8e9f0a104ce3a84d487b9d69c8c2c381a200d810d05",
+  "grad_inf": 2.6615140326022302e-08,
+  "groups": 145,
+  "interpretation": "One fixed synthetic optimizer validation, not efficacy evidence or a guarantee for real fits. No R1 fit, competing recipe, restart, or alternate solver was run.",
+  "iterations": 16,
+  "max_rss_kib": 2421960,
+  "objective": 407.3495587512473,
+  "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "options": {
+    "ftol": 0.0,
+    "gtol": 1e-08,
+    "maxiter": 1000
+  },
+  "rank": 780,
+  "recipe_sha256": "01f170e13440e473f1baf19fc99382099bf6d5f7ad3724847ee72bd6d35d6d9b",
+  "seconds": {
+    "construction_seconds": 0.2678879704326391,
+    "fit_outer_seconds": 0.6293903756886721,
+    "generated_input_hash_seconds": 0.057110829278826714,
+    "group_statistics_seconds": 0.9201218411326408,
+    "transform_seconds": 0.7182832397520542,
+    "whitening_seconds": 0.1970384195446968
+  },
+  "sources": {
+    "docs/research/whole_change_2026-12-08/cell_identity_head.py": "bc2719e829d31e3fdb38e9a97703a7aa1e2c8149cdfa283622b26ffdedd03c4c",
+    "docs/research/whole_change_2026-12-08/cell_identity_head_r2.py": "ce9111cdd20fafd6584ec67b5f3a7c605ad9145c2f25bfbc13b9082cdc0d80ab",
+    "docs/research/whole_change_2026-12-08/cell_identity_head_r2_synthetic_fit.py": "bcb12f948d16756b4df5d5b89a400d0d2b5b01fef3f0fca1b0154acb8c906801",
+    "docs/research/whole_change_2026-12-08/cell_identity_head_r2_synthetic_recipe.json": "01f170e13440e473f1baf19fc99382099bf6d5f7ad3724847ee72bd6d35d6d9b",
+    "tests/test_cell_identity_head_r2.py": "6e94dc7a6d3735b7fee9ceddfdbddf7b2dc700c483d9f01c550ff27a0e574512"
+  },
+  "status": "passed",
+  "wall_seconds_before_run_write": 3.4682685881853104
+}

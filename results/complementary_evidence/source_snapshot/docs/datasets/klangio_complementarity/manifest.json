@@ -1,0 +1,593 @@
+{
+  "version": 1,
+  "study": "complementarity",
+  "source_commit": "929e403f3256b055c1eea27064ae39f36905359e",
+  "seed": 20261204,
+  "selection": "Sample four recordings without replacement from each sorted eligible filename group (1, 2, 4), using one Python random.Random(20261204) generator in that group order. Both audio channels stay together. No predictions are consulted.",
+  "eligibility": {
+    "minimum_chord_changes": 2,
+    "minimum_repeated_strums": 2,
+    "unsupported_events": 0
+  },
+  "independence": "Recordings reserved from the new method choices. The released model trained or validated on this corpus. Filename groups do not establish performer independence.",
+  "reference_scope": "All selected reference chords are major. This sample cannot establish performance on minor chords. Continuous intervals are derived from event labels and have not been manually verified.",
+  "excluded_recordings": [
+    "recording_1001",
+    "recording_1002",
+    "recording_1003",
+    "recording_1004",
+    "recording_1008",
+    "recording_1011",
+    "recording_1012",
+    "recording_1014",
+    "recording_1016",
+    "recording_1023",
+    "recording_1024",
+    "recording_1026",
+    "recording_2001",
+    "recording_2007",
+    "recording_2009",
+    "recording_2010",
+    "recording_2018",
+    "recording_2022",
+    "recording_2026",
+    "recording_4001",
+    "recording_4003",
+    "recording_4004",
+    "recording_4005",
+    "recording_4008",
+    "recording_4009",
+    "recording_4014",
+    "recording_4023",
+    "recording_4025"
+  ],
+  "prior_manifest_sha256": {
+    "docs/datasets/klangio_gst/manifest.json": "e0d1d5bd6c8391751061785296740c88924fa6053b36f6715be210eac731057a",
+    "docs/datasets/klangio_onset_mechanisms/manifest.json": "6ac6d6c80f842fae88ff673166c82724128c5db4a2fd388d0b04b1ef75c32ed2"
+  },
+  "prior_result_roots": [
+    "results/strumming_comparison",
+    "results/onset_mechanisms"
+  ],
+  "source_tree_sha256": "fc3452c95ad33c4787c38993a26fd175930256822d1d5467646b6af49340ed77",
+  "selection_source_sha256": "7273ba8aa4ff0c2daad1fd6d0f15ecba0c8549ace6c37e241f8d809c56056185",
+  "reference_policy": {
+    "maximum_gap_seconds": 2.0,
+    "leading_audio": "excluded",
+    "after_last_onset": "excluded",
+    "rest_annotations": "not provided",
+    "long_gaps": "exclude the whole interval; do not infer silence"
+  },
+  "records": [
+    {
+      "recording": "recording_1005",
+      "recording_group": "1",
+      "events": 121,
+      "first_onset": 0.2334693877551021,
+      "last_onset": 58.16725623582767,
+      "chord_changes": 12,
+      "repeated_strums": 108,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.2770975056689338,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A#:maj",
+        "C:maj",
+        "F:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_complementarity/annotations/recording_1005.strums",
+      "annotation_sha256": "2246505784fcfde805a9bf768d84295c975cc2a34bbf5a1a7f84c6be4aa3087f",
+      "annotation_git_blob": "6e36d67d19e2960b82f9c72f222a4c6093496cf0",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "98bd6db4c2d15171b15a7b01a318b158acb84868",
+          "bytes": 5274404,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1005_phone.wav"
+        },
+        "line": {
+          "git_blob": "d5bd9599bb19e5e8ff8d15edbc7f78028f1bb00b",
+          "bytes": 5274404,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1005_line.wav"
+        }
+      },
+      "phone_audio": "docs/datasets/klangio_complementarity/audio/recording_1005_phone.wav",
+      "line_audio": "docs/datasets/klangio_complementarity/audio/recording_1005_line.wav"
+    },
+    {
+      "recording": "recording_1013",
+      "recording_group": "1",
+      "events": 73,
+      "first_onset": 0.533469387755102,
+      "last_onset": 58.118956916099776,
+      "chord_changes": 12,
+      "repeated_strums": 60,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.3003174603174603,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "F:maj",
+        "G:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_complementarity/annotations/recording_1013.strums",
+      "annotation_sha256": "e04833f7852540034f4ca569040f8095859f98f7b12802413924df51d858053e",
+      "annotation_git_blob": "fd36d764e635aa7e82dfeb343829eab4849c70de",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "47467be8a4b1a1ccf33a33172558f010e34f0f8a",
+          "bytes": 5300864,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1013_phone.wav"
+        },
+        "line": {
+          "git_blob": "dba8fd5463d701ae24e25d95d1887eea872a9193",
+          "bytes": 5300864,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1013_line.wav"
+        }
+      },
+      "phone_audio": "docs/datasets/klangio_complementarity/audio/recording_1013_phone.wav",
+      "line_audio": "docs/datasets/klangio_complementarity/audio/recording_1013_line.wav"
+    },
+    {
+      "recording": "recording_1017",
+      "recording_group": "1",
+      "events": 169,
+      "first_onset": 0.5011111111111113,
+      "last_onset": 67.67643990929706,
+      "chord_changes": 28,
+      "repeated_strums": 140,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6269387755102045,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A#:maj",
+        "C:maj",
+        "F:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_complementarity/annotations/recording_1017.strums",
+      "annotation_sha256": "cafb27f9979b7ed24aadbb74894311eb894f2801e64ddeed0525c32a6dd8f750",
+      "annotation_git_blob": "3b599977df47a8d690f8f2800f6f78d925a22df4",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "a85bf0435976720c20d40df29901d66fc65a3d22",
+          "bytes": 6081434,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1017_phone.wav"
+        },
+        "line": {
+          "git_blob": "80ff3c4e4c0819319951cbcdd4f459bcf12cd0d6",
+          "bytes": 6081434,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1017_line.wav"
+        }
+      },
+      "phone_audio": "docs/datasets/klangio_complementarity/audio/recording_1017_phone.wav",
+      "line_audio": "docs/datasets/klangio_complementarity/audio/recording_1017_line.wav"
+    },
+    {
+      "recording": "recording_1021",
+      "recording_group": "1",
+      "events": 193,
+      "first_onset": 0.526190476190477,
+      "last_onset": 58.1581179138322,
+      "chord_changes": 24,
+      "repeated_strums": 168,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587328,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj",
+        "F#:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_complementarity/annotations/recording_1021.strums",
+      "annotation_sha256": "1769e610cb91ba274033270a7199cb5156013c2671d9f0b6d379263601c38866",
+      "annotation_git_blob": "fad6888dfa6b459954337b77485728d358dac9a9",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "3f8769e71043ec3c2a963f9ad05df32ec48e9fc0",
+          "bytes": 5243534,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1021_phone.wav"
+        },
+        "line": {
+          "git_blob": "e54c289f7f18c2f560a4079dd03c8b8dbb215f47",
+          "bytes": 5243534,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_1021_line.wav"
+        }
+      },
+      "phone_audio": "docs/datasets/klangio_complementarity/audio/recording_1021_phone.wav",
+      "line_audio": "docs/datasets/klangio_complementarity/audio/recording_1021_line.wav"
+    },
+    {
+      "recording": "recording_2004",
+      "recording_group": "2",
+      "events": 56,
+      "first_onset": 0.4938321995464854,
+      "last_onset": 66.06698412698412,
+      "chord_changes": 13,
+      "repeated_strums": 42,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "U"
+      ],
+      "direction_group": "U",
+      "maximum_gap": 1.9504761904761914,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "B:maj",
+        "E:maj",
+        "F#:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_complementarity/annotations/recording_2004.strums",
+      "annotation_sha256": "247988ec345bb3524180d9de4a1e9b416cb497084522018f20304c14110ecc21",
+      "annotation_git_blob": "89ccbd1dbf161c93128c968cc37c2c0a5ce40889",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "b4dbba538562b53fce453cc823ae06faafc6f4cb",
+          "bytes": 6041744,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2004_phone.wav"
+        },
+        "line": {
+          "git_blob": "adad691fb39d48fdfb549bd129db3d39d811b8b0",
+          "bytes": 6041744,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2004_line.wav"
+        }
+      },
+      "phone_audio": "docs/datasets/klangio_complementarity/audio/recording_2004_phone.wav",
+      "line_audio": "docs/datasets/klangio_complementarity/audio/recording_2004_line.wav"
+    },
+    {
+      "recording": "recording_2005",
+      "recording_group": "2",
+      "events": 121,
+      "first_onset": 0.5080725623582771,
+      "last_onset": 58.18643990929706,
+      "chord_changes": 12,
+      "repeated_strums": 108,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 1.3235374149659904,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "B:maj",
+        "E:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_complementarity/annotations/recording_2005.strums",
+      "annotation_sha256": "86cc159cda8d374b86ea996e64564e1c7280c2de5cec672146f04dbfdbab7caf",
+      "annotation_git_blob": "e2019aa5d267eb3d1e49cae22c4750c4e38b8901",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "1c3291832a57c625674696c3e941e98992be9efa",
+          "bytes": 5265584,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2005_phone.wav"
+        },
+        "line": {
+          "git_blob": "bd902a5da0c51bc7e1df6ae831559850a45d5530",
+          "bytes": 5265584,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2005_line.wav"
+        }
+      },
+      "phone_audio": "docs/datasets/klangio_complementarity/audio/recording_2005_phone.wav",
+      "line_audio": "docs/datasets/klangio_complementarity/audio/recording_2005_line.wav"
+    },
+    {
+      "recording": "recording_2008",
+      "recording_group": "2",
+      "events": 289,
+      "first_onset": 0.4560544217687075,
+      "last_onset": 58.18086167800454,
+      "chord_changes": 24,
+      "repeated_strums": 264,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.34829931972789296,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "G:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_complementarity/annotations/recording_2008.strums",
+      "annotation_sha256": "e42164075c83b850d7df6ca4326c2c2638fa56d55419c7cfa259e8fabb63f6e8",
+      "annotation_git_blob": "a9c2a2185f7c41410be79cda913a110799495827",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "d45904c831bf970bb23c0f33b0e098d9ad632241",
+          "bytes": 5230304,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2008_phone.wav"
+        },
+        "line": {
+          "git_blob": "2d1fa635bd62ae485f77b727de7fb00cd41e42da",
+          "bytes": 5230304,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2008_line.wav"
+        }
+      },
+      "phone_audio": "docs/datasets/klangio_complementarity/audio/recording_2008_phone.wav",
+      "line_audio": "docs/datasets/klangio_complementarity/audio/recording_2008_line.wav"
+    },
+    {
+      "recording": "recording_2011",
+      "recording_group": "2",
+      "events": 141,
+      "first_onset": 0.5331519274376424,
+      "last_onset": 67.70848072562359,
+      "chord_changes": 14,
+      "repeated_strums": 126,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.9520181405895656,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "C:maj",
+        "D:maj",
+        "E:maj",
+        "G:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_complementarity/annotations/recording_2011.strums",
+      "annotation_sha256": "2f66eac1ebe481612c86f004bb9dd9c9caee64d9a5e3fa24a729745c114128c6",
+      "annotation_git_blob": "a5b08220524ff30b31aa3e92a709e9a4d70937ee",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "c55485a95e970ceec605b4739477b961a402ae5c",
+          "bytes": 6121214,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2011_phone.wav"
+        },
+        "line": {
+          "git_blob": "935d4ff06f04ea6dd0a27955bf3f270e97016835",
+          "bytes": 6121214,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_2011_line.wav"
+        }
+      },
+      "phone_audio": "docs/datasets/klangio_complementarity/audio/recording_2011_phone.wav",
+      "line_audio": "docs/datasets/klangio_complementarity/audio/recording_2011_line.wav"
+    },
+    {
+      "recording": "recording_4007",
+      "recording_group": "4",
+      "events": 163,
+      "first_onset": 0.4861224489795912,
+      "last_onset": 54.47251700680272,
+      "chord_changes": 18,
+      "repeated_strums": 144,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.7662585034013603,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_complementarity/annotations/recording_4007.strums",
+      "annotation_sha256": "b79324b568cdede51f5e16c888396bc8872cf64f7419f927e98b94177479a1ea",
+      "annotation_git_blob": "e8756daf1436f0c438d21b20381016b9bd815c3b",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "8cc30a400d9d28430da46eefdceb19a00cbbe893",
+          "bytes": 4939244,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4007_phone.wav"
+        },
+        "line": {
+          "git_blob": "b2bf928ba982b9a94587f0c0c5f3f5cb52db3068",
+          "bytes": 4939244,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4007_line.wav"
+        }
+      },
+      "phone_audio": "docs/datasets/klangio_complementarity/audio/recording_4007_phone.wav",
+      "line_audio": "docs/datasets/klangio_complementarity/audio/recording_4007_line.wav"
+    },
+    {
+      "recording": "recording_4013",
+      "recording_group": "4",
+      "events": 145,
+      "first_onset": 0.5684807256235818,
+      "last_onset": 58.13074829931973,
+      "chord_changes": 24,
+      "repeated_strums": 120,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6501587301587364,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_complementarity/annotations/recording_4013.strums",
+      "annotation_sha256": "1d9de48a50f93d4d829600974aeab937fa41a82f738ee400e631cbbc6a5e275a",
+      "annotation_git_blob": "d5cca56b804d51303ba9987a6ee962e52bc31dd6",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "96531fff65fa0d21b9b1e7089cad2710977be35d",
+          "bytes": 5265584,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4013_phone.wav"
+        },
+        "line": {
+          "git_blob": "33e6b5a1a18b675c11e3f85eb8fc03f708cbf497",
+          "bytes": 5265584,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4013_line.wav"
+        }
+      },
+      "phone_audio": "docs/datasets/klangio_complementarity/audio/recording_4013_phone.wav",
+      "line_audio": "docs/datasets/klangio_complementarity/audio/recording_4013_line.wav"
+    },
+    {
+      "recording": "recording_4015",
+      "recording_group": "4",
+      "events": 97,
+      "first_onset": 0.5749659863945578,
+      "last_onset": 48.47773242630385,
+      "chord_changes": 16,
+      "repeated_strums": 80,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.8359183673469386,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A:maj",
+        "D:maj",
+        "E:maj",
+        "F#:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_complementarity/annotations/recording_4015.strums",
+      "annotation_sha256": "c1cc86b7f5df06ee089fe00b7854a9b870491dc8125af431ed123fd89d05af1d",
+      "annotation_git_blob": "0ac0c008cbe6113b5fa57b86f68a09c872a02583",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "c9e2df89817217d28b7aafba245c6acd93ecc6b3",
+          "bytes": 4445324,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4015_phone.wav"
+        },
+        "line": {
+          "git_blob": "34cb51cdf69d752e3e91d7a70a4f545816f5b90f",
+          "bytes": 4445324,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4015_line.wav"
+        }
+      },
+      "phone_audio": "docs/datasets/klangio_complementarity/audio/recording_4015_phone.wav",
+      "line_audio": "docs/datasets/klangio_complementarity/audio/recording_4015_line.wav"
+    },
+    {
+      "recording": "recording_4028",
+      "recording_group": "4",
+      "events": 121,
+      "first_onset": 0.5836281179138325,
+      "last_onset": 58.0762358276644,
+      "chord_changes": 12,
+      "repeated_strums": 108,
+      "minor_events": 0,
+      "unsupported_events": 0,
+      "directions": [
+        "D",
+        "U"
+      ],
+      "direction_group": "mixed",
+      "maximum_gap": 0.6733786848072576,
+      "gaps_over_two_seconds": 0,
+      "labels": [
+        "A#:maj",
+        "C:maj",
+        "F:maj"
+      ],
+      "split": "confirmation",
+      "annotation": "docs/datasets/klangio_complementarity/annotations/recording_4028.strums",
+      "annotation_sha256": "3c5107a3bfda64388aa332cfe64d227eac864637152faef4b9303435c154d812",
+      "annotation_git_blob": "67efdb43d2d58c9e9a9d531c3af6fcda5abcb7df",
+      "performer": null,
+      "tempo_bpm": null,
+      "technique": null,
+      "source_audio": {
+        "phone": {
+          "git_blob": "1f7bb932e697473bc316e0e9cfd08081d8f86d2e",
+          "bytes": 5247944,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4028_phone.wav"
+        },
+        "line": {
+          "git_blob": "6c448e2a08f49b66f3a5eb372663111fff6ea6ae",
+          "bytes": 5247944,
+          "url": "https://raw.githubusercontent.com/Klangio/guitar-strumming-transcription/929e403f3256b055c1eea27064ae39f36905359e/dataset/klangio-gst-mm-2025/recording_4028_line.wav"
+        }
+      },
+      "phone_audio": "docs/datasets/klangio_complementarity/audio/recording_4028_phone.wav",
+      "line_audio": "docs/datasets/klangio_complementarity/audio/recording_4028_line.wav"
+    }
+  ]
+}

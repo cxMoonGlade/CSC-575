@@ -1,0 +1,67 @@
+{
+  "artifacts": {
+    "cell_identity_failure_audit.py": "659eef677f32c3f1595fe7eb05247a761ac74aa1a6fe324b6e247570efc4a90f",
+    "cell_identity_fit_audit.py": "d56ec69adf6e2a64b00c1b664a909d30f499d8cb69ba08f4a1e9ce29cf74dd84",
+    "costs.json": "2318526ec75cd2600d6445766513be6ae4a5015c4c82e927e63bcc61bab57871",
+    "group_moments.json": "db7cc8c4c1de2d4d9341ff69c859cb758b1ea873e10114abcc4f13422a547f9b",
+    "input_hashes.json": "f116444e1df6c8a396013ae7ecc39d3fecbb47bccd3e0430bd03c46f48b99224",
+    "numbers.json": "224539347a64aa7ed40e6cd199f65104b092549158ae236e60ae16dc232eca83",
+    "test_cell_identity_failure_audit.py": "68a5854a2acf97e226b42a4f416ef9b16952ab69aad6f8003e4ff3a9e4daafdd"
+  },
+  "basis_restoration": "Frozen head subset_group_statistics/prepare_whitener applied to saved moments, with original NumPy and one CPU thread. This restores the producer basis; covariance validation and target/loss/gradient calculations are independently implemented.",
+  "candidate_predictions_generated": false,
+  "costs": {
+    "bytes_hashed": 4603792924,
+    "input_hashing_seconds_nested": 1.1659386809915304,
+    "internal_seconds_before_run_write": 6.282434528693557,
+    "peak_rss_kib": 4349508
+  },
+  "counts": {
+    "baselines": 836,
+    "completed_fits": 0,
+    "events": 38567,
+    "groups": 145,
+    "heldout_metrics": 0,
+    "heldout_records": 4,
+    "learned_prediction_paths": 0,
+    "records": 418,
+    "training_groups": 144,
+    "training_records": 414,
+    "verified_hashes": 6450
+  },
+  "failure_independently_reproduced": true,
+  "failure_sha256": "b2b7e590681724edcccdfa68e0a184df86aa20401da9d543b43eb8f4e973e439",
+  "gradient_max_abs_difference": 0.0,
+  "heldout_group": "idmt:classical_1",
+  "independent_gradient_inf": 4.086367383963896e-06,
+  "neural_forward_calls": 0,
+  "observation_audit": {
+    "counts": {
+      "events": 38567,
+      "groups": 145,
+      "record_count": 418,
+      "zero_full_support_records": 26
+    },
+    "large_feature_payload_rehashed": false,
+    "run": "results/whole_change/cell_identity_observation_audit/run.json",
+    "run_sha256": "05d826722d0bce309878672348bf9be2e75f14a4ed930a06105f608898ab9c36",
+    "scope": "Relies on the completed observation/target audit for raw feature payloads; current training, fit, prediction, reference and evaluation bytes are verified again here.",
+    "verified_hashes": "results/whole_change/cell_identity_observation_audit/verified_hashes.json",
+    "verified_hashes_sha256": "0174ba410f565fe5a6315e55cc5fb308762379218de20d26a52080dbbda6dbe1"
+  },
+  "optimization_calls": 0,
+  "schema": "cell_identity_failure_audit_v1",
+  "sources": {
+    "docs/research/whole_change_2026-12-08/cell_identity_failure_audit.py": "659eef677f32c3f1595fe7eb05247a761ac74aa1a6fe324b6e247570efc4a90f",
+    "docs/research/whole_change_2026-12-08/cell_identity_fit_audit.py": "d56ec69adf6e2a64b00c1b664a909d30f499d8cb69ba08f4a1e9ce29cf74dd84",
+    "tests/test_cell_identity_failure_audit.py": "68a5854a2acf97e226b42a4f416ef9b16952ab69aad6f8003e4ff3a9e4daafdd"
+  },
+  "status": "passed",
+  "study_absolute": "/home/cx/Documents/csc475/Proj/results/whole_change/cell_identity",
+  "study_freeze_sha256": "c8fd12804d13b0132a76b3d1e8f13cbcebd2d835f95ceb15fd345e95ce509051",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_overlap_anchor_observe.py",
+    "tests/test_overlap_anchor_annotate.py"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 0.7589091993868351,
+  "stdout": ".....................................................................    [100%]\n69 passed in 0.63s\n",
+  "stderr": "",
+  "sources": {
+    "docs/research/whole_change_2026-12-08/overlap_anchor_observe.py": "45b4646c8c1647675c8c4b07b0f57de934b76ee863cbc3bd328d043d12e12ed5",
+    "tests/test_overlap_anchor_observe.py": "4a786463d063a70b0c162b2ffbc35e5289d40b23468e3065bd988c541e7e985d",
+    "docs/research/whole_change_2026-12-08/overlap_anchor_protocol.md": "1241e5974c416fc435fab08c2bb1937eabcf0126ba77a8d5efa71003e4cb0430",
+    "docs/research/whole_change_2026-12-08/overlap_anchor_annotate.py": "4bf7020b3031f6c9228eee40fef8fc453b7b9aa602675bfb351736e9160c7302",
+    "tests/test_overlap_anchor_annotate.py": "f31d759f9b9e4d2cd0ae85518773cb1a0b1c2a97ca5e480781d7872cdacd32a1",
+    "chordrec/__init__.py": "f242968d4b9b58eee319ae174882ba7bdce0b059c27500a218ce76d704f73d0f",
+    "chordrec/strum_external.py": "44863db23868d03189782fffcb836ece13897843d7ebc8b43566da811522f283",
+    "chordrec/model.py": "b8cbface3a4e2156b5f82e0874df7f11a6dcb47e015b3713917e854f2f54d844",
+    "chordrec/audio.py": "9036fce85a17ab723b7e10b9b148a9d93c04315da341bc92f211013e07f9bf35",
+    "chordrec/strum_metrics.py": "48cbe808d0274e9b4a3e53a435fae4ac98d2563d06d20dc7feeec3f0bb0643b8",
+    "chordrec/evaluate.py": "c601b0a9f75560f71ddda3c3ae373161fcad4af2ac138b092c633fc22495cdd8",
+    "chordrec/data.py": "b80759287094851bd618b322a79ea6ca1396411a8f96b621381012ad2866d880",
+    "chordrec/regions.py": "c05e4b3e0b086d5a58fe67c2c61f95ac081a0684c47e7704088145511cd1570c"
+  },
+  "sources_unchanged": true
+}

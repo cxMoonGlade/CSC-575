@@ -1,0 +1,32 @@
+{
+  "cost_scope": "This formal regrouping only. Earlier exploratory table reads were not timed; this is not complete research analysis cost. External GNU time includes startup/final output. No historical input inventory was rehashed.",
+  "costs_nested": {
+    "formal_regroup_seconds": 0.0289840716868639,
+    "input_hash_and_marker_read_seconds": 0.01446579024195671,
+    "summary_parse_seconds": 0.14306462742388248,
+    "summary_write_seconds": 0.08473038487136364
+  },
+  "coverage": {
+    "all_ABA_role_rows_in_input": 11730,
+    "annotation_records_individually_reread": 0,
+    "group_rows_consumed": 580,
+    "old_action_cases": 37,
+    "primary_rows": 64
+  },
+  "input_freeze_sha256_from_marker": "8463013771a3a637c7a4d3d4559267b38340ec7ded36c541bcb2d2d9e5425c73",
+  "input_ledger": "results/whole_change/overlap_anchor/annotation_complete.json",
+  "inputs": {
+    "results/whole_change/overlap_anchor/annotation_complete.json": "45d0fb48f7ebf74d7471ae0cfc0fc8fee66a671def41ce5e346f0dc2e3b854c1",
+    "results/whole_change/overlap_anchor/annotations/summaries.json": "be615fb4db2307249c6dc0cd034c4a804207d75f009346f114268b1306dab8c6"
+  },
+  "internal_seconds_before_run_write": 0.2745181918144226,
+  "numpy_version": "2.5.4",
+  "output_sha256": {
+    "input_hashes.json": "4a9bd77c63b8288d34d9a59fc121c3122ace908fff62975a6fa285c55d3c1657",
+    "summary.json": "0d93f0a40fa3d9d27cda0d28bafa6ae97d6ddf98de690d689c8f8a1e761aa7bf"
+  },
+  "python": "3.13.13 | packaged by conda-forge | (main, Apr  8 2026, 02:00:33) [GCC 14.3.0]",
+  "script": "docs/research/whole_change_2026-12-08/overlap_anchor_interpretation.py",
+  "script_sha256": "13691f0aebac0460d74d2e3859b6b6c516c5870cad386a359e4b5a4182258c21",
+  "status": "complete"
+}

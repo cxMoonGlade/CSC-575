@@ -1,0 +1,402 @@
+{
+  "comparisons": [
+    {
+      "first": "projection_viterbi",
+      "second": "hybrid_joint_calibrated",
+      "first_metrics": {
+        "audio_files": 16,
+        "scoreable_seconds": 914.1696145124718,
+        "correct_seconds": 859.2256235827663,
+        "duration_accuracy": 0.9398973778416304,
+        "stable_seconds": 856.9696145124711,
+        "stable_switches": 119,
+        "stable_switches_per_minute": 8.33168396998759,
+        "change_matches": 144,
+        "change_reference_count": 270,
+        "change_predicted_count": 265,
+        "change_recall": 0.5333333333333333,
+        "change_precision": 0.5433962264150943,
+        "change_f1": 0.5383177570093458,
+        "change_mae_seconds": 0.06235496976568469,
+        "change_mean_signed_error_seconds": -0.056855788611741676
+      },
+      "second_metrics": {
+        "audio_files": 16,
+        "scoreable_seconds": 914.1696145124718,
+        "correct_seconds": 864.1100889725209,
+        "duration_accuracy": 0.945240440345802,
+        "stable_seconds": 856.9696145124711,
+        "stable_switches": 84,
+        "stable_switches_per_minute": 5.881188684697122,
+        "change_matches": 177,
+        "change_reference_count": 270,
+        "change_predicted_count": 280,
+        "change_recall": 0.6555555555555556,
+        "change_precision": 0.6321428571428571,
+        "change_f1": 0.6436363636363637,
+        "change_mae_seconds": 0.015017484502446273,
+        "change_mean_signed_error_seconds": 0.006692205598633156
+      },
+      "common_boundaries": {
+        "matched_by_both": 132,
+        "only_first_matched": 12,
+        "only_second_matched": 45,
+        "first_mae_seconds": 0.06127396413110765,
+        "second_mae_seconds": 0.013735797283190887,
+        "first_bias_seconds": -0.055306809592524625,
+        "second_bias_seconds": 0.007906971191741434,
+        "first_closer": 10,
+        "second_closer": 122
+      },
+      "accuracy_resampling": {
+        "performances": 8,
+        "resamples": 10000,
+        "seed": 20261204,
+        "accuracy_delta": 0.005343062504171618,
+        "percentile_2_5": -0.004687213270658356,
+        "percentile_97_5": 0.015930440176219033,
+        "interpretation": "Descriptive performance-resampling interval; paired channels stay together. Performer independence has not been established."
+      },
+      "paired_performances": [
+        {
+          "recording": "recording_2007",
+          "accuracy_delta": -0.005582553265306989,
+          "stable_rate_delta": 0.5359330338913839,
+          "labelled_recall_delta": -0.02631578947368418
+        },
+        {
+          "recording": "recording_2009",
+          "accuracy_delta": 0.0034011359273676822,
+          "stable_rate_delta": -0.5009610272768175,
+          "labelled_recall_delta": 0.04166666666666663
+        },
+        {
+          "recording": "recording_2022",
+          "accuracy_delta": -0.001561585870095028,
+          "stable_rate_delta": -0.5422522280295627,
+          "labelled_recall_delta": 0.045454545454545414
+        },
+        {
+          "recording": "recording_4001",
+          "accuracy_delta": 0.0187984469279876,
+          "stable_rate_delta": -9.248978504174813,
+          "labelled_recall_delta": 0.4473684210526316
+        },
+        {
+          "recording": "recording_4003",
+          "accuracy_delta": 0.03366316794260715,
+          "stable_rate_delta": -9.299888852868992,
+          "labelled_recall_delta": 0.4473684210526315
+        },
+        {
+          "recording": "recording_4004",
+          "accuracy_delta": -0.01746623081792542,
+          "stable_rate_delta": -3.3978557809263967,
+          "labelled_recall_delta": 0.06666666666666665
+        },
+        {
+          "recording": "recording_4014",
+          "accuracy_delta": 0.014566112232937023,
+          "stable_rate_delta": -2.3848924364839883,
+          "labelled_recall_delta": 0.11764705882352944
+        },
+        {
+          "recording": "recording_4023",
+          "accuracy_delta": -0.0068720957260830495,
+          "stable_rate_delta": 5.108300956878685,
+          "labelled_recall_delta": -0.17391304347826086
+        }
+      ],
+      "performances_improved_accuracy": 4,
+      "performances_worsened_accuracy": 4
+    },
+    {
+      "first": "hybrid_librosa_calibrated",
+      "second": "hybrid_joint_calibrated",
+      "first_metrics": {
+        "audio_files": 16,
+        "scoreable_seconds": 914.1696145124718,
+        "correct_seconds": 861.8880272108844,
+        "duration_accuracy": 0.9428097516351283,
+        "stable_seconds": 856.9696145124711,
+        "stable_switches": 123,
+        "stable_switches_per_minute": 8.611740574020786,
+        "change_matches": 141,
+        "change_reference_count": 270,
+        "change_predicted_count": 271,
+        "change_recall": 0.5222222222222223,
+        "change_precision": 0.5202952029520295,
+        "change_f1": 0.5212569316081331,
+        "change_mae_seconds": 0.02632990784966411,
+        "change_mean_signed_error_seconds": 0.0003267879255714388
+      },
+      "second_metrics": {
+        "audio_files": 16,
+        "scoreable_seconds": 914.1696145124718,
+        "correct_seconds": 864.1100889725209,
+        "duration_accuracy": 0.945240440345802,
+        "stable_seconds": 856.9696145124711,
+        "stable_switches": 84,
+        "stable_switches_per_minute": 5.881188684697122,
+        "change_matches": 177,
+        "change_reference_count": 270,
+        "change_predicted_count": 280,
+        "change_recall": 0.6555555555555556,
+        "change_precision": 0.6321428571428571,
+        "change_f1": 0.6436363636363637,
+        "change_mae_seconds": 0.015017484502446273,
+        "change_mean_signed_error_seconds": 0.006692205598633156
+      },
+      "common_boundaries": {
+        "matched_by_both": 131,
+        "only_first_matched": 10,
+        "only_second_matched": 46,
+        "first_mae_seconds": 0.026279967457720467,
+        "second_mae_seconds": 0.01370569487110452,
+        "first_bias_seconds": -0.0013733534126124242,
+        "second_bias_seconds": 0.006119227682649256,
+        "first_closer": 29,
+        "second_closer": 102
+      },
+      "accuracy_resampling": {
+        "performances": 8,
+        "resamples": 10000,
+        "seed": 20261204,
+        "accuracy_delta": 0.0024306887106739367,
+        "percentile_2_5": -0.0065817194789523645,
+        "percentile_97_5": 0.011093971935923985,
+        "interpretation": "Descriptive performance-resampling interval; paired channels stay together. Performer independence has not been established."
+      },
+      "paired_performances": [
+        {
+          "recording": "recording_2007",
+          "accuracy_delta": -0.0018173244857869753,
+          "stable_rate_delta": -0.5359330338913857,
+          "labelled_recall_delta": 0.026315789473684237
+        },
+        {
+          "recording": "recording_2009",
+          "accuracy_delta": 0.0007154983274976212,
+          "stable_rate_delta": -0.5009610272768175,
+          "labelled_recall_delta": 0.04166666666666663
+        },
+        {
+          "recording": "recording_2022",
+          "accuracy_delta": -0.009169031314584464,
+          "stable_rate_delta": 1.0845044560591264,
+          "labelled_recall_delta": -0.09090909090909094
+        },
+        {
+          "recording": "recording_4001",
+          "accuracy_delta": 0.014964279279773951,
+          "stable_rate_delta": -8.1608633860366,
+          "labelled_recall_delta": 0.39473684210526316
+        },
+        {
+          "recording": "recording_4003",
+          "accuracy_delta": 0.023906406769560462,
+          "stable_rate_delta": -6.5646274255545825,
+          "labelled_recall_delta": 0.3157894736842105
+        },
+        {
+          "recording": "recording_4004",
+          "accuracy_delta": -0.02314001583815606,
+          "stable_rate_delta": -2.718284624741117,
+          "labelled_recall_delta": 0.033333333333333326
+        },
+        {
+          "recording": "recording_4014",
+          "accuracy_delta": 0.006061354750163006,
+          "stable_rate_delta": -1.7886693273629912,
+          "labelled_recall_delta": 0.08823529411764708
+        },
+        {
+          "recording": "recording_4023",
+          "accuracy_delta": 0.0031519270034775504,
+          "stable_rate_delta": -2.837944976043712,
+          "labelled_recall_delta": 0.10869565217391303
+        }
+      ],
+      "performances_improved_accuracy": 5,
+      "performances_worsened_accuracy": 3
+    },
+    {
+      "first": "joint_model",
+      "second": "hybrid_joint_calibrated",
+      "first_metrics": {
+        "audio_files": 16,
+        "scoreable_seconds": 914.1696145124718,
+        "correct_seconds": 909.8875614574599,
+        "duration_accuracy": 0.9953159096659591,
+        "stable_seconds": 856.9696145124711,
+        "stable_switches": 0,
+        "stable_switches_per_minute": 0.0,
+        "change_matches": 270,
+        "change_reference_count": 270,
+        "change_predicted_count": 285,
+        "change_recall": 1.0,
+        "change_precision": 0.9473684210526315,
+        "change_f1": 0.972972972972973,
+        "change_mae_seconds": 0.014576571805336593,
+        "change_mean_signed_error_seconds": 0.00597772697134059
+      },
+      "second_metrics": {
+        "audio_files": 16,
+        "scoreable_seconds": 914.1696145124718,
+        "correct_seconds": 864.1100889725209,
+        "duration_accuracy": 0.945240440345802,
+        "stable_seconds": 856.9696145124711,
+        "stable_switches": 84,
+        "stable_switches_per_minute": 5.881188684697122,
+        "change_matches": 177,
+        "change_reference_count": 270,
+        "change_predicted_count": 280,
+        "change_recall": 0.6555555555555556,
+        "change_precision": 0.6321428571428571,
+        "change_f1": 0.6436363636363637,
+        "change_mae_seconds": 0.015017484502446273,
+        "change_mean_signed_error_seconds": 0.006692205598633156
+      },
+      "common_boundaries": {
+        "matched_by_both": 177,
+        "only_first_matched": 93,
+        "only_second_matched": 0,
+        "first_mae_seconds": 0.015017484502446273,
+        "second_mae_seconds": 0.015017484502446273,
+        "first_bias_seconds": 0.006692205598633156,
+        "second_bias_seconds": 0.006692205598633156,
+        "first_closer": 0,
+        "second_closer": 0
+      },
+      "accuracy_resampling": {
+        "performances": 8,
+        "resamples": 10000,
+        "seed": 20261204,
+        "accuracy_delta": -0.050075469320156885,
+        "percentile_2_5": -0.10656325655529347,
+        "percentile_97_5": -0.015314742145890571,
+        "interpretation": "Descriptive performance-resampling interval; paired channels stay together. Performer independence has not been established."
+      },
+      "paired_performances": [
+        {
+          "recording": "recording_2007",
+          "accuracy_delta": -0.04699561407932373,
+          "stable_rate_delta": 13.398325847284616,
+          "labelled_recall_delta": -0.6052631578947368
+        },
+        {
+          "recording": "recording_2009",
+          "accuracy_delta": -0.021765324544259834,
+          "stable_rate_delta": 4.508649245491353,
+          "labelled_recall_delta": -0.375
+        },
+        {
+          "recording": "recording_2022",
+          "accuracy_delta": -0.028330656384025765,
+          "stable_rate_delta": 5.42252228029563,
+          "labelled_recall_delta": -0.36363636363636365
+        },
+        {
+          "recording": "recording_4001",
+          "accuracy_delta": -0.014950229569503093,
+          "stable_rate_delta": 1.6321726772073202,
+          "labelled_recall_delta": -0.07894736842105265
+        },
+        {
+          "recording": "recording_4003",
+          "accuracy_delta": 0.0,
+          "stable_rate_delta": 0.0,
+          "labelled_recall_delta": 0.0
+        },
+        {
+          "recording": "recording_4004",
+          "accuracy_delta": -0.25430102266148347,
+          "stable_rate_delta": 0.0,
+          "labelled_recall_delta": -0.5333333333333333
+        },
+        {
+          "recording": "recording_4014",
+          "accuracy_delta": -0.0029141510468583265,
+          "stable_rate_delta": 0.5962231091209971,
+          "labelled_recall_delta": 0.0
+        },
+        {
+          "recording": "recording_4023",
+          "accuracy_delta": -0.06926329586387903,
+          "stable_rate_delta": 20.43320382751474,
+          "labelled_recall_delta": -0.7391304347826086
+        }
+      ],
+      "performances_improved_accuracy": 0,
+      "performances_worsened_accuracy": 7
+    }
+  ],
+  "complementarity": [
+    {
+      "first": "projection_viterbi",
+      "second": "onset_segments",
+      "both_correct_seconds": 835.4555328798185,
+      "only_a_correct_seconds": 23.77009070294769,
+      "only_b_correct_seconds": 10.396848072562436,
+      "both_wrong_seconds": 44.547142857142944,
+      "scoreable_seconds": 914.1696145124715,
+      "reference_selected_accuracy": 0.9512703746110617,
+      "gain_over_best_pooled_label_accuracy": 0.011372996769431109
+    },
+    {
+      "first": "projection_viterbi",
+      "second": "joint_model",
+      "both_correct_seconds": 856.1335458597249,
+      "only_a_correct_seconds": 3.092077723041292,
+      "only_b_correct_seconds": 53.754015597734956,
+      "both_wrong_seconds": 1.1899753319704218,
+      "scoreable_seconds": 914.1696145124715,
+      "reference_selected_accuracy": 0.9986982991853157,
+      "gain_over_best_pooled_label_accuracy": 0.003382389519356611
+    },
+    {
+      "first": "projection_viterbi",
+      "second": "hybrid_joint_calibrated",
+      "both_correct_seconds": 848.9953531924881,
+      "only_a_correct_seconds": 10.230270390278017,
+      "only_b_correct_seconds": 15.11473578003264,
+      "both_wrong_seconds": 39.82925514967273,
+      "scoreable_seconds": 914.1696145124715,
+      "reference_selected_accuracy": 0.9564312196365072,
+      "gain_over_best_pooled_label_accuracy": 0.011190779290705137
+    },
+    {
+      "first": "onset_segments",
+      "second": "joint_model",
+      "both_correct_seconds": 844.1864155779648,
+      "only_a_correct_seconds": 1.6659653744162486,
+      "only_b_correct_seconds": 65.70114587949517,
+      "both_wrong_seconds": 2.6160876805954647,
+      "scoreable_seconds": 914.1696145124715,
+      "reference_selected_accuracy": 0.9971382907076927,
+      "gain_over_best_pooled_label_accuracy": 0.0018223810417334013
+    },
+    {
+      "first": "onset_segments",
+      "second": "hybrid_joint_calibrated",
+      "both_correct_seconds": 833.7313032461159,
+      "only_a_correct_seconds": 12.121077706265085,
+      "only_b_correct_seconds": 30.378785726404967,
+      "both_wrong_seconds": 37.93844783368568,
+      "scoreable_seconds": 914.1696145124715,
+      "reference_selected_accuracy": 0.9584995527838472,
+      "gain_over_best_pooled_label_accuracy": 0.013259112438044935
+    },
+    {
+      "first": "joint_model",
+      "second": "hybrid_joint_calibrated",
+      "both_correct_seconds": 863.3201291001088,
+      "only_a_correct_seconds": 46.567432357351315,
+      "only_b_correct_seconds": 0.7899598724122647,
+      "both_wrong_seconds": 3.492093182599449,
+      "scoreable_seconds": 914.1696145124715,
+      "reference_selected_accuracy": 0.9961800380069934,
+      "gain_over_best_pooled_label_accuracy": 0.0008641283410339225
+    }
+  ]
+}

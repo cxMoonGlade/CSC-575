@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "sources": {
+    "docs/research/whole_change_2026-12-08/edge_destination.py": "c41092e9c3b7e8bc3a63361934ffa8bc34d8a9ab9c42ed83173839e6cb47333a",
+    "docs/research/whole_change_2026-12-08/edge_reliability.py": "1c2efffb4f05da8db329b342e36964d87909f613eb364d5041c82960e696b036",
+    "docs/research/whole_change_2026-12-08/edge_destination_protocol.md": "4371402c5c59e88b0367012cc3054a455f33919e5970c8317c08d98c80831329",
+    "tests/test_edge_destination.py": "7d20431810b4dc721d0a6160c40546425140aba905bc4c7f0549f1665063a427",
+    "chordrec/model.py": "b8cbface3a4e2156b5f82e0874df7f11a6dcb47e015b3713917e854f2f54d844"
+  },
+  "sources_unchanged": true,
+  "process_wall_seconds": 0.5469808727502823,
+  "command": [
+    "/home/cx/Documents/csc475/Proj/../.venv-strumming/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_edge_destination.py",
+    "--junitxml=/home/cx/Documents/csc475/Proj/results/whole_change/edge_destination_pre_execution_tests/junit.xml"
+  ],
+  "process_exit_status": 0,
+  "tests": 18,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0
+}

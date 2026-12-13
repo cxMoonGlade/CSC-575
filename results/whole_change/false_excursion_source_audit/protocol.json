@@ -1,0 +1,13 @@
+{
+  "source_scope": "All 13 reference-defined false excursions among 397 ABA runs on the existing 40 exposed performances; paired channels are dependent observations.",
+  "selection": "excursion_category == false_excursion in the saved run_rows.csv; no additional selection or exclusion",
+  "windows": "All samples in each saved left, middle and right neural run, ceil(start*sr):ceil(end*sr), on both native channels; no resampling",
+  "transform": "Arithmetic channel mean only if multichannel, float64, no normalization or filtering, np.hanning(N), real FFT zero-padded to the smallest power of two >=2N",
+  "peaks": "Top20 local maxima from65to2095Hz, three-bin log-parabolic interpolation, sorted by raw magnitude then frequency",
+  "harmonics": "For each peak report the closest integer multiple2..8 of a lower retained peak and the continuous cents residual; no fundamental identification",
+  "support": "Hann weights attenuate run edges. Full-run spectra show weighted aggregate components and cannot establish temporal constancy within a run. Native sr/N resolutions differ across runs; zero padding adds interpolation, not information.",
+  "interpretation": "Reference-defined errors are not independently adjudicated acoustic errors. No new chord predictions, selectors, thresholds, reference edits or unused recordings.",
+  "cases": 13,
+  "windows_expected": 78,
+  "source_tracks": 10
+}

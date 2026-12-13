@@ -1,0 +1,45 @@
+{
+  "R2_completed_phases_seconds": {
+    "baseline_materialization_seconds": 0.5216602049767971,
+    "fit_storage_seconds": 0.13600954227149487,
+    "fitting_and_reference_numerics_seconds": 3.4155616499483585,
+    "heldout_prediction_seconds": 0.09085035882890224,
+    "prediction_storage_seconds": 0.024069814011454582,
+    "unlabelled_group_statistics_and_storage_seconds": 4.27116733789444,
+    "whitening_and_training_transform_seconds": 5.7056980933994055
+  },
+  "R2_failed_internal_seconds": 16.755280699580908,
+  "R2_failing_fit_seconds": 0.5242206007242203,
+  "accepted_fit_seconds_sum_nested": 3.3098686393350363,
+  "global_research_cost_complete": false,
+  "processes": {
+    "R1_failed_fit": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 10.4,
+      "exit_status": 1.0,
+      "max_rss_kib": 4830932.0,
+      "path": "results/whole_change/cell_identity_fit_predict_time.txt",
+      "system_seconds": 3.18,
+      "user_seconds": 10.42
+    },
+    "R2_failed_fit": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 17.54,
+      "exit_status": 1.0,
+      "max_rss_kib": 5306472.0,
+      "path": "results/whole_change/cell_identity_r2_fit_predict_time.txt",
+      "system_seconds": 3.07,
+      "user_seconds": 20.12
+    },
+    "R2_prepare": {
+      "complete_cpu_wall_rss_exit": true,
+      "elapsed_seconds": 2.07,
+      "exit_status": 0.0,
+      "max_rss_kib": 120884.0,
+      "path": "results/whole_change/cell_identity_r2_prepare_time.txt",
+      "system_seconds": 0.36,
+      "user_seconds": 4.83
+    }
+  },
+  "scope": "R1 and R2 failed fit attempts plus R2 preparation; nested phases are not added to process wall. Prior extraction and observation/target audit remain linked separately. This audit's outer timer is published after exit; no total historical or deployment-cost completeness claim."
+}
