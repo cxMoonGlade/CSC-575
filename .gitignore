@@ -1,27 +1,9 @@
 .venv/
 __pycache__/
 .pytest_cache/
-.ipynb_checkpoints/
 *.pyc
-*.zip
-# Downloaded datasets, third-party code, and literature remain local.
-docs/archives/
-docs/datasets/
-docs/code/
-docs/papers/
-docs/research/papers/
-
-# Report build intermediates.
-report/*.aux
-report/*.log
-report/*.blg
-report/*.bbl
-report/*.out
-report/*.toc
-report/*.fls
-report/*.fdb_latexmk
-report/*.synctex.gz
-
-# Raw runs stay local. Git retains the selected report inputs and demos.
+# Local datasets, cached experiments and build files shared with dev.
+/docs/
 /results/
+/report/
 /runs/
