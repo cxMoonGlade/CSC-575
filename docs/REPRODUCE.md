@@ -86,14 +86,10 @@ PY
 
 For other audio, `chordrec.strum_external` writes event times and 24 chord scores to `events.npz`. Pass the output of `chordrec.projection.extract_projected_features` and the event times to `projection_ranks`. Supply the resulting ranks and the unchanged event scores to `predict`.
 
-The original fitting workflow depended on earlier observations, references and audit records. The local `dev` branch includes the prepared arrays for all 418 files. To use them with `main` without switching branches, extract just these inputs.
+### Fitting the sequence models on `dev`
 
-```bash
-study=results/whole_change/structured_sequence
-inputs=$(mktemp -d)
-git archive dev "$study/manifest.json" "$study/observations" "$study/targets" | tar -x -C "$inputs"
-```
+The `main` recognizer reads saved coefficients. The `dev` branch includes the fitting code and prepared observations and targets for all 418 files. From the root of `dev` in the Python 3.12 environment, call `chordrec.structured_sequence.fit_fold("results/whole_change/structured_sequence", fold)` with a fold number from 0 to 4. It fits both models using only training targets and returns the coefficients and held-out paths.
 
-In the Python 3.12 environment, `chordrec.structured_sequence.fit_fold(study_directory, fold)` takes the extracted directory `$inputs/$study` and a fold number from 0 to 4. It fits both models using only training targets and returns their coefficients and held-out paths. The [conditional loss](../results/whole_change/structured_sequence/evaluation/summary.json) and [full-output scores](../results/whole_change/structured_sequence/full_output/summary.json) come from the original evaluation. All 418 files had been examined previously.
+The [conditional loss](../results/whole_change/structured_sequence/evaluation/summary.json) and [full-output scores](../results/whole_change/structured_sequence/full_output/summary.json) come from the original evaluation. All 418 files had been examined previously.
 
 The full workflow, original checks and writing audits remain on `dev` under `docs/research/whole_change_2026-12-08/` and `docs/course_completion_2026-12-09/`. The historical checks also need local caches. Replaying the saved design supplies no new independent test data.
