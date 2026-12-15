@@ -4,9 +4,13 @@ Start at [`recognize()`](chordrec/note_predict.py). Each run takes one guitar re
 
 | Stage | Code to open | How the recognizer chooses a chord |
 | --- | --- | --- |
-| 1. Templates | [templates.py](chordrec/templates.py) | Project each frame onto 60 notes. Fold the notes into 12 pitch classes (chroma) and score 24 triads. Viterbi decoding penalizes each change by four points. |
+| 1. Templates | [templates.py](chordrec/templates.py) | Compute 12 pitch classes from the STFT. Pick the major or minor triad with the highest cosine similarity in each frame. |
 | 2. Frozen network | [neural.py](chordrec/neural.py) | The [Klangio model](https://github.com/Klangio/guitar-strumming-transcription/tree/929e403f3256b055c1eea27064ae39f36905359e) detects strums and scores 24 chords. Pick the highest score at each strum. |
-| 3. Learned sequence | [structured_sequence.py](chordrec/structured_sequence.py) | Keep Stage 2 strum times and scores. Rank the changes in average chroma between adjacent strums. Viterbi decoding uses these ranks and the learned weights to choose a chord sequence. |
+| 3. Learned sequence | [structured_sequence.py](chordrec/structured_sequence.py) | Keep Stage 2 strum times and scores. Recompute projected chroma from the WAV using the 60 note profiles used in training. Viterbi decoding combines the network scores and the ranks of changes in projected chroma. |
+
+Stage 1 follows the [FMP §5.2 STFT example](https://www.audiolabs-erlangen.de/resources/MIR/FMP/C5/C5S2_ChordRec_Templates.html). At 22,050 Hz a 4,096-sample Hann window advances by 2,048 samples. The recognizer applies log compression to the power spectrum and computes L2-normalized chroma at fixed tuning. It assigns `N` when the chroma norm before normalization falls below 0.0001. Each frame is classified independently.
+
+Stage 1 is a teaching baseline. The report on `dev` evaluated a separate projection baseline with a four-point switch penalty. See commit `f2a563d` for the earlier walkthrough implementation. Stage 3 still uses an 8,192-sample window and a 512-sample hop for its own features.
 
 ## Run a recording
 

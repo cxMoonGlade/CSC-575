@@ -4,7 +4,7 @@ import numpy as np
 import soundfile as sf
 
 from .neural import neural_events
-from .structured_sequence import predict, projection_ranks
+from .structured_sequence import predict, projected_features, projection_ranks
 from .templates import LABELS, decode, features
 
 
@@ -16,15 +16,15 @@ def recognize(audio, *, network=None, fit=None):
     duration = len(samples) / rate
 
     if network is None:
-        edges, chroma, rms = features(samples, rate)
-        path = decode(chroma, rms)
+        edges, chroma = features(samples, rate)
+        path = decode(chroma)
         return intervals(edges[:-1], path, duration)
 
     starts, scores = neural_events(samples, rate, network)
     if fit is None:
         path = scores.argmax(axis=1)
     else:
-        edges, chroma, _ = features(samples, rate)
+        edges, chroma = projected_features(samples, rate)
         ranks = projection_ranks(edges, chroma, starts)
         path = predict(scores, ranks, fit["theta"], fit["center"]["mean"])
     return intervals(starts, path, duration)
