@@ -4,7 +4,7 @@ import numpy as np
 import soundfile as sf
 
 from .neural import neural_events
-from .structured_sequence import predict, projected_features, projection_ranks
+from .structured_sequence import change_ranks, predict
 from .templates import LABELS, decode, features
 
 
@@ -20,12 +20,14 @@ def recognize(audio, *, network=None, fit=None):
         path = decode(chroma)
         return intervals(edges[:-1], path, duration)
 
+    if fit is not None and fit.get("feature") != "chroma_stft_fmp":
+        raise ValueError("Use a Stage 3 fit trained on Stage 1 chroma. For old fits use commit d7b557e.")
     starts, scores = neural_events(samples, rate, network)
     if fit is None:
         path = scores.argmax(axis=1)
     else:
-        edges, chroma = projected_features(samples, rate)
-        ranks = projection_ranks(edges, chroma, starts)
+        edges, chroma = features(samples, rate)
+        ranks = change_ranks(edges, chroma, starts)
         path = predict(scores, ranks, fit["theta"], fit["center"]["mean"])
     return intervals(starts, path, duration)
 
