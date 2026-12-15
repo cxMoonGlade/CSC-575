@@ -76,3 +76,5 @@ data="$main/runs/standard_chroma_2026-12-15"
 "$py" experiments/standard_chroma/error_analysis.py --main "$main" --data "$data" --output "$(mktemp -d)/comparison"
 "$py" -m pytest -q tests/test_selective_edits.py tests/test_strum_metrics.py tests/test_structured_sequence.py
 ```
+
+The [follow-up classifier](RESCORE.md) considers all 24 chords at each strum and records gains and losses against the selective rule.
