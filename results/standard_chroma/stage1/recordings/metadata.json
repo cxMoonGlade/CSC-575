@@ -1,0 +1,23 @@
+{
+  "main_commit": "d7b557ec0061f7cf8d94a4e683df267d530434e8",
+  "main_sha256": {
+    "__init__.py": "327a6ae58072d663fce09993e96dd2d11ba21b4be7b3d2ea69c063a887adcf0b",
+    "__main__.py": "850689781ea0700888a3147ffd00506825edc5e9f1898bc8dc1708f01c6b7e64",
+    "neural.py": "2a0c2e4d29d3e7c36fa6e9102794b43ded071e04594dda16666321aedf991c36",
+    "note_predict.py": "085e2395247acdb6485597d1f6eeb1da527ae71621d55aed939589103c99379b",
+    "structured_sequence.py": "4330471a4bc818cb564594428a007c1d5b20c6e739e757c4a4166f3c93b379db",
+    "templates.py": "8ba0f970c8c694cabf5c86791a5b7d1574b64693f4d42374997049d93bb05788"
+  },
+  "driver_sha256": "995f0523184f8a6d27514526fec216916b955aa3ee9ffffff382df0f5265d273",
+  "archive_sha256": {
+    "guitarset_dev": "c69bc73b741ef325376bf89b29ef3ea5ba3eba420c046de36246f19290703ab5",
+    "idmt_fast": "40cc1110490788356cd4c7251dfc7c60615dc612d71909af3c34f37504cbd9c1",
+    "idmt_slow": "3f07a988fb3736c13976f6eb1820555a79ac5a824d688333426b2f251b8dbe0a",
+    "klangio_dev": "02bfa4baec474ca1d8fde71e4b08e7f39f4f9cbab1cd9214e90c4485536632dc",
+    "klangio_confirmation": "05b4e01a4ff026bff36d26e168c497bf17f47c5674321a2b7dcdea4e05910dec"
+  },
+  "inference": "Stage 1 recognize(audio) with default arguments. No training, tuning or decoding penalty.",
+  "runtime": "Seconds per call including audio read, after one warmup. Serial with one BLAS thread.",
+  "scoring": "Pooled duration accuracy. The GuitarSet development split uses progressions 1 and 2. GuitarSet and IDMT include reference N. Their root scores exclude N. Klangio excludes N, gaps and unsupported labels. Each performance has two channels. Labelled changes have 100 ms tolerance and stable interiors have 100 ms margins.",
+  "archive": "The controls are prior results. Blank fields indicate unreported or inapplicable metrics. Klangio confirmation is the previously evaluated split."
+}
