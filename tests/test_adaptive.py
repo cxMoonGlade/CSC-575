@@ -65,3 +65,25 @@ def test_original_groups_and_net_time():
             net = float(r[method + "_recovered"]) - float(r[method + "_spoiled"])
             assert abs(diff - net) < 1e-7
 
+
+def test_strata_and_pooled_time_match_recordings():
+    folder = ROOT / "results/standard_chroma/adaptive"
+
+    def read(name):
+        with (folder / (name + ".csv")).open() as stream:
+            return list(csv.DictReader(stream))
+
+    files, bins = read("per_recording"), read("strata")
+    for summary in read("summary"):
+        ds, method = summary["dataset"], summary["method"]
+        members = [r for r in files if r["dataset"] == ds]
+        correct = sum(float(r[method + "_seconds"]) for r in members)
+        support = sum(float(r["scoreable_seconds"]) for r in members)
+        assert abs(correct / support - float(summary["duration_accuracy"])) < 1e-10
+        if method != "adaptive":
+            continue
+        strata = [r for r in bins if r["dataset"] == ds]
+        assert len(strata) == 4
+        for field in ("spoiled", "recovered"):
+            total = sum(float(r["adaptive_" + field]) for r in members)
+            assert abs(total - sum(float(r[field]) for r in strata)) < 1e-7

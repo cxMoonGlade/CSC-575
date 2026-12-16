@@ -169,4 +169,3 @@ if __name__ == "__main__":
         parser.add_argument("--" + name, type=Path, required=True)
     args = parser.parse_args()
     run(args.main, args.data, args.output)
-
