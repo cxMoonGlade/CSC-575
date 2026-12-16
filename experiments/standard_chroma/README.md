@@ -78,3 +78,5 @@ data="$main/runs/standard_chroma_2026-12-15"
 ```
 
 The [follow-up classifier](RESCORE.md) considers all 24 chords at each strum and records gains and losses against the selective rule.
+
+The [disagreement study](ADAPTIVE.md) compares a fixed choice with selectors that use the current strum or the full recording.
