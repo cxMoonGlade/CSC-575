@@ -1,4 +1,4 @@
-"""Recognize chords in a guitar recording and merge consecutive labels."""
+# Recognize chords in a guitar recording and merge consecutive labels.
 
 import numpy as np
 import soundfile as sf
@@ -9,12 +9,14 @@ from .templates import LABELS, decode, features
 
 
 def recognize(audio, *, network=None, fit=None):
+    # Average the input channels to obtain mono audio.
     samples, rate = sf.read(audio, dtype="float32", always_2d=True)
     if not len(samples) or not np.isfinite(samples).all():
         raise ValueError("Expected nonempty audio with finite samples")
     samples = samples.mean(axis=1)
     duration = len(samples) / rate
 
+    # Stage 1 labels each frame independently.
     if network is None:
         edges, chroma = features(samples, rate)
         path = decode(chroma)
@@ -33,7 +35,7 @@ def recognize(audio, *, network=None, fit=None):
 
 
 def intervals(starts, path, duration):
-    """Use N before the first strum or throughout a recording with no strums."""
+    # Use N before the first strum or throughout a recording with no strums.
     result = []
     start, label = 0.0, "N"
     for time, index in zip(starts, path, strict=True):

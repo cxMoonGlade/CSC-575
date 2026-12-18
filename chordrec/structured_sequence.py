@@ -1,4 +1,4 @@
-"""Score chord changes between strums using Stage 1 chroma."""
+# Score chord changes between strums using Stage 1 chroma.
 
 from itertools import pairwise
 
@@ -8,7 +8,7 @@ from scipy.stats import rankdata
 
 
 def change_ranks(edges, chroma, starts):
-    """Average chroma over each strum interval, then rank adjacent distances."""
+    # Average chroma over each strum interval, then rank adjacent distances.
     means = []
     for start, end in pairwise(np.r_[starts, edges[-1]]):
         first = np.searchsorted(edges, start, side="right") - 1
@@ -25,7 +25,7 @@ def change_ranks(edges, chroma, starts):
 
 
 def predict(neural, rank, theta, center):
-    """Weight chord scores, the base change score and the chroma change cue."""
+    # Weight chord scores, the base change score and the chroma change cue.
     alpha, beta, gamma = theta
     scores = alpha * np.asarray(neural, float)
     cue = np.nan_to_num(np.asarray(rank, float) - center, nan=0.0)
@@ -46,7 +46,7 @@ def predict(neural, rank, theta, center):
 
 
 def backtrack(back, last):
-    """Follow the Viterbi predecessors from the final chord to the first."""
+    # Follow the Viterbi predecessors from the final chord to the first.
     path = np.empty(len(back), dtype=int)
     path[-1] = last
     for i in range(len(back) - 1, 0, -1):

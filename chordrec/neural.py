@@ -1,4 +1,4 @@
-"""Read strum times and 24 chord scores per strum from the frozen Klangio model."""
+# Read strum times and 24 chord scores per strum from the frozen Klangio model.
 
 import hashlib
 import os
@@ -35,7 +35,7 @@ def neural_events(samples, rate, source):
 
 
 def load_model(source):
-    """Load the released checkpoint with the CUDA settings used in the study."""
+    # Load the released checkpoint with the CUDA settings used in the study.
     sys.path.insert(0, str(source))
     os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
     import torch

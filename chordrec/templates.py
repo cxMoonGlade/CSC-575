@@ -1,4 +1,4 @@
-"""Framewise triad recognition following the STFT example in FMP §5.2."""
+# Framewise triad recognition following the STFT example in FMP §5.2.
 
 import librosa
 import numpy as np
@@ -9,14 +9,14 @@ LABELS = [f"{root}:{quality}" for quality in ("maj", "min") for root in ROOTS] +
 
 
 def frame_edges(spectrum, hop, duration):
-    """Place boundaries halfway between frame centers in the original recording."""
+    # Place boundaries halfway between frame centers in the original recording.
     times = librosa.times_like(spectrum, sr=SR, hop_length=hop)
     times = times[times <= duration]
     return np.r_[0, (times[:-1] + times[1:]) / 2, duration]
 
 
 def features(samples, rate):
-    """Compute one L2-normalized chroma vector per audio frame."""
+    # Compute one L2-normalized chroma vector per audio frame.
     y = librosa.resample(samples, orig_sr=rate, target_sr=SR)
     spectrum = librosa.stft(y, n_fft=FFT, hop_length=HOP, window="hann")
     power = np.abs(spectrum) ** 2
@@ -29,7 +29,7 @@ def features(samples, rate):
 
 
 def decode(chroma):
-    """Choose the closest major or minor triad independently in each frame."""
+    # Choose the closest major or minor triad independently in each frame.
     triads = np.zeros((24, 12))
     for root in range(12):
         fifth = (root + 7) % 12

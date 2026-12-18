@@ -1,4 +1,4 @@
-"""Write guitar chord labels and their start and end times in seconds."""
+# Write guitar chord labels and their start and end times in seconds.
 
 import argparse
 import csv
@@ -9,7 +9,10 @@ from .note_predict import recognize
 
 
 def main():
-    parser = argparse.ArgumentParser(prog="python -m chordrec", description=__doc__)
+    parser = argparse.ArgumentParser(
+        prog="python -m chordrec",
+        description="Write guitar chord labels and their start and end times in seconds.",
+    )
     parser.add_argument("--audio", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True, help="New directory for prediction.csv")
     parser.add_argument("--network", type=Path, help="Klangio source and checkpoint directory")
