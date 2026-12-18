@@ -2,13 +2,21 @@
 
 CSC475/575 final project · Christopher Xu · Solo project · December 2026
 
-[Final report](report/final_report.pdf) · [Report source](report/final_report.tex) · [Reproduction guide](docs/course_completion_2026-12-09/REPRODUCE.md) · [Original progress report](report/progress_report.pdf)
+[Open the notebook](https://github.com/cxMoonGlade/CSC-575/blob/main/notebooks/Guitar-Chord-Recognition.ipynb) · [Run the recognizer](https://github.com/cxMoonGlade/CSC-575/tree/main) · [Original progress report](report/progress_report.pdf)
 
-The final report contains ten pages of main text and two pages with 21 references in the ISMIR two-column format. It connects the completed experiments to learned chroma, temporal models, sequence training and chord-evaluation literature.
+## Find the experiments in the final report
+
+For Table 3, start with the [three stages](experiments/standard_chroma/README.md) and [saved scores](results/standard_chroma/stage3/summary.csv). The frozen network labelled the most time correctly among those stages. On IDMT the sequence model kept 210 of the network's 467 correct changes. The notebook shows why the model can remove an extra chord in one recording and miss a real chord in another.
+
+[Selective and Rescore](results/standard_chroma/rescore/summary.csv) revisit individual strums. [Local and Adaptive](results/standard_chroma/adaptive/summary.csv) choose between the network and the template. I developed these methods after looking at errors on the same recordings. The results describe those recordings.
+
+The earlier comparison below used note projection. The final comparison uses the same chroma calculation in Stages 1 and 3. See the [reproduction guide](docs/course_completion_2026-12-09/REPRODUCE.md) for the earlier experiments. To hear a Klangio example, place the corresponding WAV next to its HTML page. The label plots work without audio.
+
+## Earlier experiments
 
 The project produces timed major/minor chord labels, playback and CSV export from guitar audio. It compares spectral and note representations, tests third strength and seventh tones in controlled inputs, and extends the system with a frozen neural strumming/chord model and a learned sequence model.
 
-## Machine-learning extension
+### Frozen network and sequence model with note projection
 
 The released joint model [20] supplies event times and chord scores. Its weights remain frozen. The project implements its adapter, compares timing combinations, and trains a separate sequence model with two global coefficients for neural evidence alone or three when projection change evidence is included.
 
@@ -36,7 +44,7 @@ The learned sequence comparison uses all 418 already-examined natural recordings
 
 Projection improves the matching sequence control, but fewer stable switches do not establish preservation of real changes. These are exposed-data development results. Stable switches can include mistimed true changes, and newly matched changes do not compensate for lost original identities. [Method and complete results](docs/research/whole_change_2026-12-08/structured_sequence_result_note.md) · [Generated-table evidence](docs/course_completion_2026-12-09/core_evidence.json)
 
-The earlier [boundary](results/onset_mechanisms/README.md), [relative-evidence](results/complementary_evidence/README.md) and [whole-excursion studies](results/whole_change/README.md) retain other tested explanations and negative results. New method exploration ended on 9 December; current work prepares the course deliverables. The original template study follows below.
+The earlier [boundary](results/onset_mechanisms/README.md), [relative-evidence](results/complementary_evidence/README.md) and [whole-excursion studies](results/whole_change/README.md) retain other tested explanations and negative results. The original template study follows below.
 
 ## Project description
 
@@ -46,7 +54,7 @@ The completed controlled study separates same-root quality scores from competing
 
 ## Data and method
 
-GuitarSet v1.1.0 microphone recordings and performed chord annotations [18] provide 119 development recordings from progression families 1 and 2 after one timing-error exclusion. Family 3 has already been evaluated and is excluded from parameter selection. All variants of a progression family remain together in the [saved split](configs/guitarset_split.json).
+GuitarSet v1.1.0 microphone recordings of accompaniment and performed chord annotations [18] provide 119 development recordings from progression families 1 and 2 after one timing-error exclusion. Family 3 has already been evaluated and is excluded from parameter selection. All variants of a progression family remain together in the [saved split](configs/guitarset_split.json).
 
 The recorded-guitar comparison uses 64 IDMT-SMT-Guitar [19] subset-4 `acoustic_mic/fast` files. They share piece IDs with the earlier slow-tempo comparison. Their 29.77 minutes are 59.56% scoreable, 27.07% unannotated leading/trailing audio and 13.37% unsupported labels. Five files have no scoreable intervals. This reassessment is exploratory. [Data and software resources](docs/resources.md) include download instructions.
 
@@ -156,7 +164,7 @@ The synthetic experiment needs no external audio. Use a new output and cache dir
 .venv/bin/python -m chordrec.controlled_demo --study results/controlled_repeat
 ```
 
-The stages check frozen source, configuration and development evidence before confirmation. [Report build instructions](report/BUILD.md) produce the final PDF.
+The stages check frozen source, configuration and development evidence before confirmation.
 
 ## Related work
 
@@ -187,7 +195,7 @@ The solo project covers implementation, evaluation, demonstrations and writing. 
 
 The **basic and expected work** is complete: a reproducible recognizer and player, representation comparisons, decoder calibration, controlled confirmation and reporting. The **advanced ML work** includes integration of a frozen joint network and a separately trained sequence model with a fixed single-source control. The original synthetic and seventh-template studies remain complete, including their real-recording regressions. The stronger research goal of reducing false switches while preserving every original change and accuracy was not achieved; that exploration was closed on 9 December rather than used as a condition for course completion.
 
-The final report includes the [GitHub repository link](https://github.com/cxMoonGlade/CSC-575). December ML additions are prepared locally and have not yet been published. The [local submission guide](docs/course_completion_2026-12-09/SUBMISSION.md) records the deliverables and genuine commit history.
+The [main history](https://github.com/cxMoonGlade/CSC-575/commits/main/) follows the recognizer. The [dev history](https://github.com/cxMoonGlade/CSC-575/commits/dev/) includes the training code and results. The public copies omit private course materials and embedded Klangio audio. The original dates and commit messages are preserved. Some commit IDs in archived run logs refer to the original local history.
 
 | Dates | Completed work |
 |---|---|
@@ -196,6 +204,8 @@ The final report includes the [GitHub repository link](https://github.com/cxMoon
 | Dec. 3 | Decoder calibration, controlled development/confirmation, independent result checks, demonstrations and final report. |
 | Dec. 4–8 | Frozen model comparison, complementarity analyses, whole-excursion confirmation, fixed learning and controlled mixture diagnostics. |
 | Dec. 9 | Course-report integration, selected-result verification, reproduction and demonstration checks. |
+| Dec. 15–16 | Reused Stage 1 chroma in Stage 3, checked lost and gained changes and compared four later methods. |
+| Dec. 18 | Linked the notebook, code and results for the final comparison. |
 
 ## References
 

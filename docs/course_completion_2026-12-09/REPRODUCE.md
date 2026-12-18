@@ -1,17 +1,12 @@
-# Reproducing the course-project evidence
+# Reproducing the earlier experiments
 
-Run commands from `/home/cx/Documents/csc475/Proj`, or the corresponding project root on another machine. The three paths below cover the template study, the frozen neural comparison and the learned sequence combination. The accompanying [check record](reproduction_checks.json) verifies the current local delivery without new inference, fitting or metric scoring.
+For the final comparison, use the [notebook on main](https://github.com/cxMoonGlade/CSC-575/blob/main/notebooks/Guitar-Chord-Recognition.ipynb) and the [experiments on dev](../../experiments/standard_chroma/README.md). The notebook reads the saved scores without any local audio.
 
-This delivery is local; GitHub has not been synchronized. Remote updates are not required to run these checks.
+Run the commands below from the root of a `dev` checkout. They cover the template study, the frozen neural comparison and the sequence model with note projection.
 
-## Quick local check
+## Checks from the original run
 
-```bash
-python3 docs/course_completion_2026-12-09/check_reproduction.py \
-  --output /tmp/csc475-reproduction-check.json
-```
-
-Use a new output filename. The script checks installed dependencies, CLI entry points, frozen sources and result hashes, saved summaries, and existing players. It requires the existing local environments and caches. It does not rebuild the project from a clean checkout. [The script](check_reproduction.py) and its recorded commands make the check scope explicit.
+The [check script](check_reproduction.py) and [record](reproduction_checks.json) document the original local environments, caches and players. The public copy omits the private submission files and embedded Klangio recordings. A fresh clone cannot repeat all of these checks.
 
 ## Environments and inputs
 
@@ -62,7 +57,7 @@ The checkpoint SHA-256 is `80297850d7d2150093d5ae2bcb090466566ad24fa835a5c1e67f1
 
 The [protocol](../research/whole_change_2026-12-08/structured_sequence_protocol.md) defines five source-group folds and ten fits across 418 recordings. Each fit estimates two or three global coefficients; the pretrained neural network remains fixed. Its original stages were `prepare → observe → attach → fit → evaluate`, followed by gated complete-output scoring. The two branches are `E_sequence` and `E_P_sequence`.
 
-The quick check validates the [freeze](../../results/whole_change/structured_sequence/freeze.json), 1,738 bound inputs and all five completion markers. Read the [conditional-loss summary](../../results/whole_change/structured_sequence/evaluation/summary.json), [full-output summary](../../results/whole_change/structured_sequence/full_output/summary.json) and their [conditional](../../results/whole_change/structured_sequence_audit/run.json) and [complete-output](../../results/whole_change/structured_sequence_output_audit/run.json) audits. Projection improves the fixed sequence control, but the combination fails the original full-output preservation criterion; both outcomes are retained.
+The original check covered the [freeze](../../results/whole_change/structured_sequence/freeze.json), 1,738 bound inputs and all five completion markers. Read the [conditional-loss summary](../../results/whole_change/structured_sequence/evaluation/summary.json), [full-output summary](../../results/whole_change/structured_sequence/full_output/summary.json) and their [conditional](../../results/whole_change/structured_sequence_audit/run.json) and [complete-output](../../results/whole_change/structured_sequence_output_audit/run.json) audits. Projection improves the fixed sequence control, but the combination fails the original full-output preservation criterion; both outcomes are retained.
 
 This workflow reads original observations from `anchor_temporal` and `identity_pair`, and targets/references from `grouped_identity`, through `edge_reliability` provenance. Their paths and hashes are recorded in the manifest and freeze. Restoring audio and weights alone does not restore this cache chain. The current delivery supports inspection and integrity checks of the saved run, not a standalone training package from a clean checkout. No new fit was performed.
 
@@ -80,4 +75,4 @@ Open these paths below `http://127.0.0.1:8000/`:
 - `results/controlled_study/demo/playback.html`: paired synthetic examples with raw, shared and calibrated decoding.
 - `results/strumming_comparison/presentation/index.html`: eight saved neural/template comparison examples.
 
-The delivery check decoded 11 embedded WAV payloads and verified resources and HTTP responses for 11 pages. One page from each player passed a headless-browser playback check without script errors. The [record](reproduction_checks.json) retains the commands and three earlier checker/environment failures. Manual listening and chord-annotation review are outside this check. There is no new n24 player; its outputs are supplied as saved arrays, metrics and the concise [result note](../research/whole_change_2026-12-08/structured_sequence_result_note.md).
+For the third player, obtain the recordings from the [Klangio dataset](https://github.com/Klangio/guitar-strumming-transcription) and copy each WAV beside its HTML page. For example, a page ending in `recording_1004_line.html` reads `recording_1004_line.wav`. The plots work without the recordings.

@@ -1,6 +1,6 @@
 # Reusing Stage 1 chroma in the sequence model
 
-On 15 December 2026 we reran the framewise baseline, then used its chroma to refit the sequence model. The original report, folds and predictions remain in place. The [rerun results](../../results/standard_chroma/) use previously examined recordings. They describe performance on those recordings. No new test set or parameter search was involved.
+On 15 December 2026 we reran the framewise baseline, then used its chroma to refit the sequence model. The original folds and predictions remain available. The [rerun results](../../results/standard_chroma/) use previously examined recordings. They describe performance on those recordings. No new test set or parameter search was involved.
 
 ## What changed
 
@@ -29,10 +29,10 @@ The [original recording splits](../../results/standard_chroma/stage1/recordings/
 
 ## Reproduce in this workspace
 
-Run from a separate checkout of `dev`. Set `main` to the absolute path of the updated main checkout. The recordings script expects the local datasets at `docs/datasets` in this checkout as well. A symlink to the main dataset directory works. Full scoring also needs the existing local references under `$main/results/whole_change/grouped_identity/references`. The archived inputs under `results/whole_change/structured_sequence` supply the folds, targets, frozen events and original predictions.
+Run from a separate checkout of `dev`. The example assumes the main checkout is in `../CSC-575`. Adjust that path if your clone has a different name. The recordings script expects the local datasets at `docs/datasets` in this checkout as well. A symlink to the main dataset directory works. Full scoring also needs the existing local references under `$main/results/whole_change/grouped_identity/references`. The archived inputs under `results/whole_change/structured_sequence` supply the folds, targets, frozen events and original predictions.
 
 ```bash
-main=/home/cx/Documents/csc475/Proj
+main=$(cd ../CSC-575 && pwd)
 py="$main/.venv/bin/python"
 fit="$main/../.venv-strumming/bin/python"
 scripts=experiments/standard_chroma
@@ -48,9 +48,9 @@ population="$out/stage1/population"
 "$py" "$scripts/compare.py" --main "$main" --stage1 "$population" --study "$out/stage3"
 ```
 
-Stage 1 ran on the framewise implementation in `d7b557e`. Its feature extractor and decoder are unchanged on the updated main branch. The rerun writes intermediate frames, targets, event arrays and both sets of predictions to the output directory. Git retains the summaries, detailed scores, fits and new joint paths. The archived control paths are identical.
+Use the frame classifier on `main`. It has the same feature extractor and decoder as the original run. The rerun writes intermediate frames, targets, event arrays and both sets of predictions to the output directory. Git retains the summaries, detailed scores, fits and new joint paths. The archived control paths are identical.
 
-## Follow-up after the presentation
+## Which changes did Stage 3 remove?
 
 [Pairwise error analysis](../../results/standard_chroma/error_analysis/pairs.csv) splits scored time at every reference and prediction boundary. Each interval falls into one of five categories. Both labels can be correct, only the first or second can be correct, or both can be wrong with equal or different labels. The net gain in correct seconds equals second-only time minus first-only time. The run breakdown covers only disagreements between Stages 2 and 3. A repeated label spans at least two consecutive Stage 2 strums. We distinguish a single event at an endpoint from one with two neighbors.
 
@@ -67,7 +67,7 @@ Start with Stage 2. Accept a Stage 3 replacement only for an isolated interior s
 | IDMT | Stage 3 | 54.923% | 227 | 228 / 1,430 | 257 / 18 |
 | IDMT | Selective | 65.122% | 1,796 | 449 / 1,430 | 26 / 8 |
 
-The [new output](../../results/standard_chroma/error_analysis/summary.csv) gained 2.72 s on Klangio and 0.75 s on IDMT over Stage 2. Relative to Stage 3, it restored much more correct time but allowed more switching. The original requirement to retain every matched change still fails. Of 58 IDMT groups with support, 21 gained time, 21 lost time and 16 stayed level against Stage 2. On Klangio the counts were 6, 3 and 72. Treat these as descriptive comparisons on reused material.
+Compared with Stage 2, the [selective rule](../../results/standard_chroma/error_analysis/summary.csv) gained 2.72 of 9,565.51 scored seconds on Klangio and 0.75 of 4,130.62 on IDMT. Relative to Stage 3, it restored much more correct time but allowed more switching. The original requirement to retain every matched change still fails. Of 58 IDMT groups with support, 21 gained time, 21 lost time and 16 stayed level against Stage 2. On Klangio the counts were 6, 3 and 72. Treat these as descriptive comparisons on reused material.
 
 To reproduce the follow-up, use the same main checkout and Python interpreter as above. The input directory holds the completed rerun, including local frame predictions, events and the manifest. Choose a fresh output directory. The script verifies all three original timelines against their stored scores. It writes interval-level disagreements locally along with the five tables saved in Git.
 
