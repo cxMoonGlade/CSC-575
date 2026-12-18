@@ -1,8 +1,10 @@
 # Guitar chord recognition from frames and strums
 
+[Open the notebook](notebooks/Guitar-Chord-Recognition.ipynb) to see why the sequence model removes an extra G major in one recording and misses a real B minor in another. It also reconstructs Table 3 from saved results.
+
 The program reads one guitar recording and writes `prediction.csv`. Each row gives a chord label and its start and end times in seconds. The program merges consecutive identical labels. `N` means no chord.
 
-The [main history](https://github.com/cxMoonGlade/CSC-575/commits/main/) follows the recognizer from the proposal to the three stages below. The [dev history](https://github.com/cxMoonGlade/CSC-575/commits/dev/) includes the experiments, training code and saved results. The report stored on `dev` describes an earlier version. Use the [December comparison](https://github.com/cxMoonGlade/CSC-575/tree/dev/experiments/standard_chroma) and the tables below for the submitted report.
+The [main history](https://github.com/cxMoonGlade/CSC-575/commits/main/) follows the recognizer from the proposal to the three stages below. The [dev history](https://github.com/cxMoonGlade/CSC-575/commits/dev/) includes the experiments, training code and saved results. Use the [December comparison](https://github.com/cxMoonGlade/CSC-575/tree/dev/experiments/standard_chroma) and the tables below for the submitted report.
 
 ## How the three stages work
 
@@ -40,6 +42,16 @@ git log --oneline --graph main origin/dev
 git show origin/dev:results/standard_chroma/stage3/summary.csv
 git show origin/dev:results/standard_chroma/rescore/summary.csv
 git show origin/dev:results/standard_chroma/adaptive/summary.csv
+```
+
+## Run the notebook
+
+From the same clone on `main`, run the following in a Python environment with Git available. Open the notebook in JupyterLab and run all cells. The examples use saved scores and a few chroma vectors from the original run. You can check the calculations without a GPU or the audio files.
+
+```bash
+python -m pip install -r requirements.txt
+python -m pip install jupyterlab matplotlib
+python -m jupyter lab notebooks/Guitar-Chord-Recognition.ipynb
 ```
 
 ## Run the recognizer
