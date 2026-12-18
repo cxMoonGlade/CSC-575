@@ -1,5 +1,3 @@
-# Write guitar chord labels and their start and end times in seconds.
-
 import argparse
 import csv
 import json
@@ -26,7 +24,8 @@ def main():
     fit = json.loads(args.fit.read_text()) if args.fit else None
     intervals = recognize(args.audio, network=args.network, fit=fit)
     args.output.mkdir(parents=True)
-    with (args.output / "prediction.csv").open("x", newline="") as stream:
+    output = args.output / "prediction.csv"
+    with output.open("x", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(("start", "end", "label"))
         writer.writerows(intervals)
